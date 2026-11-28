@@ -1,0 +1,361 @@
+{
+  "source": {
+    "study_id": "N078",
+    "title": "The dual role of IgG4 in immunity: bridging pathophysiology and therapeutic applications.",
+    "journal": "Gut",
+    "doi": "10.1136/gutjnl-2025-335375",
+    "pmcid": "PMC12418560",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12418560/",
+    "source_version": "PMC收录正文版本",
+    "source_xml": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\fulltext\\N078.xml",
+    "source_sha256": "f54f44df5ffe7c2e90a66dc56543f00bb5776674a41063b4388d7cf01fcbb9c9",
+    "blocks_path": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\reading\\N078.blocks.json",
+    "block_count": 69,
+    "paragraph_ids": [
+      "B0002",
+      "B0005",
+      "B0007",
+      "B0009",
+      "B0011",
+      "B0012",
+      "B0014",
+      "B0015",
+      "B0016",
+      "B0017",
+      "B0018",
+      "B0019",
+      "B0022",
+      "B0024",
+      "B0026",
+      "B0027",
+      "B0028",
+      "B0030",
+      "B0031",
+      "B0033",
+      "B0034",
+      "B0035",
+      "B0036",
+      "B0037",
+      "B0039",
+      "B0040",
+      "B0041",
+      "B0042",
+      "B0043",
+      "B0044",
+      "B0045",
+      "B0047",
+      "B0048",
+      "B0049",
+      "B0050",
+      "B0052",
+      "B0055",
+      "B0056",
+      "B0058",
+      "B0059",
+      "B0060",
+      "B0061",
+      "B0063",
+      "B0064",
+      "B0065",
+      "B0066"
+    ],
+    "status": "main_text_directly_reread_and_analysed",
+    "read_ranges": [
+      "B0001-B0069"
+    ],
+    "in_active_40": true,
+    "completed_utc": "2026-11-10T11:26:22.787459+00:00"
+  },
+  "paragraph_rows": [
+    {
+      "blocks": [
+        "B0002"
+      ],
+      "analysis": "从相关疾病扩展免疫调控，保留其在IgG4-RD中的不确定作用。"
+    },
+    {
+      "blocks": [
+        "B0005"
+      ],
+      "analysis": "抗体Fab/Fc分工和亚类背景，为结构解释铺垫。"
+    },
+    {
+      "blocks": [
+        "B0007"
+      ],
+      "analysis": "Fab交换、效应减弱建立主线，病理用途作为待解释反差。"
+    },
+    {
+      "blocks": [
+        "B0009"
+      ],
+      "analysis": "交代IgG4-RD为何长期主导研究。"
+    },
+    {
+      "blocks": [
+        "B0011"
+      ],
+      "analysis": "跨情境预览双重作用，不能由抗体比例推疫苗临床效力。"
+    },
+    {
+      "blocks": [
+        "B0012"
+      ],
+      "analysis": "范围宣告和治疗前景，和摘要已有重复。"
+    },
+    {
+      "blocks": [
+        "B0014"
+      ],
+      "analysis": "结构定义，但Fab仅写VH/VL与图1包含CH1/CL的标注不一致。"
+    },
+    {
+      "blocks": [
+        "B0015"
+      ],
+      "analysis": "两位点解释交换，再说明循环与组织二价比例不同。"
+    },
+    {
+      "blocks": [
+        "B0016"
+      ],
+      "analysis": "补体效应弱但可随密度、浓度或工程改变，具体条件替代绝对否定。"
+    },
+    {
+      "blocks": [
+        "B0017"
+      ],
+      "analysis": "受体和糖基化影响效应，不能把低效应写成完全惰性。"
+    },
+    {
+      "blocks": [
+        "B0018"
+      ],
+      "analysis": "糖基化与功能尚有未知，避免所有结构差异都给确定功能。"
+    },
+    {
+      "blocks": [
+        "B0019"
+      ],
+      "analysis": "结构机制转阻断型药物，并引入防交换工程突变。"
+    },
+    {
+      "blocks": [
+        "B0022"
+      ],
+      "analysis": "培养、鼠、灵长类各缺什么特征，模型限制具有具体内容。"
+    },
+    {
+      "blocks": [
+        "B0024"
+      ],
+      "analysis": "再次章节预告，可合并以减少作者自述。"
+    },
+    {
+      "blocks": [
+        "B0026"
+      ],
+      "analysis": "过敏免疫治疗及自然暴露关联提供临床切入。"
+    },
+    {
+      "blocks": [
+        "B0027"
+      ],
+      "analysis": "体外抗原竞争和受体机制解释潜在保护。"
+    },
+    {
+      "blocks": [
+        "B0028"
+      ],
+      "analysis": "内源因果尚少，非IgE疾病出现不同关联，引出疾病条件。"
+    },
+    {
+      "blocks": [
+        "B0030"
+      ],
+      "analysis": "寄生虫慢性刺激与Th2背景。"
+    },
+    {
+      "blocks": [
+        "B0031"
+      ],
+      "analysis": "组织损伤减少与寄生虫持续可并存，两个结局不必强行同方向。"
+    },
+    {
+      "blocks": [
+        "B0033"
+      ],
+      "analysis": "肿瘤背景改变免疫抑制的临床意义。"
+    },
+    {
+      "blocks": [
+        "B0034"
+      ],
+      "analysis": "不同癌种关联强度不同，PDAC结果未明确。"
+    },
+    {
+      "blocks": [
+        "B0035"
+      ],
+      "analysis": "抗原竞争与Fc相互作用作为两类机制，部分概括过强。"
+    },
+    {
+      "blocks": [
+        "B0036"
+      ],
+      "analysis": "从内源抗体转治疗联合，实验机制不直接等于临床联合失效。"
+    },
+    {
+      "blocks": [
+        "B0037"
+      ],
+      "analysis": "总结致病性并提靶向策略，压缩重复形容更有力。"
+    },
+    {
+      "blocks": [
+        "B0039"
+      ],
+      "analysis": "IgG4-RD与功能阻断型自身抗体病分开，名称相近不等于同一机制。"
+    },
+    {
+      "blocks": [
+        "B0040"
+      ],
+      "analysis": "明确核心争论：分子致病还是免疫失调伴随物。"
+    },
+    {
+      "blocks": [
+        "B0041"
+      ],
+      "analysis": "临床关联、被动转移、B细胞去除及抗原可达性各承担不同推断。"
+    },
+    {
+      "blocks": [
+        "B0042"
+      ],
+      "analysis": "同患者IgG1与IgG4共同转移减轻疾病，为补偿解释提供反向证据。"
+    },
+    {
+      "blocks": [
+        "B0043"
+      ],
+      "analysis": "慢性暴露和二型环境可同时产生IgG4与纤维化。"
+    },
+    {
+      "blocks": [
+        "B0044"
+      ],
+      "analysis": "复发、纤维化和诊断鉴别扩展未解问题，但与分子争论任务应分清。"
+    },
+    {
+      "blocks": [
+        "B0045"
+      ],
+      "analysis": "回扣致病顺序，重复“复杂”“谜团”的修辞较多。"
+    },
+    {
+      "blocks": [
+        "B0047"
+      ],
+      "analysis": "疫苗后亚类变化作为观察，不是效力结论。"
+    },
+    {
+      "blocks": [
+        "B0048"
+      ],
+      "analysis": "顺序转换和生发中心是候选机制。"
+    },
+    {
+      "blocks": [
+        "B0049"
+      ],
+      "analysis": "中和与Fc功能分开，明确功能后果尚不确定。"
+    },
+    {
+      "blocks": [
+        "B0050"
+      ],
+      "analysis": "调整疫苗策略是待研究问题，不能改写成既定建议。"
+    },
+    {
+      "blocks": [
+        "B0052"
+      ],
+      "analysis": "从病理转工程治疗，反炎属性不是所有靶点的最佳选择。"
+    },
+    {
+      "blocks": [
+        "B0055"
+      ],
+      "analysis": "过敏治疗以阻断为任务，机制与应用相接。"
+    },
+    {
+      "blocks": [
+        "B0056"
+      ],
+      "analysis": "同靶点不同骨架临床数据，跨试验相近比例不能分离骨架效应。"
+    },
+    {
+      "blocks": [
+        "B0058"
+      ],
+      "analysis": "肿瘤靶点需阻断与清除；将IgG1骨架直接等于全部药物有裂解效应过快。"
+    },
+    {
+      "blocks": [
+        "B0059"
+      ],
+      "analysis": "免疫靶点需分效应T细胞和Treg，人体资料重新检验动物清除机制。"
+    },
+    {
+      "blocks": [
+        "B0060"
+      ],
+      "analysis": "PD-1细胞保留—交换控制—残余相互作用—新工程—比较证据，连贯度较好。"
+    },
+    {
+      "blocks": [
+        "B0061"
+      ],
+      "analysis": "汇总工程限制，但泛化前景语可压缩。"
+    },
+    {
+      "blocks": [
+        "B0063"
+      ],
+      "analysis": "急慢二型环境作为时间条件，仍是待检验解释。"
+    },
+    {
+      "blocks": [
+        "B0064"
+      ],
+      "analysis": "模型缺陷回扣B0022，展望应明确拟恢复哪些人类特征。"
+    },
+    {
+      "blocks": [
+        "B0065"
+      ],
+      "analysis": "选择性去除IgG4细胞是研究策略，不能提前假定其必然有益。"
+    },
+    {
+      "blocks": [
+        "B0066"
+      ],
+      "analysis": "头对头设计应尽量控制亲和、表位、稳定性等差异，才接近骨架问题。"
+    }
+  ],
+  "paragraph_coverage": "46/46",
+  "main_text_direct_reread": true,
+  "available_figure_caption_text_read": true,
+  "visual_figures_reviewed": true,
+  "table_scope": "4张表及1个框已读；表1–2单元格另查",
+  "supplementary_files_read": [],
+  "note": "Coverage is a record consistency check, not an independent quality score.",
+  "visual_scope": "Figures 1–2 original images viewed; supplementary file not obtained/read.",
+  "visual_media_counts": {
+    "main_figures": 2,
+    "graphical_abstracts": 0,
+    "image_tables": 0
+  },
+  "supplementary_scope": "补充材料未取得"
+}

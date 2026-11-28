@@ -1,0 +1,2974 @@
+[
+  {
+    "id": "A01",
+    "title": "Nucleotide metabolism: a pan-cancer metabolic dependency",
+    "authors": "Mullen NJ, Singh PK.",
+    "year": 2023,
+    "journal": "Nature Reviews Cancer",
+    "doi": "10.1038/s41568-023-00557-7",
+    "pmcid": "PMC10041518",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10041518/",
+    "article_type": "review-article",
+    "read_status": "full_body_read_and_argument_analysed",
+    "sections_read": [
+      {
+        "section_id": "Sec1",
+        "title": "Introduction"
+      },
+      {
+        "section_id": "Sec2",
+        "title": "Overview of nucleotide metabolism"
+      },
+      {
+        "section_id": "Sec3",
+        "title": "Synthesis of pyrimidines and purines"
+      },
+      {
+        "section_id": "Sec4",
+        "title": "Physiological control of nucleotide levels"
+      },
+      {
+        "section_id": "Sec5",
+        "title": "Oncogenic activation of nucleotide synthesis"
+      },
+      {
+        "section_id": "Sec6",
+        "title": "Targeting nucleotide synthesis"
+      },
+      {
+        "section_id": "Sec7",
+        "title": "Inhibitors of DHFR"
+      },
+      {
+        "section_id": "Sec8",
+        "title": "Inhibitors of TS"
+      },
+      {
+        "section_id": "Sec9",
+        "title": "Inhibitors of DHODH"
+      },
+      {
+        "section_id": "Sec10",
+        "title": "Inhibitors of IMPDH"
+      },
+      {
+        "section_id": "Sec11",
+        "title": "Inhibitors of RNR"
+      },
+      {
+        "section_id": "Sec12",
+        "title": "Effects of inhibiting (d)NTP synthesis on growth and proliferation"
+      },
+      {
+        "section_id": "Sec13",
+        "title": "Effects of (d)NTP synthesis inhibition on DNA replication and repair"
+      },
+      {
+        "section_id": "Sec14",
+        "title": "Effects of (d)NTP synthesis inhibition on ribosome biogenesis and protein translation"
+      },
+      {
+        "section_id": "Sec15",
+        "title": "Effects of (d)NTP synthesis inhibition on mRNA transcription and control of cancer cell differentiation"
+      },
+      {
+        "section_id": "Sec16",
+        "title": "Effects of (d)NTP synthesis inhibition on post-translational protein glycosylation"
+      },
+      {
+        "section_id": "Sec17",
+        "title": "Nucleotide metabolism alteration regulates ROS homeostasis"
+      },
+      {
+        "section_id": "Sec18",
+        "title": "Altered nucleotide metabolism drives cancer cell immune evasion"
+      },
+      {
+        "section_id": "Sec19",
+        "title": "The role of purinergic signalling in immunity and autoimmunity"
+      },
+      {
+        "section_id": "Sec20",
+        "title": "Effects of (d)NTP synthesis inhibition on the nucleoside activation of TLRs"
+      },
+      {
+        "section_id": "Sec21",
+        "title": "TS and IMPDH1/2 inhibitors improve response to immune-checkpoint blockade therapy"
+      },
+      {
+        "section_id": "Sec22",
+        "title": "Dual effects of nucleotide synthesis inhibitors on autoimmunity and cancer"
+      },
+      {
+        "section_id": "Sec23",
+        "title": "Nucleotide metabolism in metastasis"
+      },
+      {
+        "section_id": "Sec24",
+        "title": "GTP activates prometastatic GTPases"
+      },
+      {
+        "section_id": "Sec25",
+        "title": "DHODH as a metastatic driver"
+      },
+      {
+        "section_id": "Sec26",
+        "title": "Nucleotide metabolism and therapy resistance"
+      },
+      {
+        "section_id": "Sec27",
+        "title": "Molecular competition of endogenous nucleotides with nucleoside analogue chemotherapy drugs"
+      },
+      {
+        "section_id": "Sec28",
+        "title": "Pyrimidine dNTP depletion impairs DNA repair in response to genotoxic chemotherapy"
+      },
+      {
+        "section_id": "Sec29",
+        "title": "(d)NTPs promote resistance to radiation therapy"
+      },
+      {
+        "section_id": "Sec30",
+        "title": "(d)NTP synthesis inhibitors synergise with inhibitors of oncogenic signalling kinases"
+      },
+      {
+        "section_id": "Sec31",
+        "title": "(d)NTP synthesis inhibitors synergise with cell death inducers"
+      },
+      {
+        "section_id": "Sec32",
+        "title": "Resistance to nucleotide synthesis inhibitors"
+      },
+      {
+        "section_id": "Sec33",
+        "title": "Nucleoside salvage and resistance"
+      },
+      {
+        "section_id": "Sec34",
+        "title": "Nucleoside uptake blockade can overcome resistance to de novo pathway inhibitors"
+      },
+      {
+        "section_id": "Sec35",
+        "title": "Targeting nucleoside salvage enzymes can overcome de novo pathway inhibitor resistance"
+      },
+      {
+        "section_id": "Sec36",
+        "title": "Nucleotide recycling by autophagy-mediated degradation of RNA"
+      },
+      {
+        "section_id": "Sec37",
+        "title": "Evaluating nucleotide synthesis inhibitors"
+      },
+      {
+        "section_id": "Sec38",
+        "title": "Dose regimen"
+      },
+      {
+        "section_id": "Sec39",
+        "title": "Target engagement monitoring"
+      },
+      {
+        "section_id": "Sec40",
+        "title": "Conclusion"
+      }
+    ],
+    "figure_status": "all_main_figure_captions_read_images_not_visually_inspected",
+    "body_words": 11258,
+    "closely_read_sections": [
+      "Sec22",
+      "Sec32",
+      "Sec33",
+      "Sec34",
+      "Sec35",
+      "Sec36",
+      "Sec37",
+      "Sec38",
+      "Sec39",
+      "Sec40"
+    ],
+    "reading_method": "Complete main-body reading, including boxed prose and conclusions, completed in two passes: initial whole-text structural reading with complete targeted sections, followed by contiguous reading of every previously omitted middle sentence of the other body paragraphs. Paragraph opening/closing sentences outside the previously complete sections were also re-read in full to eliminate possible earlier display-truncation gaps. All main figure captions read; original figure pixels not visually inspected. This is full body reading and argument analysis, not sentence-level copyediting or independent verification of every cited primary study. See full-reading-completion.md.",
+    "date_checked": "2026-10-29",
+    "article_type_confirmed": "narrative review; not systematic review/meta-analysis/consensus statement",
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10041518/fullTextXML",
+    "previous_read_status": "full_text_structural_review_plus_targeted_close_reading",
+    "completion_date": "2026-10-29",
+    "completion_log": "full-reading-completion.md",
+    "analysis_file": "analyses/group-a.md",
+    "jif": 60.7,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "publisher_url": "https://www.nature.com/articles/s41568-023-00557-7",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "A02",
+    "title": "Biology, vulnerabilities and clinical applications of circulating tumour cells",
+    "authors": "Ring A, Nguyen-Sträuli BD, Wicki A, Aceto N.",
+    "year": 2023,
+    "journal": "Nature Reviews Cancer",
+    "doi": "10.1038/s41568-022-00536-4",
+    "pmcid": "PMC9734934",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9734934/",
+    "article_type": "review-article",
+    "read_status": "full_body_read_and_argument_analysed",
+    "sections_read": [
+      {
+        "section_id": "Sec1",
+        "title": "Introduction"
+      },
+      {
+        "section_id": "Sec2",
+        "title": "Progression of CTCs to metastasis"
+      },
+      {
+        "section_id": "Sec3",
+        "title": "Patterns of metastatic cancer dissemination"
+      },
+      {
+        "section_id": "Sec4",
+        "title": "Step-by-step sequence of metastatic events"
+      },
+      {
+        "section_id": "Sec5",
+        "title": "Physical and metabolic hallmarks of CTC biology"
+      },
+      {
+        "section_id": "Sec6",
+        "title": "Biological features of CTCs"
+      },
+      {
+        "section_id": "Sec7",
+        "title": "CTC phenotypic heterogeneity and CTC clusters"
+      },
+      {
+        "section_id": "Sec8",
+        "title": "Molecular heterogeneity of CTCs"
+      },
+      {
+        "section_id": "Sec9",
+        "title": "Timing of CTC release"
+      },
+      {
+        "section_id": "Sec10",
+        "title": "Detection and analysis of CTCs"
+      },
+      {
+        "section_id": "Sec11",
+        "title": "CTC-based clinical applications"
+      },
+      {
+        "section_id": "Sec12",
+        "title": "Vulnerabilities and targeting of CTCs"
+      },
+      {
+        "section_id": "Sec13",
+        "title": "Prognostic and predictive value of CTCs"
+      },
+      {
+        "section_id": "Sec14",
+        "title": "Future challenges and priorities for CTC research"
+      },
+      {
+        "section_id": "Sec15",
+        "title": "(untitled body section)"
+      },
+      {
+        "section_id": "Sec16",
+        "title": "Conclusion"
+      }
+    ],
+    "figure_status": "all_main_figure_captions_read_images_not_visually_inspected",
+    "body_words": 9857,
+    "closely_read_sections": [
+      "Sec13",
+      "Sec14",
+      "Sec16"
+    ],
+    "reading_method": "Complete main-body reading, including boxed prose and conclusions, completed in two passes: initial whole-text structural reading with complete targeted sections, followed by contiguous reading of every previously omitted middle sentence of the other body paragraphs. Paragraph opening/closing sentences outside the previously complete sections were also re-read in full to eliminate possible earlier display-truncation gaps. All main figure captions read; original figure pixels not visually inspected. This is full body reading and argument analysis, not sentence-level copyediting or independent verification of every cited primary study. See full-reading-completion.md.",
+    "date_checked": "2026-10-29",
+    "article_type_confirmed": "narrative review; not systematic review/meta-analysis/consensus statement",
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9734934/fullTextXML",
+    "previous_read_status": "full_text_structural_review_plus_targeted_close_reading",
+    "completion_date": "2026-10-29",
+    "completion_log": "full-reading-completion.md",
+    "analysis_file": "analyses/group-a.md",
+    "jif": 60.7,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "publisher_url": "https://www.nature.com/articles/s41568-022-00536-4",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "A03",
+    "title": "Big data in basic and translational cancer research",
+    "authors": "Jiang P, Sinha S, Aldape K, Hannenhalli S, Sahinalp C, Ruppin E.",
+    "year": 2022,
+    "journal": "Nature Reviews Cancer",
+    "doi": "10.1038/s41568-022-00502-0",
+    "pmcid": "PMC9443637",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9443637/",
+    "article_type": "review-article",
+    "read_status": "full_body_read_and_argument_analysed",
+    "sections_read": [
+      {
+        "section_id": "Sec1",
+        "title": "Introduction"
+      },
+      {
+        "section_id": "Sec2",
+        "title": "Common data types"
+      },
+      {
+        "section_id": "Sec3",
+        "title": "Data repositories and analytic platforms"
+      },
+      {
+        "section_id": "Sec4",
+        "title": "Integrative analysis"
+      },
+      {
+        "section_id": "Sec5",
+        "title": "Cross-cohort data aggregation"
+      },
+      {
+        "section_id": "Sec6",
+        "title": "Cross-modality data integration"
+      },
+      {
+        "section_id": "Sec7",
+        "title": "Knowledge transfer through data reuse"
+      },
+      {
+        "section_id": "Sec8",
+        "title": "Data-rich translational studies"
+      },
+      {
+        "section_id": "Sec9",
+        "title": "Diagnostic biomarkers trained from data cohorts"
+      },
+      {
+        "section_id": "Sec10",
+        "title": "Clinical trials guided by molecular data"
+      },
+      {
+        "section_id": "Sec11",
+        "title": "Artificial intelligence for data-driven cancer diagnosis"
+      },
+      {
+        "section_id": "Sec12",
+        "title": "New therapy development aided by big-data analysis"
+      },
+      {
+        "section_id": "Sec13",
+        "title": "Big data in front of narrow therapeutic bottlenecks"
+      },
+      {
+        "section_id": "Sec14",
+        "title": "Challenges and future perspectives"
+      },
+      {
+        "section_id": "Sec15",
+        "title": "Less-than-desirable data availability"
+      },
+      {
+        "section_id": "Sec16",
+        "title": "Data-scale gaps"
+      },
+      {
+        "section_id": "Sec17",
+        "title": "Conclusion"
+      }
+    ],
+    "figure_status": "all_main_figure_captions_read_images_not_visually_inspected",
+    "body_words": 8467,
+    "closely_read_sections": [
+      "Sec1",
+      "Sec4",
+      "Sec5",
+      "Sec6",
+      "Sec7",
+      "Sec8",
+      "Sec9",
+      "Sec10",
+      "Sec11",
+      "Sec12",
+      "Sec13",
+      "Sec14",
+      "Sec15",
+      "Sec16",
+      "Sec17"
+    ],
+    "reading_method": "Complete main body and conclusions were already read in full in the initial reading pass, including the separately retrieved middle section to cover the initial display limit. All main figure captions read; no remaining body text was identified in this completion pass. Original figure pixels not visually inspected; not a copyedit or verification of all primary citations. See full-reading-completion.md.",
+    "date_checked": "2026-10-29",
+    "article_type_confirmed": "narrative review; not systematic review/meta-analysis/consensus statement",
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9443637/fullTextXML",
+    "previous_read_status": "full_text_structural_review_plus_targeted_close_reading",
+    "completion_date": "2026-10-29",
+    "completion_log": "full-reading-completion.md",
+    "analysis_file": "analyses/group-a.md",
+    "jif": 60.7,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "publisher_url": "https://www.nature.com/articles/s41568-022-00502-0",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "A04",
+    "title": "Systemic immunity in cancer",
+    "authors": "Hiam-Galvez KJ, Allen BM, Spitzer MH.",
+    "year": 2021,
+    "journal": "Nature Reviews Cancer",
+    "doi": "10.1038/s41568-021-00347-z",
+    "pmcid": "PMC8034277",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8034277/",
+    "article_type": "review-article",
+    "read_status": "full_body_read_and_argument_analysed",
+    "sections_read": [
+      {
+        "section_id": "Sec1",
+        "title": "Introduction"
+      },
+      {
+        "section_id": "Sec2",
+        "title": "Perturbations induced by tumour burden"
+      },
+      {
+        "section_id": "Sec3",
+        "title": "Changes induced by conventional therapy"
+      },
+      {
+        "section_id": "Sec4",
+        "title": "Chemotherapy and radiation therapy remodel circulating immune populations"
+      },
+      {
+        "section_id": "Sec5",
+        "title": "Tumour resection can impact immunological control of cancer"
+      },
+      {
+        "section_id": "Sec6",
+        "title": "Systemic responses in immunotherapy"
+      },
+      {
+        "section_id": "Sec7",
+        "title": "(untitled body section)"
+      },
+      {
+        "section_id": "Sec8",
+        "title": "Intact peripheral immunity is critical for immunotherapeutic efficacy"
+      },
+      {
+        "section_id": "Sec9",
+        "title": "Effective immunotherapies drive de novo immune responses"
+      },
+      {
+        "section_id": "Sec10",
+        "title": "Secondary immune challenges in cancer"
+      },
+      {
+        "section_id": "Sec11",
+        "title": "Systemic immune biomarkers for cancer"
+      },
+      {
+        "section_id": "Sec12",
+        "title": "Circulating protein biomarkers"
+      },
+      {
+        "section_id": "Sec13",
+        "title": "Peripheral cellular biomarkers before treatment"
+      },
+      {
+        "section_id": "Sec14",
+        "title": "Peripheral cellular biomarkers on treatment"
+      },
+      {
+        "section_id": "Sec15",
+        "title": "Conclusion and future perspectives"
+      }
+    ],
+    "figure_status": "all_main_figure_captions_read_images_not_visually_inspected",
+    "body_words": 10277,
+    "closely_read_sections": [
+      "Sec5",
+      "Sec15"
+    ],
+    "reading_method": "Complete main-body reading, including boxed prose and conclusions, completed in two passes: initial whole-text structural reading with complete targeted sections, followed by contiguous reading of every previously omitted middle sentence of the other body paragraphs. Paragraph opening/closing sentences outside the previously complete sections were also re-read in full to eliminate possible earlier display-truncation gaps. All main figure captions read; original figure pixels not visually inspected. This is full body reading and argument analysis, not sentence-level copyediting or independent verification of every cited primary study. See full-reading-completion.md.",
+    "date_checked": "2026-10-29",
+    "article_type_confirmed": "narrative review; not systematic review/meta-analysis/consensus statement",
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8034277/fullTextXML",
+    "previous_read_status": "full_text_structural_review_plus_targeted_close_reading",
+    "completion_date": "2026-10-29",
+    "completion_log": "full-reading-completion.md",
+    "analysis_file": "analyses/group-a.md",
+    "jif": 60.7,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "publisher_url": "https://www.nature.com/articles/s41568-021-00347-z",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "A05",
+    "title": "Interleukins in cancer: from biology to therapy",
+    "authors": "Briukhovetska D, Dörr J, Endres S, Libby P, Dinarello CA, Kobold S.",
+    "year": 2021,
+    "journal": "Nature Reviews Cancer",
+    "doi": "10.1038/s41568-021-00363-z",
+    "pmcid": "PMC8173513",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8173513/",
+    "article_type": "review-article",
+    "read_status": "full_body_read_and_argument_analysed",
+    "sections_read": [
+      {
+        "section_id": "Sec1",
+        "title": "Introduction"
+      },
+      {
+        "section_id": "Sec2",
+        "title": "Carcinogenesis"
+      },
+      {
+        "section_id": "Sec3",
+        "title": "(untitled body section)"
+      },
+      {
+        "section_id": "Sec4",
+        "title": "Cancer growth and progression"
+      },
+      {
+        "section_id": "Sec5",
+        "title": "Cancer immunosurveillance"
+      },
+      {
+        "section_id": "Sec6",
+        "title": "Innate immunity"
+      },
+      {
+        "section_id": "Sec7",
+        "title": "Adaptive immunity"
+      },
+      {
+        "section_id": "Sec8",
+        "title": "Cancer immune evasion"
+      },
+      {
+        "section_id": "Sec9",
+        "title": "Treg cells"
+      },
+      {
+        "section_id": "Sec10",
+        "title": "TH17-type responses and myeloid suppressors"
+      },
+      {
+        "section_id": "Sec11",
+        "title": "TH2-type responses"
+      },
+      {
+        "section_id": "Sec12",
+        "title": "Immune cell metabolic reprogramming"
+      },
+      {
+        "section_id": "Sec13",
+        "title": "Interleukins in cancer therapy"
+      },
+      {
+        "section_id": "Sec14",
+        "title": "Therapeutic neutralization"
+      },
+      {
+        "section_id": "Sec15",
+        "title": "Interleukin-1"
+      },
+      {
+        "section_id": "Sec16",
+        "title": "Interleukin-6"
+      },
+      {
+        "section_id": "Sec17",
+        "title": "(untitled body section)"
+      },
+      {
+        "section_id": "Sec18",
+        "title": "Interleukin-8"
+      },
+      {
+        "section_id": "Sec19",
+        "title": "Interleukin-17"
+      },
+      {
+        "section_id": "Sec20",
+        "title": "Interleukin-23"
+      },
+      {
+        "section_id": "Sec21",
+        "title": "Interleukin-33"
+      },
+      {
+        "section_id": "Sec22",
+        "title": "Recombinant and engineered interleukins"
+      },
+      {
+        "section_id": "Sec23",
+        "title": "Interleukin-2"
+      },
+      {
+        "section_id": "Sec24",
+        "title": "Interleukin-10"
+      },
+      {
+        "section_id": "Sec25",
+        "title": "Interleukin-12"
+      },
+      {
+        "section_id": "Sec26",
+        "title": "Interleukin-15"
+      },
+      {
+        "section_id": "Sec27",
+        "title": "Interleukin-18"
+      },
+      {
+        "section_id": "Sec28",
+        "title": "Interleukin-23 and interleukin-36"
+      },
+      {
+        "section_id": "Sec29",
+        "title": "Complementing ACT"
+      },
+      {
+        "section_id": "Sec30",
+        "title": "Interleukin-2"
+      },
+      {
+        "section_id": "Sec31",
+        "title": "Interleukin-8"
+      },
+      {
+        "section_id": "Sec32",
+        "title": "Interleukin-12"
+      },
+      {
+        "section_id": "Sec33",
+        "title": "Interleukin-7"
+      },
+      {
+        "section_id": "Sec34",
+        "title": "Interleukin-15"
+      },
+      {
+        "section_id": "Sec35",
+        "title": "Interleukin-23"
+      },
+      {
+        "section_id": "Sec36",
+        "title": "Outlook"
+      },
+      {
+        "section_id": "Sec37",
+        "title": "Conclusion"
+      },
+      {
+        "section_id": "Sec38",
+        "title": "(untitled body section)"
+      }
+    ],
+    "figure_status": "all_main_figure_captions_read_images_not_visually_inspected",
+    "body_words": 11902,
+    "closely_read_sections": [
+      "Sec10",
+      "Sec11",
+      "Sec12",
+      "Sec13",
+      "Sec14",
+      "Sec15",
+      "Sec16",
+      "Sec18",
+      "Sec19",
+      "Sec20",
+      "Sec21",
+      "Sec22",
+      "Sec23",
+      "Sec24",
+      "Sec25",
+      "Sec26",
+      "Sec27",
+      "Sec28",
+      "Sec36",
+      "Sec37"
+    ],
+    "reading_method": "Complete main-body reading, including boxed prose and conclusions, completed in two passes: initial whole-text structural reading with complete targeted sections, followed by contiguous reading of every previously omitted middle sentence of the other body paragraphs. Paragraph opening/closing sentences outside the previously complete sections were also re-read in full to eliminate possible earlier display-truncation gaps. All main figure captions read; original figure pixels not visually inspected. This is full body reading and argument analysis, not sentence-level copyediting or independent verification of every cited primary study. See full-reading-completion.md.",
+    "date_checked": "2026-10-29",
+    "article_type_confirmed": "narrative review; not systematic review/meta-analysis/consensus statement",
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8173513/fullTextXML",
+    "previous_read_status": "full_text_structural_review_plus_targeted_close_reading",
+    "completion_date": "2026-10-29",
+    "completion_log": "full-reading-completion.md",
+    "analysis_file": "analyses/group-a.md",
+    "jif": 60.7,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "publisher_url": "https://www.nature.com/articles/s41568-021-00363-z",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "A06",
+    "title": "Glomerulonephritis: immunopathogenesis and immunotherapy",
+    "authors": "Anders HJ, Kitching AR, Leung N, Romagnani P.",
+    "year": 2023,
+    "journal": "Nature Reviews Immunology",
+    "doi": "10.1038/s41577-022-00816-y",
+    "pmcid": "PMC9838307",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9838307/",
+    "article_type": "review-article",
+    "read_status": "full_body_read_and_argument_analysed",
+    "sections_read": [
+      {
+        "section_id": "Sec1",
+        "title": "Introduction"
+      },
+      {
+        "section_id": "Sec2",
+        "title": "Key features of glomerular anatomy and function"
+      },
+      {
+        "section_id": "Sec3",
+        "title": "Clinical presentation and diagnosis of GN"
+      },
+      {
+        "section_id": "Sec4",
+        "title": "(untitled body section)"
+      },
+      {
+        "section_id": "Sec5",
+        "title": "Lesion patterns and histological signs"
+      },
+      {
+        "section_id": "Sec6",
+        "title": "Pathophysiology-based classification"
+      },
+      {
+        "section_id": "Sec7",
+        "title": "Infection-related GN"
+      },
+      {
+        "section_id": "Sec8",
+        "title": "Risk factors and epidemiology"
+      },
+      {
+        "section_id": "Sec9",
+        "title": "In situ immune complex formation"
+      },
+      {
+        "section_id": "Sec10",
+        "title": "Deposition of circulating immune complexes"
+      },
+      {
+        "section_id": "Sec11",
+        "title": "Direct cytotoxic effects of pathogens"
+      },
+      {
+        "section_id": "Sec12",
+        "title": "Targets for immunotherapy"
+      },
+      {
+        "section_id": "Sec13",
+        "title": "Autoimmune GN"
+      },
+      {
+        "section_id": "Sec14",
+        "title": "Risk factors and epidemiology"
+      },
+      {
+        "section_id": "Sec15",
+        "title": "Immunopathogenesis"
+      },
+      {
+        "section_id": "Sec16",
+        "title": "Immunopathology"
+      },
+      {
+        "section_id": "Sec17",
+        "title": "Targets for immunotherapy"
+      },
+      {
+        "section_id": "Sec18",
+        "title": "Alloimmune GN"
+      },
+      {
+        "section_id": "Sec19",
+        "title": "Risk factors and epidemiology"
+      },
+      {
+        "section_id": "Sec20",
+        "title": "Immunopathogenesis and immunopathology"
+      },
+      {
+        "section_id": "Sec21",
+        "title": "Targets for immunotherapy"
+      },
+      {
+        "section_id": "Sec22",
+        "title": "Autoinflammatory GN"
+      },
+      {
+        "section_id": "Sec23",
+        "title": "Immunopathology"
+      },
+      {
+        "section_id": "Sec24",
+        "title": "Targets for immunotherapy"
+      },
+      {
+        "section_id": "Sec25",
+        "title": "Monoclonal gammopathy-related GN"
+      },
+      {
+        "section_id": "Sec26",
+        "title": "Risk factors and immunopathology"
+      },
+      {
+        "section_id": "Sec27",
+        "title": "Targets for immunotherapy"
+      },
+      {
+        "section_id": "Sec28",
+        "title": "Concluding remarks"
+      }
+    ],
+    "figure_status": "all_main_figure_captions_read_images_not_visually_inspected",
+    "body_words": 9164,
+    "closely_read_sections": [
+      "Sec1",
+      "Sec2",
+      "Sec3",
+      "Sec5",
+      "Sec6",
+      "Sec28"
+    ],
+    "reading_method": "Complete main-body reading, including boxed prose and conclusions, completed in two passes: initial whole-text structural reading with complete targeted sections, followed by contiguous reading of every previously omitted middle sentence of the other body paragraphs. Paragraph opening/closing sentences outside the previously complete sections were also re-read in full to eliminate possible earlier display-truncation gaps. All main figure captions read; original figure pixels not visually inspected. This is full body reading and argument analysis, not sentence-level copyediting or independent verification of every cited primary study. See full-reading-completion.md.",
+    "date_checked": "2026-10-29",
+    "article_type_confirmed": "narrative review; not systematic review/meta-analysis/consensus statement",
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9838307/fullTextXML",
+    "previous_read_status": "full_text_structural_review_plus_targeted_close_reading",
+    "completion_date": "2026-10-29",
+    "completion_log": "full-reading-completion.md",
+    "analysis_file": "analyses/group-a.md",
+    "jif": 62.2,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "publisher_url": "https://www.nature.com/articles/s41577-022-00816-y",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "A07",
+    "title": "The unique properties of IgG4 and its roles in health and disease",
+    "authors": "Rispens T, Huijbers MG.",
+    "year": 2023,
+    "journal": "Nature Reviews Immunology",
+    "doi": "10.1038/s41577-023-00871-z",
+    "pmcid": "PMC10123589",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10123589/",
+    "article_type": "review-article",
+    "read_status": "full_body_read_and_argument_analysed",
+    "sections_read": [
+      {
+        "section_id": "Sec1",
+        "title": "Introduction"
+      },
+      {
+        "section_id": "Sec2",
+        "title": "Development of an IgG4 response"
+      },
+      {
+        "section_id": "Sec3",
+        "title": "(untitled body section)"
+      },
+      {
+        "section_id": "Sec4",
+        "title": "Structure and function of IgG4"
+      },
+      {
+        "section_id": "Sec5",
+        "title": "Fc-dependent effector functions"
+      },
+      {
+        "section_id": "Sec6",
+        "title": "Fab-arm exchange"
+      },
+      {
+        "section_id": "Sec7",
+        "title": "(untitled body section)"
+      },
+      {
+        "section_id": "Sec8",
+        "title": "Glycosylation"
+      },
+      {
+        "section_id": "Sec9",
+        "title": "Physiological roles of IgG4"
+      },
+      {
+        "section_id": "Sec10",
+        "title": "Allergic responses"
+      },
+      {
+        "section_id": "Sec11",
+        "title": "Parasitic infections"
+      },
+      {
+        "section_id": "Sec12",
+        "title": "IgG4-dependent pathology"
+      },
+      {
+        "section_id": "Sec13",
+        "title": "IgG4 autoimmune diseases"
+      },
+      {
+        "section_id": "Sec14",
+        "title": "Antitumour responses"
+      },
+      {
+        "section_id": "Sec15",
+        "title": "Anti-biologic responses"
+      },
+      {
+        "section_id": "Sec16",
+        "title": "IgG4-related diseases"
+      },
+      {
+        "section_id": "Sec17",
+        "title": "Future directions"
+      }
+    ],
+    "figure_status": "all_main_figure_captions_read_images_not_visually_inspected",
+    "body_words": 8761,
+    "closely_read_sections": [
+      "Sec16",
+      "Sec17"
+    ],
+    "reading_method": "Complete main-body reading, including boxed prose and conclusions, completed in two passes: initial whole-text structural reading with complete targeted sections, followed by contiguous reading of every previously omitted middle sentence of the other body paragraphs. Paragraph opening/closing sentences outside the previously complete sections were also re-read in full to eliminate possible earlier display-truncation gaps. All main figure captions read; original figure pixels not visually inspected. This is full body reading and argument analysis, not sentence-level copyediting or independent verification of every cited primary study. See full-reading-completion.md.",
+    "date_checked": "2026-10-29",
+    "article_type_confirmed": "narrative review; not systematic review/meta-analysis/consensus statement",
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10123589/fullTextXML",
+    "previous_read_status": "full_text_structural_review_plus_targeted_close_reading",
+    "completion_date": "2026-10-29",
+    "completion_log": "full-reading-completion.md",
+    "analysis_file": "analyses/group-a.md",
+    "jif": 62.2,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "publisher_url": "https://www.nature.com/articles/s41577-023-00871-z",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "A08",
+    "title": "Targeting IL-6 trans-signalling: past, present and future prospects",
+    "authors": "Rose-John S, Jenkins BJ, Garbers C, Moll JM, Scheller J.",
+    "year": 2023,
+    "journal": "Nature Reviews Immunology",
+    "doi": "10.1038/s41577-023-00856-y",
+    "pmcid": "PMC10108826",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10108826/",
+    "article_type": "review-article",
+    "read_status": "full_body_read_and_argument_analysed",
+    "sections_read": [
+      {
+        "section_id": "Sec1",
+        "title": "Introduction"
+      },
+      {
+        "section_id": "Sec2",
+        "title": "The advent of IL-6 trans-signalling"
+      },
+      {
+        "section_id": "Sec3",
+        "title": "Development of IL-6 signalling inhibitors"
+      },
+      {
+        "section_id": "Sec4",
+        "title": "(untitled body section)"
+      },
+      {
+        "section_id": "Sec5",
+        "title": "An IL-6 trans-signalling inhibitor: sgp130Fc"
+      },
+      {
+        "section_id": "Sec6",
+        "title": "Preclinical and clinical development of olamkicept"
+      },
+      {
+        "section_id": "Sec7",
+        "title": "Next-generation inhibitors of IL-6 trans-signalling"
+      },
+      {
+        "section_id": "Sec8",
+        "title": "Conclusions and future prospects"
+      }
+    ],
+    "figure_status": "all_main_figure_captions_read_images_not_visually_inspected",
+    "body_words": 8644,
+    "closely_read_sections": [
+      "Sec8"
+    ],
+    "reading_method": "Complete main-body reading, including boxed prose and conclusions, completed in two passes: initial whole-text structural reading with complete targeted sections, followed by contiguous reading of every previously omitted middle sentence of the other body paragraphs. Paragraph opening/closing sentences outside the previously complete sections were also re-read in full to eliminate possible earlier display-truncation gaps. All main figure captions read; original figure pixels not visually inspected. This is full body reading and argument analysis, not sentence-level copyediting or independent verification of every cited primary study. See full-reading-completion.md.",
+    "date_checked": "2026-10-29",
+    "article_type_confirmed": "narrative review; not systematic review/meta-analysis/consensus statement",
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10108826/fullTextXML",
+    "previous_read_status": "full_text_structural_review_plus_targeted_close_reading",
+    "completion_date": "2026-10-29",
+    "completion_log": "full-reading-completion.md",
+    "analysis_file": "analyses/group-a.md",
+    "jif": 62.2,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "publisher_url": "https://www.nature.com/articles/s41577-023-00856-y",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "A09",
+    "title": "The biology of TREM receptors",
+    "authors": "Colonna M.",
+    "year": 2023,
+    "journal": "Nature Reviews Immunology",
+    "doi": "10.1038/s41577-023-00837-1",
+    "pmcid": "PMC9904274",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9904274/",
+    "article_type": "review-article",
+    "read_status": "full_body_read_and_argument_analysed",
+    "sections_read": [
+      {
+        "section_id": "Sec1",
+        "title": "Introduction"
+      },
+      {
+        "section_id": "Sec2",
+        "title": "The TREM family of receptors"
+      },
+      {
+        "section_id": "Sec3",
+        "title": "TREMs are evolutionary conserved"
+      },
+      {
+        "section_id": "Sec4",
+        "title": "TREM signalling as part of an integrated network"
+      },
+      {
+        "section_id": "Sec5",
+        "title": "Biology of TREM1"
+      },
+      {
+        "section_id": "Sec6",
+        "title": "TREM1: an amplifier of inflammation in pathogenic infections"
+      },
+      {
+        "section_id": "Sec7",
+        "title": "(untitled body section)"
+      },
+      {
+        "section_id": "Sec8",
+        "title": "Soluble TREM1 is a biomarker and a potential treatment in sepsis"
+      },
+      {
+        "section_id": "Sec9",
+        "title": "TREM1 sustains non-infectious inflammation"
+      },
+      {
+        "section_id": "Sec10",
+        "title": "TREM1 is a pathogenic factor in autoimmunity"
+      },
+      {
+        "section_id": "Sec11",
+        "title": "TREM1 contributes to cancer inflammation"
+      },
+      {
+        "section_id": "Sec12",
+        "title": "Biology of TREM2"
+      },
+      {
+        "section_id": "Sec13",
+        "title": "TREM2 is a lipid-binding receptor"
+      },
+      {
+        "section_id": "Sec14",
+        "title": "TREM2 impacts microglia and osteoclast functions"
+      },
+      {
+        "section_id": "Sec15",
+        "title": "Microglia require TREM2 to restrain Alzheimer disease pathology"
+      },
+      {
+        "section_id": "Sec16",
+        "title": "TREM2 sustains microglial processing of myelin"
+      },
+      {
+        "section_id": "Sec17",
+        "title": "Soluble TREM2 as a predictor of Alzheimer disease pathology"
+      },
+      {
+        "section_id": "Sec18",
+        "title": "TREM2 involvement in metabolic disorders and atherosclerosis"
+      },
+      {
+        "section_id": "Sec19",
+        "title": "A TREM2–lipid connection in skin macrophages"
+      },
+      {
+        "section_id": "Sec20",
+        "title": "TREM2 in cancer"
+      },
+      {
+        "section_id": "Sec21",
+        "title": "A function for TREM2 in tissue repair versus inflammation"
+      },
+      {
+        "section_id": "Sec22",
+        "title": "Other TREM family members"
+      },
+      {
+        "section_id": "Sec23",
+        "title": "TREML4"
+      },
+      {
+        "section_id": "Sec24",
+        "title": "TREML1"
+      },
+      {
+        "section_id": "Sec25",
+        "title": "TREML2"
+      },
+      {
+        "section_id": "Sec26",
+        "title": "TREM family members expressed solely in mice"
+      },
+      {
+        "section_id": "Sec27",
+        "title": "Concluding remarks"
+      }
+    ],
+    "figure_status": "all_main_figure_captions_read_images_not_visually_inspected",
+    "body_words": 9201,
+    "closely_read_sections": [
+      "Sec18",
+      "Sec19",
+      "Sec20",
+      "Sec21",
+      "Sec27"
+    ],
+    "reading_method": "Complete main-body reading, including boxed prose and conclusions, completed in two passes: initial whole-text structural reading with complete targeted sections, followed by contiguous reading of every previously omitted middle sentence of the other body paragraphs. Paragraph opening/closing sentences outside the previously complete sections were also re-read in full to eliminate possible earlier display-truncation gaps. All main figure captions read; original figure pixels not visually inspected. This is full body reading and argument analysis, not sentence-level copyediting or independent verification of every cited primary study. See full-reading-completion.md.",
+    "date_checked": "2026-10-29",
+    "article_type_confirmed": "narrative review; not systematic review/meta-analysis/consensus statement",
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9904274/fullTextXML",
+    "previous_read_status": "full_text_structural_review_plus_targeted_close_reading",
+    "completion_date": "2026-10-29",
+    "completion_log": "full-reading-completion.md",
+    "analysis_file": "analyses/group-a.md",
+    "jif": 62.2,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "publisher_url": "https://www.nature.com/articles/s41577-023-00837-1",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "A10",
+    "title": "Tissue-specific macrophages: how they develop and choreograph tissue biology",
+    "authors": "Mass E, Nimmerjahn F, Kierdorf K, Schlitzer A.",
+    "year": 2023,
+    "journal": "Nature Reviews Immunology",
+    "doi": "10.1038/s41577-023-00848-y",
+    "pmcid": "PMC10017071",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10017071/",
+    "article_type": "review-article",
+    "read_status": "full_body_read_and_argument_analysed",
+    "sections_read": [
+      {
+        "section_id": "Sec1",
+        "title": "Introduction"
+      },
+      {
+        "section_id": "Sec2",
+        "title": "(untitled body section)"
+      },
+      {
+        "section_id": "Sec3",
+        "title": "Ontogeny and tissue-specific function"
+      },
+      {
+        "section_id": "Sec4",
+        "title": "(untitled body section)"
+      },
+      {
+        "section_id": "Sec5",
+        "title": "Macrophages in internal organs and tissues"
+      },
+      {
+        "section_id": "Sec6",
+        "title": "(untitled body section)"
+      },
+      {
+        "section_id": "Sec7",
+        "title": "Central nervous system macrophages"
+      },
+      {
+        "section_id": "Sec8",
+        "title": "Bone-marrow macrophages"
+      },
+      {
+        "section_id": "Sec9",
+        "title": "Liver macrophages"
+      },
+      {
+        "section_id": "Sec10",
+        "title": "Macrophages in barrier tissues"
+      },
+      {
+        "section_id": "Sec11",
+        "title": "Lung macrophages"
+      },
+      {
+        "section_id": "Sec12",
+        "title": "Gut macrophages"
+      },
+      {
+        "section_id": "Sec13",
+        "title": "Skin and oral mucosa macrophages"
+      },
+      {
+        "section_id": "Sec14",
+        "title": "Macrophage development throughout life"
+      },
+      {
+        "section_id": "Sec15",
+        "title": "Conserved functions across tissues"
+      },
+      {
+        "section_id": "Sec16",
+        "title": "Core functions and functional heterogeneity of macrophages"
+      },
+      {
+        "section_id": "Sec17",
+        "title": "Subtissular macrophage niches"
+      },
+      {
+        "section_id": "Sec18",
+        "title": "Organ-specific immunity"
+      },
+      {
+        "section_id": "Sec19",
+        "title": "Physiological versus pathogenic inflammation"
+      },
+      {
+        "section_id": "Sec20",
+        "title": "Connecting macrophage core functions and autoimmunity"
+      },
+      {
+        "section_id": "Sec21",
+        "title": "Outlook and future directions"
+      },
+      {
+        "section_id": "Sec22",
+        "title": "(untitled body section)"
+      },
+      {
+        "section_id": "Sec23",
+        "title": "(untitled body section)"
+      }
+    ],
+    "figure_status": "all_main_figure_captions_read_images_not_visually_inspected",
+    "body_words": 10241,
+    "closely_read_sections": [
+      "Sec16",
+      "Sec17",
+      "Sec21"
+    ],
+    "reading_method": "Complete main-body reading, including boxed prose and conclusions, completed in two passes: initial whole-text structural reading with complete targeted sections, followed by contiguous reading of every previously omitted middle sentence of the other body paragraphs. Paragraph opening/closing sentences outside the previously complete sections were also re-read in full to eliminate possible earlier display-truncation gaps. All main figure captions read; original figure pixels not visually inspected. This is full body reading and argument analysis, not sentence-level copyediting or independent verification of every cited primary study. See full-reading-completion.md.",
+    "date_checked": "2026-10-29",
+    "article_type_confirmed": "narrative review; not systematic review/meta-analysis/consensus statement",
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10017071/fullTextXML",
+    "previous_read_status": "full_text_structural_review_plus_targeted_close_reading",
+    "completion_date": "2026-10-29",
+    "completion_log": "full-reading-completion.md",
+    "analysis_file": "analyses/group-a.md",
+    "jif": 62.2,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "publisher_url": "https://www.nature.com/articles/s41577-023-00848-y",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "B01",
+    "title": "The technological landscape and applications of single-cell multi-omics",
+    "first_author": "Baysoy A",
+    "year": 2023,
+    "journal": "Nature Reviews Molecular Cell Biology",
+    "doi": "10.1038/s41580-023-00615-w",
+    "pmcid": "PMC10242609",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10242609/",
+    "article_type": "review-article",
+    "read_status": "full_body_and_figure_captions_read_in_chunks",
+    "sections_read": [
+      "Introduction",
+      "The landscape of single-cell multi-omics",
+      "Integrating genome and transcriptome",
+      "Integrating transcriptome and epigenome",
+      "Integrating transcriptome and proteome",
+      "Other multi-omics modalities",
+      "Multi-omics goes spatial",
+      "Imaging-based technologies",
+      "Sequencing-based technologies",
+      "Laser capture microdissection-based technologies",
+      "Research and clinical applications of single-cell multi-omics",
+      "Tracing cell lineages",
+      "Production of cell-type atlases of various organs",
+      "Tumour immunology and cancer genetics",
+      "Computational tools used for integration of multi-omics data",
+      "Conclusions and future perspective"
+    ],
+    "figure_status": "all_figure_captions_read; images_not_visually_inspected",
+    "text_chars": 78744,
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10242609/fullTextXML",
+    "narrative_eligibility": "Review article; thematic synthesis with no systematic-review or meta-analysis protocol; verified from full body",
+    "read_limitations": "Reference list entries and supplements not independently read; scientific claims not individually reverified against primary studies; metadata and body read for writing analysis.",
+    "access_date": "2026-10-29",
+    "analysis_file": "analyses/group-b.md",
+    "jif": 118.0,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "publisher_url": "https://www.nature.com/articles/s41580-023-00615-w",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "B02",
+    "title": "Autophagy and autophagy-related pathways in cancer",
+    "first_author": "Debnath J",
+    "year": 2023,
+    "journal": "Nature Reviews Molecular Cell Biology",
+    "doi": "10.1038/s41580-023-00585-z",
+    "pmcid": "PMC9980873",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9980873/",
+    "article_type": "review-article",
+    "read_status": "full_body_and_figure_captions_read_in_chunks",
+    "sections_read": [
+      "Introduction",
+      "Suppression of tumour development",
+      "Evidence for autophagy in tumour suppression",
+      "Selective autophagy in tumour suppression",
+      "Roles in tumour progression",
+      "Autophagy promotes cancer following oncogenic activation",
+      "Autophagy and tumour metabolism",
+      "Dual roles of autophagy in metastasis",
+      "Roles in the tumour microenvironment",
+      "Autophagy supports host–tumour metabolic cooperation",
+      "Autophagy supports the function of cancer-associated fibroblasts",
+      "Secretory autophagy",
+      "Autophagy and tumour immunity",
+      "ATG proteins in alternative pathways",
+      "LC3-associated processes in tumour development",
+      "Autophagic membranes as signalling platforms",
+      "Autophagy-independent roles of ATG proteins in tumorigenesis",
+      "Conclusions and perspectives"
+    ],
+    "figure_status": "all_figure_captions_read; images_not_visually_inspected",
+    "text_chars": 85356,
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9980873/fullTextXML",
+    "narrative_eligibility": "Review article; thematic synthesis with no systematic-review or meta-analysis protocol; verified from full body",
+    "read_limitations": "Reference list entries and supplements not independently read; scientific claims not individually reverified against primary studies; metadata and body read for writing analysis.",
+    "access_date": "2026-10-29",
+    "analysis_file": "analyses/group-b.md",
+    "jif": 118.0,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "publisher_url": "https://www.nature.com/articles/s41580-023-00585-z",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "B03",
+    "title": "An expanded lexicon for the ubiquitin code",
+    "first_author": "Dikic I",
+    "year": 2023,
+    "journal": "Nature Reviews Molecular Cell Biology",
+    "doi": "10.1038/s41580-022-00543-1",
+    "pmcid": "PMC9595094",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9595094/",
+    "article_type": "review-article",
+    "read_status": "full_body_and_figure_captions_read_in_chunks",
+    "sections_read": [
+      "Introduction",
+      "Ubiquitylation beyond Lys",
+      "Writers forging ester bonds between ubiquitin and Ser or Thr hydroxyls",
+      "Endogenous eukaryotic ubiquitylation of non-protein molecules",
+      "Erasing ester and thioester ubiquitin linkages",
+      "Pathogen-induced ubiquitylation",
+      "Phosphoribose-linked Ser ubiquitylation",
+      "Deamidation of ubiquitin and NEDD8",
+      "Ubiquitylation of lipopolysaccharides",
+      "Viral impact on the ubiquitin code",
+      "Advances in understanding readers",
+      "Readers that regulate numerous different ubiquitylated proteins",
+      "Ubiquitin-modified histone H2B is recognized by multiple readers",
+      "Allosteric regulation of ubiquitin-modified proteins",
+      "Concluding remarks and future challenges"
+    ],
+    "figure_status": "all_figure_captions_read; images_not_visually_inspected",
+    "text_chars": 75718,
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9595094/fullTextXML",
+    "narrative_eligibility": "Review article; thematic synthesis with no systematic-review or meta-analysis protocol; verified from full body",
+    "read_limitations": "Reference list entries and supplements not independently read; scientific claims not individually reverified against primary studies; metadata and body read for writing analysis.",
+    "access_date": "2026-10-29",
+    "analysis_file": "analyses/group-b.md",
+    "jif": 118.0,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "publisher_url": "https://www.nature.com/articles/s41580-022-00543-1",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "B04",
+    "title": "Phosphoinositides as membrane organizers",
+    "first_author": "Posor Y",
+    "year": 2022,
+    "journal": "Nature Reviews Molecular Cell Biology",
+    "doi": "10.1038/s41580-022-00490-x",
+    "pmcid": "PMC9117997",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9117997/",
+    "article_type": "review-article",
+    "read_status": "full_body_and_figure_captions_read_in_chunks",
+    "sections_read": [
+      "Introduction",
+      "Exocytic and endocytic membrane dynamics",
+      "Secretory membrane traffic",
+      "PtdIns4P-mediated control of secretory carrier formation",
+      "Vesicle exocytosis",
+      "Endocytosis",
+      "Clathrin-mediated endocytosis",
+      "Clathrin-independent endocytosis",
+      "Dynamics of endosomes",
+      "Establishing early endosomal membrane identity",
+      "Phosphoinositides in endocytic recycling",
+      "Phosphoinositides in degradative sorting and endosomal maturation",
+      "Autolysosomal system",
+      "Phosphoinositides in autophagy",
+      "Phosphoinositide regulation of autophagosome formation",
+      "Phosphoinositide regulation of autophagosome–lysosome fusion",
+      "Lysosome dynamics and activity",
+      "Phosphoinositides couple lysosome dynamics and nutrient signalling",
+      "Phosphoinositides in lysosome reformation",
+      "Membrane contact sites",
+      "Phosphoinositides control MCS formation",
+      "Lipid transfer at MCSs",
+      "Conclusions and perspectives"
+    ],
+    "figure_status": "all_figure_captions_read; images_not_visually_inspected",
+    "text_chars": 108731,
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9117997/fullTextXML",
+    "narrative_eligibility": "Review article; thematic synthesis with no systematic-review or meta-analysis protocol; verified from full body",
+    "read_limitations": "Reference list entries and supplements not independently read; scientific claims not individually reverified against primary studies; metadata and body read for writing analysis.",
+    "access_date": "2026-10-29",
+    "analysis_file": "analyses/group-b.md",
+    "jif": 118.0,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "publisher_url": "https://www.nature.com/articles/s41580-022-00490-x",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "B05",
+    "title": "Human organoids: model systems for human biology and medicine",
+    "first_author": "Kim J",
+    "year": 2020,
+    "journal": "Nature Reviews Molecular Cell Biology",
+    "doi": "10.1038/s41580-020-0259-3",
+    "pmcid": "PMC7339799",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7339799/",
+    "article_type": "review-article",
+    "read_status": "full_body_and_figure_captions_read_in_chunks",
+    "sections_read": [
+      "Introduction",
+      "The diversity of biological model systems",
+      "Model organisms",
+      "The need for human-cell-based models",
+      "Human model systems for human biology",
+      "The introduction of human iPSC technology",
+      "iPSC-derived organoid models",
+      "Derivation of the first mouse and human intestinal organoids",
+      "Generation of other AdSC-derived organoids",
+      "Biomedical applications",
+      "Human brain development and Zika virus",
+      "Human AdSC-derived organoids in the study of infection biology",
+      "Organoids for cystic fibrosis and the living cancer atlas",
+      "Genetic engineering in human cells",
+      "Opportunities and challenges",
+      "Bridging the gap between animal models and humans",
+      "Variability and single-cell profiling",
+      "Pros and cons of increasing cellular complexity",
+      "Assessing interactions with other organs and the environment",
+      "Conclusions"
+    ],
+    "figure_status": "all_figure_captions_read; images_not_visually_inspected",
+    "text_chars": 60621,
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7339799/fullTextXML",
+    "narrative_eligibility": "Review article; thematic synthesis with no systematic-review or meta-analysis protocol; verified from full body",
+    "read_limitations": "Reference list entries and supplements not independently read; scientific claims not individually reverified against primary studies; metadata and body read for writing analysis.",
+    "access_date": "2026-10-29",
+    "analysis_file": "analyses/group-b.md",
+    "jif": 118.0,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "publisher_url": "https://www.nature.com/articles/s41580-020-0259-3",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "B06",
+    "title": "Beyond assembly: the increasing flexibility of single-molecule sequencing technology",
+    "first_author": "Hook PW",
+    "year": 2023,
+    "journal": "Nature Reviews Genetics",
+    "doi": "10.1038/s41576-023-00600-1",
+    "pmcid": "PMC10169143",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10169143/",
+    "article_type": "review-article",
+    "read_status": "full_body_and_figure_captions_read_in_chunks",
+    "sections_read": [
+      "Introduction",
+      "Insights without whole-genome sequencing",
+      "PCR enrichment",
+      "Hybridization capture sequencing",
+      "Cas-mediated enrichment",
+      "Adaptive sampling",
+      "Additional methods",
+      "Mapping protein–DNA interactions",
+      "Measuring chromatin accessibility with methyltransferase footprinting",
+      "Directly mapping protein–DNA interactions",
+      "Measuring chromosome conformation",
+      "Short reads on single-molecule platforms",
+      "Fast: portability and speed",
+      "Good: multimodal measurements",
+      "Good: accuracy",
+      "Cheap: increasing throughput",
+      "Conclusions and future perspectives"
+    ],
+    "figure_status": "all_figure_captions_read; images_not_visually_inspected",
+    "text_chars": 57419,
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10169143/fullTextXML",
+    "narrative_eligibility": "Review article; thematic synthesis with no systematic-review or meta-analysis protocol; verified from full body",
+    "read_limitations": "Reference list entries and supplements not independently read; scientific claims not individually reverified against primary studies; metadata and body read for writing analysis.",
+    "access_date": "2026-10-29",
+    "analysis_file": "analyses/group-b.md",
+    "jif": 51.4,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "publisher_url": "https://www.nature.com/articles/s41576-023-00600-1",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "B07",
+    "title": "Human-specific genetics: new tools to explore the molecular and cellular basis of human evolution",
+    "first_author": "Pollen AA",
+    "year": 2023,
+    "journal": "Nature Reviews Genetics",
+    "doi": "10.1038/s41576-022-00568-4",
+    "pmcid": "PMC9897628",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9897628/",
+    "article_type": "review-article",
+    "read_status": "full_body_and_figure_captions_read_in_chunks",
+    "sections_read": [
+      "Introduction",
+      "Comparative great ape genomics",
+      "Genome-scale divergence between humans and our closest living relatives",
+      "Comparative genomic analyses to identify human-specific changes with functional consequences",
+      "Ancient DNA: archaic hominin genomes provide insight into modern human evolution",
+      "Functional genomic comparisons",
+      "Functional genomic comparisons reveal patterns of gene expression evolution",
+      "Cell atlases to map and interpret human-specific genetic features",
+      "Single-cell genomic methods can illuminate developmental differences between apes",
+      "Models for functional studies",
+      "Functional studies of human-specific changes that impact gene regulation",
+      "Functional studies of human-specific changes that impact protein function",
+      "Stem cell models for functional experiments in ape genetic and cellular contexts",
+      "Organoid models to study the evolution of human development (human evo-devo)",
+      "Overview of comparative iPSC studies",
+      "Establishing human and ape iPSCs",
+      "Recapitulation of species differences in gene expression",
+      "Comparison of neuronal development and maturation",
+      "Comparison of neural crest and mesoderm-derived cells",
+      "Fused iPSCs to study cis-regulatory divergence",
+      "New genetic approaches",
+      "CRISPR–Cas systems for exploring human-specific variants",
+      "CRISPR–Cas screens with single-cell resolution",
+      "Systematic analysis of human-specific genetic changes",
+      "Conclusions and future perspectives"
+    ],
+    "figure_status": "all_figure_captions_read; images_not_visually_inspected",
+    "text_chars": 90041,
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9897628/fullTextXML",
+    "narrative_eligibility": "Review article; thematic synthesis with no systematic-review or meta-analysis protocol; verified from full body",
+    "read_limitations": "Reference list entries and supplements not independently read; scientific claims not individually reverified against primary studies; metadata and body read for writing analysis.",
+    "access_date": "2026-10-29",
+    "analysis_file": "analyses/group-b.md",
+    "jif": 51.4,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "publisher_url": "https://www.nature.com/articles/s41576-022-00568-4",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "B08",
+    "title": "The genetics of obesity: from discovery to biology",
+    "first_author": "Loos RJF",
+    "year": 2022,
+    "journal": "Nature Reviews Genetics",
+    "doi": "10.1038/s41576-021-00414-z",
+    "pmcid": "PMC8459824",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8459824/",
+    "article_type": "review-article",
+    "read_status": "full_body_and_figure_captions_read_in_chunks",
+    "sections_read": [
+      "Introduction",
+      "Gene discovery approaches",
+      "Gene discovery for monogenic obesity",
+      "Gene discovery for polygenic obesity",
+      "From genes to biology",
+      "The leptin–melanocortin pathway and MC4R",
+      "Other neuronal circuits and molecules linked to severe obesity",
+      "Insights from genetic loci linked to common obesity",
+      "Converging results from monogenic and polygenic forms of obesity",
+      "From genes to clinical care",
+      "Use of genotype information in treatment of obesity",
+      "Use of genotype information in prediction of obesity",
+      "Conclusions and future perspectives"
+    ],
+    "figure_status": "all_figure_captions_read; images_not_visually_inspected",
+    "text_chars": 56619,
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8459824/fullTextXML",
+    "narrative_eligibility": "Review article; thematic synthesis with no systematic-review or meta-analysis protocol; verified from full body",
+    "read_limitations": "Reference list entries and supplements not independently read; scientific claims not individually reverified against primary studies; metadata and body read for writing analysis.",
+    "access_date": "2026-10-29",
+    "analysis_file": "analyses/group-b.md",
+    "jif": 51.4,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "publisher_url": "https://www.nature.com/articles/s41576-021-00414-z",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "B09",
+    "title": "Deciphering cell-cell interactions and communication from gene expression",
+    "first_author": "Armingol E",
+    "year": 2021,
+    "journal": "Nature Reviews Genetics",
+    "doi": "10.1038/s41576-020-00292-x",
+    "pmcid": "PMC7649713",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7649713/",
+    "article_type": "review-article",
+    "read_status": "full_body_and_figure_captions_read_in_chunks",
+    "sections_read": [
+      "Introduction",
+      "Insights from RNA-based CCI analyses",
+      "Interactions drive cellular differentiation and organ development",
+      "Cell-type communication in tissue and organ homeostasis",
+      "Immune interactions in disease",
+      "Deciphering CCC",
+      "Building from PPIs",
+      "Which communication pathways are cells using?",
+      "Distinguishing which pair of cells are more likely to interact",
+      "A growing toolbox to facilitate CCC analysis",
+      "Assessing predicted CCC mechanisms",
+      "Computational minimization of false discoveries",
+      "Experimental validation",
+      "Challenges and future directions",
+      "Multi-omics integration",
+      "Adding a spatial dimension",
+      "Adding a temporal dimension",
+      "Shedding light on interspecies interactions",
+      "Predicting and manipulating phenotypes",
+      "Conclusions"
+    ],
+    "figure_status": "all_figure_captions_read; images_not_visually_inspected",
+    "text_chars": 69727,
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7649713/fullTextXML",
+    "narrative_eligibility": "Review article; thematic synthesis with no systematic-review or meta-analysis protocol; verified from full body",
+    "read_limitations": "Reference list entries and supplements not independently read; scientific claims not individually reverified against primary studies; metadata and body read for writing analysis.",
+    "access_date": "2026-10-29",
+    "analysis_file": "analyses/group-b.md",
+    "jif": 51.4,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "publisher_url": "https://www.nature.com/articles/s41576-020-00292-x",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "B10",
+    "title": "The influence of evolutionary history on human health and disease",
+    "first_author": "Benton ML",
+    "year": 2021,
+    "journal": "Nature Reviews Genetics",
+    "doi": "10.1038/s41576-020-00305-9",
+    "pmcid": "PMC7787134",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7787134/",
+    "article_type": "review-article",
+    "read_status": "full_body_and_figure_captions_read_in_chunks",
+    "sections_read": [
+      "Introduction",
+      "Macroevolutionary imprints on human disease",
+      "Systems involved in disease have ancient origins",
+      "Medical implications",
+      "Human-specific evolution",
+      "Human adaptation, trade-offs and disease",
+      "Medical implications",
+      "Recent human demographic history",
+      "Most genetic variants are young, but have diverse histories",
+      "Medical implications",
+      "Conclusions and future perspectives"
+    ],
+    "figure_status": "all_figure_captions_read; images_not_visually_inspected",
+    "text_chars": 74377,
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7787134/fullTextXML",
+    "narrative_eligibility": "Review article; thematic synthesis with no systematic-review or meta-analysis protocol; verified from full body",
+    "read_limitations": "Reference list entries and supplements not independently read; scientific claims not individually reverified against primary studies; metadata and body read for writing analysis.",
+    "access_date": "2026-10-29",
+    "analysis_file": "analyses/group-b.md",
+    "jif": 51.4,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "publisher_url": "https://www.nature.com/articles/s41576-020-00305-9",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "C01",
+    "title": "Shaping the brain vasculature in development and disease in the single-cell era",
+    "authors": "Wälchli T, Bisschop J, Carmeliet P, Zadeh G, Monnier PP, De Bock K, Radovanovic I.",
+    "year": 2023,
+    "online_publication_date": "2023-03-20",
+    "journal": "Nature Reviews Neuroscience",
+    "doi": "10.1038/s41583-023-00684-y",
+    "pmcid": "PMC10026800",
+    "pmid": "36941369",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10026800/",
+    "publisher_url": "https://www.nature.com/articles/s41583-023-00684-y",
+    "article_type": "Narrative Review / Review Article",
+    "article_type_basis": "PubMed review indexing and full-body narrative structure; XML review-article",
+    "read_status": "Full main-text body including conclusion and all figure captions read; figures not visually inspected; cited primary studies and supplementary files not independently fully read",
+    "sections_read": [
+      "Introduction",
+      "Modes of neovascularization",
+      "Sprouting angiogenesis",
+      "Vasculogenesis and intussusception",
+      "ECs and PVCs in the NVU and BBB",
+      "NVL molecules",
+      "Angiogenesis and brain development",
+      "Embryonic CNS angiogenesis",
+      "Cellular mechanisms during embryonic brain development",
+      "General molecular mechanisms during embryonic brain development",
+      "CNS-specific molecular mechanisms during embryonic brain development",
+      "Postnatal CNS angiogenesis",
+      "Cellular angiogenic mechanisms during postnatal brain development",
+      "General angiogenic molecular mechanisms during postnatal brain development",
+      "CNS-specific angiogenic molecular mechanisms during postnatal brain development",
+      "Summary",
+      "Angiogenesis in brain tumours",
+      "Glial brain tumours",
+      "Modes of neovascularization",
+      "Vascular co-option",
+      "Sprouting angiogenesis",
+      "Bone marrow-derived vasculogenesis",
+      "Intussusception",
+      "Glioma stem cell to EC and glioma stem cell to pericyte transdifferentiation",
+      "Vasculogenic mimicry",
+      "Developmental pathways in glial tumours",
+      "General molecular mechanisms reactivated in glial brain tumour angiogenesis",
+      "CNS-specific molecular mechanisms reactivated in glial brain tumour angiogenesis",
+      "Molecular mechanisms in glial brain tumour vasculature at the single-cell level",
+      "A developmental look at glial brain tumours",
+      "Angiogenesis in brain AVMs",
+      "Brain AVMs",
+      "Hereditary brain and peripheral AVMs",
+      "Hereditary haemorrhagic telangiectasia",
+      "Capillary malformation–AVM syndrome",
+      "Sporadic brain and peripheral AVMs",
+      "Developmental pathways in brain AVMs",
+      "General molecular mechanisms reactivated in brain AVMs",
+      "CNS-specific molecular mechanisms in brain AVMs",
+      "Molecular mechanisms in brain AVM vasculature at the single-cell level",
+      "A developmental look at brain AVMs",
+      "Perspectives and conclusion",
+      "Supplementary information"
+    ],
+    "figure_status": "Captions read; figure pixels not inspected",
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "title": "Modes of vessel formation during brain development, in brain tumours and in brain AVMs."
+      },
+      {
+        "label": "Fig. 2",
+        "title": "Neurovascular link molecules affecting endothelial tip cell sprouting during vascular brain development, in brain tumours and in brain AVMs."
+      },
+      {
+        "label": "Fig. 3",
+        "title": "Structural and molecular mechanisms of angiogenesis at the embryonic, postnatal and adult stages of vascular brain development."
+      },
+      {
+        "label": "Fig. 4",
+        "title": "Angiogenesis during brain development, in glial brain tumours and in brain AVMs."
+      },
+      {
+        "label": "Fig. 5",
+        "title": "Molecular mechanisms regulating the vasculature during initiation and progression of glial brain tumours."
+      },
+      {
+        "label": "Fig. 6",
+        "title": "Molecular mechanisms regulating the vasculature during initiation and progression of brain AVMs."
+      }
+    ],
+    "read_date": "2026-10-29",
+    "fulltext_source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10026800/fullTextXML",
+    "analysis_file": "analyses/group-c.md",
+    "jif": 29.0,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10026800/fullTextXML",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "C02",
+    "title": "Dynamic influences on the neural encoding of social valence",
+    "authors": "Padilla-Coreano N, Tye KM, Zelikowsky M.",
+    "year": 2022,
+    "online_publication_date": "2022-07-12",
+    "journal": "Nature Reviews Neuroscience",
+    "doi": "10.1038/s41583-022-00609-1",
+    "pmcid": "PMC9997616",
+    "pmid": "35831442",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9997616/",
+    "publisher_url": "https://www.nature.com/articles/s41583-022-00609-1",
+    "article_type": "Narrative Review / Review Article",
+    "article_type_basis": "PubMed review indexing and full-body narrative structure; XML research-article differs from publisher Review Article label, publisher label checked",
+    "read_status": "Full main-text body including conclusion and all figure captions read; figures not visually inspected; cited primary studies and supplementary files not independently fully read",
+    "sections_read": [
+      "Social valence",
+      "Social attributes and their perception",
+      "Perception of auditory social cues.",
+      "Perception of olfactory social cues.",
+      "Social cues of other modalities.",
+      "Social rank and valence assignment",
+      "Cortical encoding of social rank.",
+      "Subcortical encoding of social rank.",
+      "Circuits modulating hierarchy updating.",
+      "Social memory and valence assignment",
+      "Hippocampal circuits for recognition.",
+      "Other circuits for social memory.",
+      "Impacts of social isolation",
+      "Acute social isolation.",
+      "Chronic social isolation.",
+      "An integrated social homeostasis model.",
+      "Conclusions and looking forward"
+    ],
+    "figure_status": "Captions read; figure pixels not inspected",
+    "figures": [
+      {
+        "label": "Fig. 1 |",
+        "title": "social alignment: a coarse parameterization of interactions between the self and other with positive or negative valence."
+      },
+      {
+        "label": "Fig. 2 |",
+        "title": "Factors influencing social valence assignment and circuits underlying those factors."
+      },
+      {
+        "label": "Fig. 3 |",
+        "title": "A model of the temporal effects of social isolation."
+      }
+    ],
+    "read_date": "2026-10-29",
+    "fulltext_source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9997616/fullTextXML",
+    "analysis_file": "analyses/group-c.md",
+    "jif": 29.0,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9997616/fullTextXML",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "C03",
+    "title": "Emerging roles for CNS fibroblasts in health, injury and disease",
+    "authors": "Dorrier CE, Jones HE, Pintarić L, Siegenthaler JA, Daneman R.",
+    "year": 2022,
+    "online_publication_date": "2021-10-20",
+    "journal": "Nature Reviews Neuroscience",
+    "doi": "10.1038/s41583-021-00525-w",
+    "pmcid": "PMC8527980",
+    "pmid": "34671105",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8527980/",
+    "publisher_url": "https://www.nature.com/articles/s41583-021-00525-w",
+    "article_type": "Narrative Review / Review Article",
+    "article_type_basis": "PubMed review indexing and full-body narrative structure; XML review-article",
+    "read_status": "Full main-text body including conclusion and all figure captions read; figures not visually inspected; cited primary studies and supplementary files not independently fully read",
+    "sections_read": [
+      "Introduction",
+      "Localization of fibroblasts in the CNS",
+      "Perivascular spaces",
+      "Meningeal fibroblasts form the distinct layers of the meninges",
+      "Fibroblasts are present in the choroid plexus stroma",
+      "CNS fibroblast origins and diversity",
+      "CNS fibroblast roles in health",
+      "CNS fibroblasts in disease",
+      "Meningeal inflammation",
+      "Fibrotic scarring",
+      "Spinal cord injury",
+      "Traumatic brain injury",
+      "Stroke",
+      "Multiple sclerosis",
+      "Microbial infection",
+      "Retinopathies",
+      "Neurodegenerative diseases",
+      "Choroid plexus stroma and immune cells",
+      "Conclusions",
+      "Acknowledgements",
+      "Author contributions",
+      "Competing interests",
+      "Footnotes",
+      "Contributor Information",
+      "References"
+    ],
+    "figure_status": "Captions read; figure pixels not inspected",
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "title": "Localization of fibroblasts in the adult mouse brain."
+      },
+      {
+        "label": "Fig. 2",
+        "title": "Development of fibroblasts in different regions of the CNS."
+      },
+      {
+        "label": "Fig. 3",
+        "title": "Organization of the glial and fibrotic scars."
+      }
+    ],
+    "read_date": "2026-10-29",
+    "fulltext_source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8527980/fullTextXML",
+    "analysis_file": "analyses/group-c.md",
+    "jif": 29.0,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8527980/fullTextXML",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "C04",
+    "title": "Sensory modality-specific wiring of thalamocortical circuits",
+    "authors": "Guillamón-Vivancos T, Aníbal-Martínez M, Puche-Aroca L, Martini FJ, López-Bendito G.",
+    "year": 2025,
+    "online_publication_date": "2025-07-30",
+    "journal": "Nature Reviews Neuroscience",
+    "doi": "10.1038/s41583-025-00945-y",
+    "pmcid": "PMC7619050",
+    "pmid": "40745219",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7619050/",
+    "publisher_url": "https://www.nature.com/articles/s41583-025-00945-y",
+    "article_type": "Narrative Review / Review Article",
+    "article_type_basis": "PubMed review indexing and full-body narrative structure; XML research-article differs from publisher Review Article label, publisher label checked",
+    "read_status": "Full main-text body including conclusion and all figure captions read; figures not visually inspected; cited primary studies and supplementary files not independently fully read",
+    "sections_read": [
+      "Introduction",
+      "Development of thalamic sensory modality nuclei: Transcriptional control of neuronal identity",
+      "Early patterning and regionalization of the thalamus",
+      "Transcriptional Programs of Thalamic Differentiation",
+      "“Outside-in” model of thalamic neurogenesis",
+      "Indirect neurogenesis in the thalamus",
+      "Shh-dependent and Shh-independent molecular trajectories",
+      "First evidence of hierarchical order of sensory modalities",
+      "Shared lineages between thalamic neurons and astrocytes",
+      "Toward a molecular logic of thalamic differentiation",
+      "Mechanisms of sensory thalamocortical circuits development: Thalamus-derived signals",
+      "Thalamic waves",
+      "Thalamic molecular codes",
+      "Navigation towards the cortex and early cortical interactions",
+      "Thalamic axonal pathfinding",
+      "Cortical control of thalamic ingrowth",
+      "Thalamic influence on cortical development",
+      "Sub-thalamic influence in the development of sensory modality thalamocortical circuits",
+      "Early plasticity of thalamocortical circuits: Intra-modal and cross-modal",
+      "Intra-modal plasticity",
+      "Cross-modal plasticity",
+      "Future perspectives"
+    ],
+    "figure_status": "Captions read; figure pixels not inspected",
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "title": "Distinct thalamic nuclei relay sensory-modality specific information to the corresponding sensory cortices."
+      },
+      {
+        "label": "Fig. 2",
+        "title": "Thalamus formation and regionalization."
+      },
+      {
+        "label": "Fig. 3",
+        "title": "The role of thalamic waves in sensory cortical map development."
+      },
+      {
+        "label": "Fig. 4",
+        "title": "Thalamocortical axon navigation through the ventral telencephalon towards the cortex."
+      },
+      {
+        "label": "Fig. 5",
+        "title": "Developmental switch from multimodal to unimodal configuration in sensory circuits."
+      },
+      {
+        "label": "Fig. 6",
+        "title": "Thalamocortical plasticity."
+      }
+    ],
+    "read_date": "2026-10-29",
+    "fulltext_source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7619050/fullTextXML",
+    "analysis_file": "analyses/group-c.md",
+    "jif": 29.0,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7619050/fullTextXML",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "C05",
+    "title": "Cognitive and behavioural flexibility: neural mechanisms and clinical considerations",
+    "authors": "Uddin LQ.",
+    "year": 2021,
+    "online_publication_date": "2021-02-03",
+    "journal": "Nature Reviews Neuroscience",
+    "doi": "10.1038/s41583-021-00428-w",
+    "pmcid": "PMC7856857",
+    "pmid": "33536614",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7856857/",
+    "publisher_url": "https://www.nature.com/articles/s41583-021-00428-w",
+    "article_type": "Narrative Review / Review Article",
+    "article_type_basis": "PubMed review indexing and full-body narrative structure; XML review-article",
+    "read_status": "Full main-text body including conclusion and all figure captions read; figures not visually inspected; cited primary studies and supplementary files not independently fully read",
+    "sections_read": [
+      "Introduction",
+      "Components of flexibility",
+      "Neural substrates of flexibility",
+      "Cognitive flexibility in humans",
+      "Behavioural flexibility in animals",
+      "Brain dynamics supporting flexibility",
+      "Brain variability and flexibility",
+      "Flexibility in clinical conditions",
+      "Flexibility in developmental disorders",
+      "Flexibility in adolescence and midlife",
+      "Flexibility in neurological disorders",
+      "Drugs and training of flexibility",
+      "Pharmacology supporting flexibility",
+      "Interventions to improve flexibility",
+      "Effects of bilingualism on flexibility",
+      "Summary and future directions"
+    ],
+    "figure_status": "Captions read; figure pixels not inspected",
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "title": "Core cognitive processes and brain network interactions underlying flexibility in the human brain."
+      },
+      {
+        "label": "Fig. 2",
+        "title": "Brain dynamics underlying individual differences in flexibility."
+      },
+      {
+        "label": "Fig. 3",
+        "title": "Quantifying brain signal variability."
+      }
+    ],
+    "read_date": "2026-10-29",
+    "fulltext_source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7856857/fullTextXML",
+    "analysis_file": "analyses/group-c.md",
+    "jif": 29.0,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7856857/fullTextXML",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "C06",
+    "title": "Metformin: update on mechanisms of action and repurposing potential",
+    "authors": "Foretz M, Guigas B, Viollet B.",
+    "year": 2023,
+    "online_publication_date": "2023-05-02",
+    "journal": "Nature Reviews Endocrinology",
+    "doi": "10.1038/s41574-023-00833-4",
+    "pmcid": "PMC10153049",
+    "pmid": "37130947",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10153049/",
+    "publisher_url": "https://www.nature.com/articles/s41574-023-00833-4",
+    "article_type": "Narrative Review / Review Article",
+    "article_type_basis": "PubMed review indexing and full-body narrative structure; XML review-article",
+    "read_status": "Full main-text body including conclusion and all figure captions read; figures not visually inspected; cited primary studies and supplementary files not independently fully read",
+    "sections_read": [
+      "Introduction",
+      "Paradigm changes in glucoregulatory actions",
+      "Metformin target organs",
+      "Gastrointestinal system",
+      "Brown adipose tissue",
+      "Metformin target organelles",
+      "AMPK-dependent and AMPK-independent mechanisms",
+      "New glucose-lowering mechanisms of metformin",
+      "Lysosomal PEN2–ATP6AP1 axis",
+      "Mitochondrial glycerol-3-phosphate dehydrogenase",
+      "Mitochondrial respiratory chain complex IV",
+      "Let-7 microRNA",
+      "Metformin and microbiota interactions",
+      "Modulation of microbial communities",
+      "Metformin–microbiota relationship",
+      "Metformin intolerance",
+      "Metformin and the immune system",
+      "Dampening of (meta)inflammation",
+      "Prevention of inflammaging",
+      "Action on immunomodulation",
+      "Tuberculosis",
+      "Cancer",
+      "Repurposing metformin",
+      "An anticancer agent",
+      "Inflammatory and immune-mediated diseases",
+      "Ageing",
+      "Conclusions",
+      "Acknowledgements",
+      "Author contributions",
+      "Peer review",
+      "Peer review information",
+      "Competing interests",
+      "Footnotes",
+      "References"
+    ],
+    "figure_status": "Captions read; figure pixels not inspected",
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "title": "Proposed mechanisms for metformin-induced reductions in blood levels of glucose."
+      },
+      {
+        "label": "Fig. 2",
+        "title": "Anti-inflammatory and immunomodulatory effects of metformin."
+      }
+    ],
+    "read_date": "2026-10-29",
+    "fulltext_source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10153049/fullTextXML",
+    "analysis_file": "analyses/group-c.md",
+    "jif": 39.1,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10153049/fullTextXML",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "C07",
+    "title": "The role of insufficient sleep and circadian misalignment in obesity",
+    "authors": "Chaput JP, McHill AW, Cox RC, Broussard JL, Dutil C, da Costa BGG, Sampasa-Kanyinga H, Wright KP.",
+    "year": 2023,
+    "online_publication_date": "2022-10-24",
+    "journal": "Nature Reviews Endocrinology",
+    "doi": "10.1038/s41574-022-00747-7",
+    "pmcid": "PMC9590398",
+    "pmid": "36280789",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9590398/",
+    "publisher_url": "https://www.nature.com/articles/s41574-022-00747-7",
+    "article_type": "Narrative Review / Review Article",
+    "article_type_basis": "PubMed review indexing and full-body narrative structure; XML review-article",
+    "read_status": "Full main-text body including conclusion and all figure captions read; figures not visually inspected; cited primary studies and supplementary files not independently fully read",
+    "sections_read": [
+      "Introduction",
+      "Sleep disruption in modern society",
+      "Historical sleeping patterns",
+      "Modern working patterns",
+      "Screen time",
+      "Sleep-disrupting substances",
+      "Modern emotional stressors and sleep",
+      "Temporal variation in human physiology",
+      "Energy metabolism",
+      "The constant routine",
+      "Energy expenditure and appetite hormones",
+      "24-h variation",
+      "Energy expenditure",
+      "Appetite hormones",
+      "Impact of insufficient sleep",
+      "Increased energy expenditure",
+      "Controlled energy intake",
+      "Uncontrolled energy intake",
+      "Mechanisms beyond appetite hormones",
+      "Impact of circadian misalignment",
+      "Energy expenditure",
+      "Food intake, physical activity and food timing",
+      "Appetite hormones",
+      "Combined effects",
+      "Circadian misalignment and obesity risk",
+      "Obesity and its effect on sleep",
+      "Potential strategies to improve sleep",
+      "Physical activity",
+      "Eat well and avoid eating at night",
+      "Have brighter days and dimmer nights",
+      "Avoid caffeine late in the day",
+      "Have a nap",
+      "Limit alcohol consumption and do not smoke",
+      "Get treatment",
+      "Conclusions"
+    ],
+    "figure_status": "Captions read; figure pixels not inspected",
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "title": "Energy expenditure in healthy adults is influenced by both sleep and circadian processes."
+      },
+      {
+        "label": "Fig. 2",
+        "title": "The appetite-stimulating hormone ghrelin and the satiety hormones leptin and PYY are affected by energy intake, sleep and circadian rhythm in healthy adults."
+      },
+      {
+        "label": "Fig. 3",
+        "title": "Model of changes in appetite hormones, hunger and energy intake in response to insufficient sleep."
+      },
+      {
+        "label": "Fig. 4",
+        "title": "Insufficient sleep affects energy intake and energy expenditure, which leads to a positive energy balance and the risk of weight gain."
+      },
+      {
+        "label": "Fig. 5",
+        "title": "Circadian misalignment affects energy intake and appetite hormones, which potentially leads to a positive energy balance and the risk of weight gain."
+      }
+    ],
+    "read_date": "2026-10-29",
+    "fulltext_source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9590398/fullTextXML",
+    "analysis_file": "analyses/group-c.md",
+    "jif": 39.1,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9590398/fullTextXML",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "C08",
+    "title": "Lipid droplet biogenesis and functions in health and disease",
+    "authors": "Zadoorian A, Du X, Yang H.",
+    "year": 2023,
+    "online_publication_date": "2023-05-23",
+    "journal": "Nature Reviews Endocrinology",
+    "doi": "10.1038/s41574-023-00845-0",
+    "pmcid": "PMC10204695",
+    "pmid": "37221402",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204695/",
+    "publisher_url": "https://www.nature.com/articles/s41574-023-00845-0",
+    "article_type": "Narrative Review / Review Article",
+    "article_type_basis": "PubMed review indexing and full-body narrative structure; XML review-article",
+    "read_status": "Full main-text body including conclusion and all figure captions read; figures not visually inspected; cited primary studies and supplementary files not independently fully read",
+    "sections_read": [
+      "Introduction",
+      "Lipid droplet biogenesis",
+      "Cytoplasmic lipid droplets",
+      "Nuclear lipid droplets",
+      "Luminal lipid droplets",
+      "Lipid droplet biogenesis as a response to cellular stress",
+      "Lipid droplets in health and disease",
+      "Obesity",
+      "Lipodystrophy",
+      "Non-alcoholic fatty liver disease",
+      "Pancreatic steatosis: T2DM, pancreatitis, pancreatic cancer",
+      "Neurodegeneration",
+      "Bacterial and viral infection",
+      "Cancer",
+      "Cardiovascular diseases",
+      "Therapeutic strategies",
+      "Conclusions",
+      "Supplementary information",
+      "Acknowledgements",
+      "Author contributions",
+      "Peer review",
+      "Peer review information",
+      "Competing interests",
+      "Footnotes",
+      "Supplementary information",
+      "References",
+      "Associated Data",
+      "Supplementary Materials"
+    ],
+    "figure_status": "Captions read; figure pixels not inspected",
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "title": "Proposed mechanisms of eukaryotic lipid droplet biogenesis."
+      },
+      {
+        "label": "Fig. 2",
+        "title": "Postulated chronology of cellular stress-induced lipid droplet biogenesis."
+      }
+    ],
+    "read_date": "2026-10-29",
+    "fulltext_source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10204695/fullTextXML",
+    "analysis_file": "analyses/group-c.md",
+    "jif": 39.1,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10204695/fullTextXML",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "C09",
+    "title": "The health effects of vitamin D supplementation: evidence from human studies",
+    "authors": "Bouillon R, Manousaki D, Rosen C, Trajanoska K, Rivadeneira F, Richards JB.",
+    "year": 2022,
+    "online_publication_date": "2021-11-23",
+    "journal": "Nature Reviews Endocrinology",
+    "doi": "10.1038/s41574-021-00593-z",
+    "pmcid": "PMC8609267",
+    "pmid": "34815552",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8609267/",
+    "publisher_url": "https://www.nature.com/articles/s41574-021-00593-z",
+    "article_type": "Narrative Review / Review Article",
+    "article_type_basis": "PubMed review indexing and full-body narrative structure; XML review-article",
+    "read_status": "Full main-text body including conclusion and all figure captions read; figures not visually inspected; cited primary studies and supplementary files not independently fully read",
+    "sections_read": [
+      "Introduction",
+      "RCTs: 2017–2020",
+      "Mendelian randomization studies",
+      "Effects of vitamin D on health outcomes",
+      "T2DM",
+      "Evidence from RCTs",
+      "Evidence from Mendelian randomization",
+      "Vitamin D and T2DM — summary",
+      "Cancer",
+      "Evidence from RCTs",
+      "Evidence from Mendelian randomization",
+      "Vitamin D and cancer — summary",
+      "Cardiovascular events",
+      "Major cardiovascular events",
+      "Hypertension",
+      "Vitamin D and cardiovascular disease — summary",
+      "Musculoskeletal effects and falls",
+      "Vitamin D and bone health",
+      "Vitamin D and muscle function or falls",
+      "Vitamin D and musculoskeletal effects — summary",
+      "Lung function and respiratory effects",
+      "Vitamin D and respiratory infections or lung function",
+      "Vitamin D and COVID-19",
+      "Vitamin D and asthma",
+      "Vitamin D and respiratory effects — summary",
+      "Autoimmune diseases",
+      "Pregnancy",
+      "Patients in intensive care",
+      "Effects of vitamin D supplementation on safety outcomes",
+      "Effects of vitamin D supplementation on mortality",
+      "Discordance between studies",
+      "Future Mendelian randomization studies",
+      "Conclusions",
+      "Supplementary information"
+    ],
+    "figure_status": "Captions read; figure pixels not inspected",
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "title": "The many plausible target tissues and effects of the vitamin D endocrine system."
+      }
+    ],
+    "read_date": "2026-10-29",
+    "fulltext_source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8609267/fullTextXML",
+    "analysis_file": "analyses/group-c.md",
+    "jif": 39.1,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8609267/fullTextXML",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "C10",
+    "title": "Management challenges and therapeutic advances in congenital adrenal hyperplasia",
+    "authors": "Mallappa A, Merke DP.",
+    "year": 2022,
+    "online_publication_date": "2022-04-11",
+    "journal": "Nature Reviews Endocrinology",
+    "doi": "10.1038/s41574-022-00655-w",
+    "pmcid": "PMC8999997",
+    "pmid": "35411073",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8999997/",
+    "publisher_url": "https://www.nature.com/articles/s41574-022-00655-w",
+    "article_type": "Narrative Review / Review Article",
+    "article_type_basis": "PubMed review indexing and full-body narrative structure; XML review-article",
+    "read_status": "Full main-text body including conclusion and all figure captions read; figures not visually inspected; cited primary studies and supplementary files not independently fully read",
+    "sections_read": [
+      "Introduction",
+      "Pathophysiology",
+      "Currently available treatments",
+      "Glucocorticoid therapy",
+      "Mineralocorticoid therapy",
+      "Management challenges",
+      "Biochemical monitoring",
+      "Adrenal crisis",
+      "Childhood growth and development",
+      "Cardiometabolic morbidity",
+      "Risk for low bone mineral density",
+      "Tumour formation and infertility",
+      "Novel therapies",
+      "New ways to replace glucocorticoids",
+      "New ways to suppress adrenal androgens",
+      "HPA axis suppression",
+      "Surgical adrenalectomy",
+      "Chemical adrenolytic therapy",
+      "Cell-based therapies",
+      "Gene therapy",
+      "Conclusions",
+      "Author contributions",
+      "Peer review",
+      "Peer review information",
+      "Competing interests",
+      "Footnotes",
+      "References"
+    ],
+    "figure_status": "Captions read; figure pixels not inspected",
+    "figures": [
+      {
+        "label": "Fig. 1",
+        "title": "Hormonal alterations in classic CAH."
+      },
+      {
+        "label": "Fig. 2",
+        "title": "Adrenal hyperplasia with extensive adrenocortical reticularis."
+      },
+      {
+        "label": "Fig. 3",
+        "title": "Cortisol and synthetic glucocorticoid profiles over 24 hours."
+      },
+      {
+        "label": "Fig. 4",
+        "title": "Chemical structures of current oral glucocorticoid and mineralocorticoid preparations used in the management of classic congenital adrenal hyperplasia."
+      },
+      {
+        "label": "Fig. 5",
+        "title": "Novel therapeutic approaches in classic CAH."
+      }
+    ],
+    "read_date": "2026-10-29",
+    "fulltext_source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8999997/fullTextXML",
+    "analysis_file": "analyses/group-c.md",
+    "jif": 39.1,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8999997/fullTextXML",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "D01",
+    "title": "Flow-induced reprogramming of endothelial cells in atherosclerosis",
+    "first_author": "Tamargo IA",
+    "year": 2023,
+    "journal": "Nature Reviews Cardiology",
+    "doi": "10.1038/s41569-023-00883-1",
+    "pmcid": "PMC10206587",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10206587/",
+    "article_type": "review-article",
+    "read_status": "full_body_read_and_argument_analysed",
+    "sections_read": [
+      "Introduction",
+      "Atherosclerosis preferentially develops at sites of disturbed flow.",
+      "Atherosclerosis preferentially develops at sites of disturbed flow",
+      "Vascular haemodynamics",
+      "Shear stress on endothelial cells",
+      "Animal models of flow-induced atherosclerosis",
+      "Models of atherosclerosis induced by disturbed flow.",
+      "In vitro flow models",
+      "Blood flow regulates endothelial function",
+      "Mechanosensors and mechanotransduction",
+      "Mechanosensors and mechanosignal transduction pathways in endothelial cells.",
+      "PIEZO1",
+      "Plexin D1",
+      "Junctional mechanosensory complex",
+      "Integrins",
+      "Flow-sensitive transcription factors",
+      "Omics approaches to study endothelial cells",
+      "Disturbed-flow-induced reprogramming of endothelial cells",
+      "Single-cell RNA sequencing reveals disturbed-flow-induced reprogramming of endothelial cells.",
+      "Therapeutic implications in atherosclerosis",
+      "Conclusions"
+    ],
+    "figure_status": "main_figure_captions_read_images_not_visually_inspected",
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10206587/fullTextXML",
+    "word_count": 8470,
+    "reading_method": "Complete main-body reading, including boxed prose and conclusions, completed in two passes: initial whole-text structural reading with complete targeted sections, followed by contiguous reading of every previously omitted middle sentence of the other body paragraphs. Paragraph opening/closing sentences outside the previously complete sections were also re-read in full to eliminate possible earlier display-truncation gaps. All main figure captions read; original figure pixels not visually inspected. This is full body reading and argument analysis, not sentence-level copyediting or independent verification of every cited primary study. See full-reading-completion.md.",
+    "date_checked": "2026-10-29",
+    "article_type_confirmed": "Narrative Review; checked full text, abstract self-description and publisher article categories where present.",
+    "analysis_file": "analyses/group-d.md",
+    "previous_read_status": "full_text_structural_review_plus_targeted_close_reading",
+    "completion_date": "2026-10-29",
+    "completion_log": "full-reading-completion.md",
+    "jif": 50.2,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "publisher_url": "https://www.nature.com/articles/s41569-023-00883-1",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "D02",
+    "title": "The molecular and metabolic landscape of iron and ferroptosis in cardiovascular disease",
+    "first_author": "Fang X",
+    "year": 2023,
+    "journal": "Nature Reviews Cardiology",
+    "doi": "10.1038/s41569-022-00735-4",
+    "pmcid": "PMC9252571",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9252571/",
+    "article_type": "review-article",
+    "read_status": "full_body_read_and_argument_analysed",
+    "sections_read": [
+      "Introduction",
+      "Discovery of ferroptosis",
+      "Molecular and metabolic drivers of ferroptosis",
+      "Metabolic pathways implicated in ferroptosis.",
+      "Iron metabolism and ferroptosis in the heart",
+      "Regulation of iron homeostasis in the cardiovascular system",
+      "The metabolism of cardiac iron and haem regulates ferroptosis.",
+      "Iron metabolism in ferroptosis",
+      "Iron overload-associated cardiac disorders",
+      "Ineffective erythropoiesis and transfusion-induced iron overload",
+      "Anthracycline-induced cardiotoxicity",
+      "Dietary iron overload",
+      "Glutathione metabolism and ferroptosis in the heart",
+      "Lipid metabolism and ferroptosis in the heart",
+      "Mitochondria and cardiac ferroptosis",
+      "The regulatory role of mitochondria in ferroptosis.",
+      "Other pathways that regulate ferroptosis",
+      "Ferroptosis in cardiovascular disease",
+      "Myocardial ischaemia–reperfusion injury",
+      "Anthracycline cardiotoxicity",
+      "Diabetic cardiomyopathy",
+      "Sepsis‑induced cardiac injury",
+      "Hypertrophic cardiomyopathy",
+      "Putative link between ferroptosis and arrhythmia",
+      "Other cardiovascular-related diseases",
+      "Ferroptosis as a promising treatment target",
+      "Ferrostatin 1, liproxstatin 1 and antioxidants",
+      "Iron chelators and iron chelation therapy",
+      "GSH precursors",
+      "Other compounds that can affect cardiac ferroptosis",
+      "Limitations",
+      "Conclusions"
+    ],
+    "figure_status": "main_figure_captions_read_images_not_visually_inspected",
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9252571/fullTextXML",
+    "word_count": 10195,
+    "reading_method": "Complete main-body reading, including boxed prose and conclusions, completed in two passes: initial whole-text structural reading with complete targeted sections, followed by contiguous reading of every previously omitted middle sentence of the other body paragraphs. Paragraph opening/closing sentences outside the previously complete sections were also re-read in full to eliminate possible earlier display-truncation gaps. All main figure captions read; original figure pixels not visually inspected. This is full body reading and argument analysis, not sentence-level copyediting or independent verification of every cited primary study. See full-reading-completion.md.",
+    "date_checked": "2026-10-29",
+    "article_type_confirmed": "Narrative Review; checked full text, abstract self-description and publisher article categories where present.",
+    "analysis_file": "analyses/group-d.md",
+    "previous_read_status": "full_text_structural_review_plus_targeted_close_reading",
+    "completion_date": "2026-10-29",
+    "completion_log": "full-reading-completion.md",
+    "jif": 50.2,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "publisher_url": "https://www.nature.com/articles/s41569-022-00735-4",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "D03",
+    "title": "Artificial intelligence-enhanced electrocardiography in cardiovascular disease management",
+    "first_author": "Siontis KC",
+    "year": 2021,
+    "journal": "Nature Reviews Cardiology",
+    "doi": "10.1038/s41569-020-00503-2",
+    "pmcid": "PMC7848866",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7848866/",
+    "article_type": "review-article",
+    "read_status": "full_body_conclusions_figure_captions_and_tables_read_in_chunks",
+    "sections_read": [
+      "Introduction",
+      "Deep-learning methods applied to the ECG",
+      "Fully automated interpretation of ECGs",
+      "The ECG as a deep phenotyping tool",
+      "Detection of LV systolic dysfunction",
+      "Detection of silent AF from a sinus-rhythm ECG",
+      "AI-enabled ECG and rhythm tools in AF care",
+      "Detection of HCM",
+      "Detection of hyperkalaemia",
+      "Antiarrhythmic drug management",
+      "Wearable and mobile ECG technologies",
+      "Implementation of AI–ECG",
+      "Potential challenges and solutions",
+      "Conclusions"
+    ],
+    "figure_status": "all_figure_captions_read; images_not_visually_inspected",
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7848866/fullTextXML",
+    "word_count": 9508,
+    "date_read": "2026-10-29",
+    "figure_count": 4,
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7848866/fullTextXML",
+    "read_limitations": "References and supplements not independently read; original cited studies not individually reverified; analysis concerns narrative writing, not current clinical advice.",
+    "article_type_confirmed": "Narrative Review; checked full text, abstract self-description and publisher article categories where present.",
+    "analysis_file": "analyses/group-d.md",
+    "jif": 50.2,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "publisher_url": "https://www.nature.com/articles/s41569-020-00503-2",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "D04",
+    "title": "Smart wearable devices in cardiovascular care: where we are and how to move forward",
+    "first_author": "Bayoumy K",
+    "year": 2021,
+    "journal": "Nature Reviews Cardiology",
+    "doi": "10.1038/s41569-021-00522-7",
+    "pmcid": "PMC7931503",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7931503/",
+    "article_type": "review-article",
+    "read_status": "full_body_conclusions_figure_captions_and_tables_read_in_chunks",
+    "sections_read": [
+      "Introduction",
+      "Engineering principles of wearable sensors",
+      "Activity sensors",
+      "Heart rate and rhythm sensors",
+      "Blood pressure sensors",
+      "Other sensors",
+      "Wearables in cardiovascular care",
+      "Risk assessment and lifestyle interventions",
+      "Screening and diagnosis",
+      "Hypertension",
+      "Atrial fibrillation and other arrhythmias",
+      "Other diagnostic applications",
+      "Management of patients",
+      "Heart failure",
+      "Established atrial fibrillation",
+      "Coronary artery disease",
+      "QT interval measurement",
+      "Hyperkalaemia",
+      "Cardiac rehabilitation",
+      "Peripheral vascular disease",
+      "Challenges and future directions",
+      "Hardware and software accuracy and validity",
+      "Meaningful use criteria and building clinical evidence",
+      "Enacting and maintaining behavioural change",
+      "Hardware cost and payment models",
+      "Data security and governance",
+      "Data management",
+      "A practical ABCD guide for clinicians",
+      "Conclusions"
+    ],
+    "figure_status": "all_figure_captions_read; images_not_visually_inspected",
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7931503/fullTextXML",
+    "word_count": 14968,
+    "date_read": "2026-10-29",
+    "figure_count": 2,
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7931503/fullTextXML",
+    "read_limitations": "References and supplements not independently read; original cited studies not individually reverified; analysis concerns narrative writing, not current clinical advice.",
+    "article_type_confirmed": "Narrative Review; checked full text, abstract self-description and publisher article categories where present.",
+    "analysis_file": "analyses/group-d.md",
+    "jif": 50.2,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "publisher_url": "https://www.nature.com/articles/s41569-021-00522-7",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "D05",
+    "title": "Heart failure with mid-range or mildly reduced ejection fraction",
+    "first_author": "Savarese G",
+    "year": 2022,
+    "journal": "Nature Reviews Cardiology",
+    "doi": "10.1038/s41569-021-00605-5",
+    "pmcid": "PMC8420965",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8420965/",
+    "article_type": "review-article",
+    "read_status": "All main body paragraphs, conclusion, tables and figure captions read in three continuous chunks",
+    "sections_read": [
+      "Introduction",
+      "EF in heart failure",
+      "Epidemiology",
+      "Clinical characteristics of HFmrEF",
+      "Phenotype, risk of cause-specific outcomes and effect of therapies in HFrEF, HFmrEF and HFpEF.",
+      "HFmrEF clinical characteristics and similarities to HFrEF and HFpEF in major HF registries.",
+      "HFmrEF clinical characteristics and similarities to HFrEF and HFpEF in major RCTs of HF.",
+      "Prognosis",
+      "Outcomes according to EF in patients with HF in major registries and RCTs.",
+      "Phenotyping HFmrEF beyond EF",
+      "Transitioning through HFmrEF",
+      "Trajectories and changes in EF and outcomes over time in patients with HF.",
+      "Treatment of HFmrEF",
+      "Outcomes in patients with HF according to EF.",
+      "Conclusions",
+      "Acknowledgements",
+      "Author contributions",
+      "Competing interests",
+      "Footnotes",
+      "References"
+    ],
+    "figure_status": "Captions read; figure pixels not visually inspected",
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8420965/fullTextXML",
+    "word_count": 9698,
+    "read_date": "2026-10-29",
+    "supplements": "Not independently read",
+    "primary_references": "Not independently full-text audited",
+    "article_type_confirmed": "Narrative Review; checked full text, abstract self-description and publisher article categories where present.",
+    "analysis_file": "analyses/group-d.md",
+    "jif": 50.2,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "publisher_url": "https://www.nature.com/articles/s41569-021-00605-5",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "D06",
+    "title": "Irritable bowel syndrome and mental health comorbidity - approach to multidisciplinary management",
+    "first_author": "Staudacher HM",
+    "year": 2023,
+    "journal": "Nature Reviews Gastroenterology & Hepatology",
+    "doi": "10.1038/s41575-023-00794-z",
+    "pmcid": "PMC10237074",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10237074/",
+    "article_type": "review-article",
+    "read_status": "full_body_conclusions_and_captions_read_in_chunks",
+    "sections_read": [
+      "Introduction",
+      "Epidemiology, impact and shared pathophysiology",
+      "Epidemiology",
+      "Impact",
+      "Shared pathophysiology",
+      "Dysregulation of the autonomic nervous system and the HPA axis",
+      "The microbiome",
+      "Assessment and management",
+      "Medical domain",
+      "Assessment",
+      "General approach to medical treatment",
+      "Central neuromodulation",
+      "Guidelines for the treatment of individuals with IBS based on the severity of symptoms.",
+      "Key mechanistic targets and interventions that improve IBS and depression via the gut–brain axis.",
+      "Dietary domain",
+      "Assessment",
+      "General approach to dietary treatment",
+      "Standard diet",
+      "Low FODMAP dietary advice",
+      "Mediterranean diet",
+      "Psychobiotics and other emerging treatments",
+      "Psychological domain",
+      "Assessment",
+      "General approach to psychological treatment",
+      "Brain–gut behaviour therapy",
+      "Guidelines for use of digital tools",
+      "Guidelines for non-specialists and practice outside an integrated care model",
+      "Dietary screening and treatment",
+      "Psychological screening and treatment",
+      "Enhancing patient self-management",
+      "Thresholds for referral",
+      "Future research",
+      "Conclusions",
+      "Author contributions",
+      "Peer review",
+      "Peer review information",
+      "Competing interests",
+      "Footnotes",
+      "References"
+    ],
+    "figure_status": "captions_read_images_not_visually_inspected",
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10237074/fullTextXML",
+    "word_count": 9687,
+    "read_date": "2026-10-29",
+    "read_limitations": "Original cited studies and supplements not independently fully audited; no original figure visual inspection.",
+    "article_type_confirmed": "Narrative Review; checked full text, abstract self-description and publisher article categories where present.",
+    "analysis_file": "analyses/group-d.md",
+    "jif": 57.5,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "publisher_url": "https://www.nature.com/articles/s41575-023-00794-z",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "D07",
+    "title": "Global epidemiology of cirrhosis - aetiology, trends and predictions",
+    "first_author": "Huang DQ",
+    "year": 2023,
+    "journal": "Nature Reviews Gastroenterology & Hepatology",
+    "doi": "10.1038/s41575-023-00759-2",
+    "pmcid": "PMC10043867",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10043867/",
+    "article_type": "review-article",
+    "read_status": "full_body_conclusions_and_captions_read_in_chunks",
+    "sections_read": [
+      "Introduction",
+      "Prevalence of cirrhosis",
+      "Aetiologies of liver disease",
+      "Dominant reported aetiology of cirrhosis from 1993 to 2021.",
+      "Trends in the aetiology of cirrhosis",
+      "The Americas",
+      "Europe",
+      "Africa, the Eastern Mediterranean and Southeast Asia",
+      "The Western Pacific",
+      "Decompensated cirrhosis",
+      "Deaths associated with cirrhosis",
+      "Estimated age-standardized death rates due to cirrhosis in 2019 by country.",
+      "Predictions",
+      "HCV-associated cirrhosis",
+      "HBV-associated cirrhosis",
+      "Alcohol-associated cirrhosis",
+      "NAFLD-associated cirrhosis",
+      "Future directions",
+      "Conclusions",
+      "Supplementary information",
+      "Acknowledgements",
+      "Author contributions",
+      "Peer review",
+      "Peer review information",
+      "Competing interests",
+      "Footnotes",
+      "Supplementary information",
+      "References",
+      "Associated Data",
+      "Supplementary Materials"
+    ],
+    "figure_status": "captions_read_images_not_visually_inspected",
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10043867/fullTextXML",
+    "word_count": 6323,
+    "read_date": "2026-10-29",
+    "read_limitations": "Original cited studies and supplements not independently fully audited; no original figure visual inspection.",
+    "article_type_confirmed": "Narrative Review; checked full text, abstract self-description and publisher article categories where present.",
+    "analysis_file": "analyses/group-d.md",
+    "jif": 57.5,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "publisher_url": "https://www.nature.com/articles/s41575-023-00759-2",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "D08",
+    "title": "Current and future colorectal cancer screening strategies",
+    "first_author": "Shaukat A",
+    "year": 2022,
+    "journal": "Nature Reviews Gastroenterology & Hepatology",
+    "doi": "10.1038/s41575-022-00612-y",
+    "pmcid": "PMC9063618",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9063618/",
+    "article_type": "review-article",
+    "read_status": "full_body_conclusions_and_captions_read_in_chunks",
+    "sections_read": [
+      "Introduction",
+      "Stool-based tests",
+      "Faecal immunochemical test",
+      "Multitarget stool DNA test",
+      "Direct visualization tests",
+      "Colonoscopy",
+      "Flexible sigmoidoscopy",
+      "CT colonography",
+      "Images of a sessile serrated lesion on colonoscopy and a sessile serrated lesion on CT colonography.",
+      "Colon capsule",
+      "Blood-based tests",
+      "CRC screening tests in development.",
+      "Guidelines by worldwide region",
+      "Organized versus opportunistic screening",
+      "CRC screening tests in development",
+      "Blood-based tests",
+      "MRI colonography",
+      "CT capsule",
+      "The COVID-19 pandemic",
+      "Conclusions"
+    ],
+    "figure_status": "captions_read_images_not_visually_inspected",
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9063618/fullTextXML",
+    "word_count": 7986,
+    "read_date": "2026-10-29",
+    "read_limitations": "Original cited studies and supplements not independently fully audited; no original figure visual inspection.",
+    "article_type_confirmed": "Narrative Review; checked full text, abstract self-description and publisher article categories where present.",
+    "analysis_file": "analyses/group-d.md",
+    "jif": 57.5,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "publisher_url": "https://www.nature.com/articles/s41575-022-00612-y",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "D09",
+    "title": "The gut microbiome as a modulator of healthy ageing",
+    "first_author": "Ghosh TS",
+    "year": 2022,
+    "journal": "Nature Reviews Gastroenterology & Hepatology",
+    "doi": "10.1038/s41575-022-00605-x",
+    "pmcid": "PMC9035980",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9035980/",
+    "article_type": "review-article",
+    "read_status": "All main body paragraphs, conclusion, tables and figure captions read in three continuous chunks",
+    "sections_read": [
+      "Introduction",
+      "The gut microbiome in health and disease",
+      "Metabolic effects",
+      "Anti-inflammatory or immunomodulatory effects",
+      "Neurological effects",
+      "Age-related influences on the microbiome",
+      "Microorganism–host signalling as a contributor to healthy or unhealthy ageing.",
+      "Physiological, social and disease-related influences on the microbiome of older people.",
+      "Gut microbiome changes with ageing",
+      "Microbiome alterations in ageing (and unhealthy ageing).",
+      "Functional implications of microbiome alterations on host physiology in ageing.",
+      "Microbiome-based ageing interventions",
+      "Microbiome-associated interventions to prevent unhealthy ageing.",
+      "Strategies for the formulation of personalized microbiome reconstruction strategies in older people.",
+      "Conclusions and future projections",
+      "Supplementary information",
+      "Glossary",
+      "Author contributions",
+      "Peer review",
+      "Peer review information",
+      "Competing interests",
+      "Footnotes",
+      "Supplementary information",
+      "References",
+      "Associated Data",
+      "Supplementary Materials"
+    ],
+    "figure_status": "Captions read; figure pixels not visually inspected",
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9035980/fullTextXML",
+    "word_count": 9877,
+    "read_date": "2026-10-29",
+    "supplements": "Not independently read",
+    "primary_references": "Not independently full-text audited",
+    "article_type_confirmed": "Narrative Review; checked full text, abstract self-description and publisher article categories where present.",
+    "analysis_file": "analyses/group-d.md",
+    "jif": 57.5,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "publisher_url": "https://www.nature.com/articles/s41575-022-00605-x",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  },
+  {
+    "id": "D10",
+    "title": "Adaptive immunity: an emerging player in the progression of NAFLD",
+    "first_author": "Sutti S",
+    "year": 2020,
+    "journal": "Nature Reviews Gastroenterology & Hepatology",
+    "doi": "10.1038/s41575-019-0210-2",
+    "pmcid": "PMC7222953",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7222953/",
+    "article_type": "review-article",
+    "read_status": "full_body_conclusions_and_captions_read_in_chunks",
+    "sections_read": [
+      "Introduction",
+      "Innate immunity in NASH",
+      "Lymphocyte involvement in NASH",
+      "Lymphocyte aggregates.",
+      "Role of CD4+ T helper cells",
+      "Role of CD8+ cytotoxic T cells",
+      "Role of B cells",
+      "Oxidative stress and NASH immunity",
+      "Role of oxidative stress in hepatic inflammation and parenchymal injury in nonalcoholic steatohepatitis.",
+      "Innate and adaptive cell interplay",
+      "Mechanisms promoting adaptive immunity",
+      "Dendritic cells",
+      "Regulatory T cells in the liver",
+      "Extrahepatic factors",
+      "Factors involved in stimulating the onset of adaptive immune responses during the evolution of nonalcoholic steatohepatitis.",
+      "Immunity and NAFLD-associated HCC",
+      "Targeting adaptive immunity in NASH",
+      "Conclusions",
+      "Acknowledgements",
+      "Author contributions",
+      "Competing interests",
+      "Footnotes",
+      "References"
+    ],
+    "figure_status": "captions_read_images_not_visually_inspected",
+    "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7222953/fullTextXML",
+    "word_count": 8013,
+    "read_date": "2026-10-29",
+    "read_limitations": "Original cited studies and supplements not independently fully audited; no original figure visual inspection.",
+    "article_type_confirmed": "Narrative Review; checked full text, abstract self-description and publisher article categories where present.",
+    "analysis_file": "analyses/group-d.md",
+    "jif": 57.5,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "publisher_url": "https://www.nature.com/articles/s41575-019-0210-2",
+    "purpose": "writing-method study; not a substitute for cited primary evidence"
+  }
+]

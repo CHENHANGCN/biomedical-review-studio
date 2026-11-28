@@ -1,0 +1,585 @@
+﻿article_id,block_id,kind,section_path,xml_element_id,ordinal_of_kind_within_section
+N003,B0001,title,Abstract,,1
+N003,B0002,p,Abstract,P1,1
+N003,B0003,p,Main text,P2,1
+N003,B0004,p,Main text,P3,2
+N003,B0005,p,Main text,P4,3
+N003,B0006,p,Main text,P5,4
+N003,B0007,title,Main text > INPUTS TO THE NERVOUS SYSTEM,,1
+N003,B0008,p,Main text > INPUTS TO THE NERVOUS SYSTEM,P6,1
+N003,B0009,p,Main text > INPUTS TO THE NERVOUS SYSTEM,P7,2
+N003,B0010,p,Main text > INPUTS TO THE NERVOUS SYSTEM,P8,3
+N003,B0011,p,Main text > INPUTS TO THE NERVOUS SYSTEM,P9,4
+N003,B0012,title,Main text > OUTPUTS OF THE NERVOUS SYSTEM,,1
+N003,B0013,p,Main text > OUTPUTS OF THE NERVOUS SYSTEM,P10,1
+N003,B0014,p,Main text > OUTPUTS OF THE NERVOUS SYSTEM,P11,2
+N003,B0015,p,Main text > OUTPUTS OF THE NERVOUS SYSTEM,P12,3
+N003,B0016,p,Main text > OUTPUTS OF THE NERVOUS SYSTEM,P13,4
+N003,B0017,p,Main text > OUTPUTS OF THE NERVOUS SYSTEM,P14,5
+N003,B0018,p,Main text > OUTPUTS OF THE NERVOUS SYSTEM,P15,6
+N003,B0019,title,"Main text > NEURONAL REGULATION ACROSS HIERARCHIES: THE INTERCONNECTEDNESS OF LOCAL, REFLEXIVE, AND CENTRAL REGULATION",,1
+N003,B0020,p,"Main text > NEURONAL REGULATION ACROSS HIERARCHIES: THE INTERCONNECTEDNESS OF LOCAL, REFLEXIVE, AND CENTRAL REGULATION",P16,1
+N003,B0021,title,"Main text > NEURONAL REGULATION ACROSS HIERARCHIES: THE INTERCONNECTEDNESS OF LOCAL, REFLEXIVE, AND CENTRAL REGULATION > Local control",,1
+N003,B0022,p,"Main text > NEURONAL REGULATION ACROSS HIERARCHIES: THE INTERCONNECTEDNESS OF LOCAL, REFLEXIVE, AND CENTRAL REGULATION > Local control",P17,1
+N003,B0023,p,"Main text > NEURONAL REGULATION ACROSS HIERARCHIES: THE INTERCONNECTEDNESS OF LOCAL, REFLEXIVE, AND CENTRAL REGULATION > Local control",P18,2
+N003,B0024,p,"Main text > NEURONAL REGULATION ACROSS HIERARCHIES: THE INTERCONNECTEDNESS OF LOCAL, REFLEXIVE, AND CENTRAL REGULATION > Local control",P19,3
+N003,B0025,p,"Main text > NEURONAL REGULATION ACROSS HIERARCHIES: THE INTERCONNECTEDNESS OF LOCAL, REFLEXIVE, AND CENTRAL REGULATION > Local control",P20,4
+N003,B0026,title,"Main text > NEURONAL REGULATION ACROSS HIERARCHIES: THE INTERCONNECTEDNESS OF LOCAL, REFLEXIVE, AND CENTRAL REGULATION > Reflexive control",,1
+N003,B0027,p,"Main text > NEURONAL REGULATION ACROSS HIERARCHIES: THE INTERCONNECTEDNESS OF LOCAL, REFLEXIVE, AND CENTRAL REGULATION > Reflexive control",P21,1
+N003,B0028,p,"Main text > NEURONAL REGULATION ACROSS HIERARCHIES: THE INTERCONNECTEDNESS OF LOCAL, REFLEXIVE, AND CENTRAL REGULATION > Reflexive control",P22,2
+N003,B0029,p,"Main text > NEURONAL REGULATION ACROSS HIERARCHIES: THE INTERCONNECTEDNESS OF LOCAL, REFLEXIVE, AND CENTRAL REGULATION > Reflexive control",P23,3
+N003,B0030,p,"Main text > NEURONAL REGULATION ACROSS HIERARCHIES: THE INTERCONNECTEDNESS OF LOCAL, REFLEXIVE, AND CENTRAL REGULATION > Reflexive control",P24,4
+N003,B0031,p,"Main text > NEURONAL REGULATION ACROSS HIERARCHIES: THE INTERCONNECTEDNESS OF LOCAL, REFLEXIVE, AND CENTRAL REGULATION > Reflexive control",P25,5
+N003,B0032,p,"Main text > NEURONAL REGULATION ACROSS HIERARCHIES: THE INTERCONNECTEDNESS OF LOCAL, REFLEXIVE, AND CENTRAL REGULATION > Reflexive control",P26,6
+N003,B0033,p,"Main text > NEURONAL REGULATION ACROSS HIERARCHIES: THE INTERCONNECTEDNESS OF LOCAL, REFLEXIVE, AND CENTRAL REGULATION > Reflexive control",P27,7
+N003,B0034,title,"Main text > NEURONAL REGULATION ACROSS HIERARCHIES: THE INTERCONNECTEDNESS OF LOCAL, REFLEXIVE, AND CENTRAL REGULATION > Central regulation and immunoception",,1
+N003,B0035,p,"Main text > NEURONAL REGULATION ACROSS HIERARCHIES: THE INTERCONNECTEDNESS OF LOCAL, REFLEXIVE, AND CENTRAL REGULATION > Central regulation and immunoception",P28,1
+N003,B0036,p,"Main text > NEURONAL REGULATION ACROSS HIERARCHIES: THE INTERCONNECTEDNESS OF LOCAL, REFLEXIVE, AND CENTRAL REGULATION > Central regulation and immunoception",P29,2
+N003,B0037,p,"Main text > NEURONAL REGULATION ACROSS HIERARCHIES: THE INTERCONNECTEDNESS OF LOCAL, REFLEXIVE, AND CENTRAL REGULATION > Central regulation and immunoception",P30,3
+N003,B0038,p,"Main text > NEURONAL REGULATION ACROSS HIERARCHIES: THE INTERCONNECTEDNESS OF LOCAL, REFLEXIVE, AND CENTRAL REGULATION > Central regulation and immunoception",P31,4
+N003,B0039,p,"Main text > NEURONAL REGULATION ACROSS HIERARCHIES: THE INTERCONNECTEDNESS OF LOCAL, REFLEXIVE, AND CENTRAL REGULATION > Central regulation and immunoception",P32,5
+N003,B0040,p,"Main text > NEURONAL REGULATION ACROSS HIERARCHIES: THE INTERCONNECTEDNESS OF LOCAL, REFLEXIVE, AND CENTRAL REGULATION > Central regulation and immunoception",P33,6
+N003,B0041,p,"Main text > NEURONAL REGULATION ACROSS HIERARCHIES: THE INTERCONNECTEDNESS OF LOCAL, REFLEXIVE, AND CENTRAL REGULATION > Central regulation and immunoception",P34,7
+N003,B0042,p,"Main text > NEURONAL REGULATION ACROSS HIERARCHIES: THE INTERCONNECTEDNESS OF LOCAL, REFLEXIVE, AND CENTRAL REGULATION > Central regulation and immunoception",P35,8
+N003,B0043,p,"Main text > NEURONAL REGULATION ACROSS HIERARCHIES: THE INTERCONNECTEDNESS OF LOCAL, REFLEXIVE, AND CENTRAL REGULATION > Central regulation and immunoception",P36,9
+N003,B0044,p,"Main text > NEURONAL REGULATION ACROSS HIERARCHIES: THE INTERCONNECTEDNESS OF LOCAL, REFLEXIVE, AND CENTRAL REGULATION > Central regulation and immunoception",P37,10
+N003,B0045,p,"Main text > NEURONAL REGULATION ACROSS HIERARCHIES: THE INTERCONNECTEDNESS OF LOCAL, REFLEXIVE, AND CENTRAL REGULATION > Central regulation and immunoception",P38,11
+N003,B0046,p,"Main text > NEURONAL REGULATION ACROSS HIERARCHIES: THE INTERCONNECTEDNESS OF LOCAL, REFLEXIVE, AND CENTRAL REGULATION > Central regulation and immunoception",P39,12
+N003,B0047,title,Main text > CONCLUDING REMARKS,,1
+N003,B0048,p,Main text > CONCLUDING REMARKS,P40,1
+N003,B0049,fig,Additional figure/table/box text,F1,1
+N003,B0050,fig,Additional figure/table/box text,F2,2
+N003,B0051,fig,Additional figure/table/box text,F3,3
+N003,B0052,fig,Additional figure/table/box text,F4,4
+N003,B0053,boxed-text,Additional figure/table/box text,BX1,1
+N003,B0054,boxed-text,Additional figure/table/box text,BX2,2
+N013,B0001,p,Abstract,P1,1
+N013,B0002,title,Main text > Introduction and conceptual framework,,1
+N013,B0003,p,Main text > Introduction and conceptual framework,P2,1
+N013,B0004,p,Main text > Introduction and conceptual framework,P3,2
+N013,B0005,title,Main text > Introduction and conceptual framework > Techniques,,1
+N013,B0006,title,Main text > Introduction and conceptual framework > Techniques > Arterial-venous sampling,,1
+N013,B0007,p,Main text > Introduction and conceptual framework > Techniques > Arterial-venous sampling,P4,1
+N013,B0008,title,Main text > Introduction and conceptual framework > Techniques > Positron emission tomography (PET),,1
+N013,B0009,title,Main text > Introduction and conceptual framework > Techniques > Positron emission tomography (PET) > 2-deoxy-2-[18F]fluoro-D-glucose (18FDG-PET),,1
+N013,B0010,p,Main text > Introduction and conceptual framework > Techniques > Positron emission tomography (PET) > 2-deoxy-2-[18F]fluoro-D-glucose (18FDG-PET),P5,1
+N013,B0011,p,Main text > Introduction and conceptual framework > Techniques > Positron emission tomography (PET) > 2-deoxy-2-[18F]fluoro-D-glucose (18FDG-PET),P6,2
+N013,B0012,title,Main text > Introduction and conceptual framework > Techniques > Positron emission tomography (PET) > 11C palmitate,,1
+N013,B0013,p,Main text > Introduction and conceptual framework > Techniques > Positron emission tomography (PET) > 11C palmitate,P7,1
+N013,B0014,p,Main text > Introduction and conceptual framework > Techniques > Positron emission tomography (PET) > 11C palmitate,P8,2
+N013,B0015,title,Main text > Introduction and conceptual framework > Techniques > Magnetic resonance spectroscopy,,1
+N013,B0016,p,Main text > Introduction and conceptual framework > Techniques > Magnetic resonance spectroscopy,P9,1
+N013,B0017,p,Main text > Introduction and conceptual framework > Techniques > Magnetic resonance spectroscopy,P10,2
+N013,B0018,p,Main text > Introduction and conceptual framework > Techniques > Magnetic resonance spectroscopy,P11,3
+N013,B0019,title,Main text > Introduction and conceptual framework > Techniques > Tissue acquisition,,1
+N013,B0020,p,Main text > Introduction and conceptual framework > Techniques > Tissue acquisition,P12,1
+N013,B0021,p,Main text > Introduction and conceptual framework > Techniques > Tissue acquisition,P13,2
+N013,B0022,title,Main text > Introduction and conceptual framework > What metabolic fuels sustain cardiac ATP generation?,,1
+N013,B0023,title,Main text > Introduction and conceptual framework > What metabolic fuels sustain cardiac ATP generation? > Glucose,,1
+N013,B0024,p,Main text > Introduction and conceptual framework > What metabolic fuels sustain cardiac ATP generation? > Glucose,P14,1
+N013,B0025,title,Main text > Introduction and conceptual framework > What metabolic fuels sustain cardiac ATP generation? > Suppression of glucose uptake by fatty acids and ketones,,1
+N013,B0026,p,Main text > Introduction and conceptual framework > What metabolic fuels sustain cardiac ATP generation? > Suppression of glucose uptake by fatty acids and ketones,P15,1
+N013,B0027,p,Main text > Introduction and conceptual framework > What metabolic fuels sustain cardiac ATP generation? > Suppression of glucose uptake by fatty acids and ketones,P16,2
+N013,B0028,title,Main text > Introduction and conceptual framework > What metabolic fuels sustain cardiac ATP generation? > MGU in response to insulin,,1
+N013,B0029,p,Main text > Introduction and conceptual framework > What metabolic fuels sustain cardiac ATP generation? > MGU in response to insulin,P17,1
+N013,B0030,title,Main text > Introduction and conceptual framework > What metabolic fuels sustain cardiac ATP generation? > MGU and diabetes,,1
+N013,B0031,p,Main text > Introduction and conceptual framework > What metabolic fuels sustain cardiac ATP generation? > MGU and diabetes,P18,1
+N013,B0032,p,Main text > Introduction and conceptual framework > What metabolic fuels sustain cardiac ATP generation? > MGU and diabetes,P19,2
+N013,B0033,title,Main text > Introduction and conceptual framework > What metabolic fuels sustain cardiac ATP generation? > Other modulators of glucose uptake,,1
+N013,B0034,p,Main text > Introduction and conceptual framework > What metabolic fuels sustain cardiac ATP generation? > Other modulators of glucose uptake,P20,1
+N013,B0035,title,Main text > Introduction and conceptual framework > What metabolic fuels sustain cardiac ATP generation? > Fatty acids,,1
+N013,B0036,p,Main text > Introduction and conceptual framework > What metabolic fuels sustain cardiac ATP generation? > Fatty acids,P21,1
+N013,B0037,p,Main text > Introduction and conceptual framework > What metabolic fuels sustain cardiac ATP generation? > Fatty acids,P22,2
+N013,B0038,p,Main text > Introduction and conceptual framework > What metabolic fuels sustain cardiac ATP generation? > Fatty acids,P23,3
+N013,B0039,p,Main text > Introduction and conceptual framework > What metabolic fuels sustain cardiac ATP generation? > Fatty acids,P24,4
+N013,B0040,p,Main text > Introduction and conceptual framework > What metabolic fuels sustain cardiac ATP generation? > Fatty acids,P25,5
+N013,B0041,title,Main text > Introduction and conceptual framework > What metabolic fuels sustain cardiac ATP generation? > Lactate,,1
+N013,B0042,p,Main text > Introduction and conceptual framework > What metabolic fuels sustain cardiac ATP generation? > Lactate,P26,1
+N013,B0043,p,Main text > Introduction and conceptual framework > What metabolic fuels sustain cardiac ATP generation? > Lactate,P27,2
+N013,B0044,title,Main text > Introduction and conceptual framework > What metabolic fuels sustain cardiac ATP generation? > Amino acids,,1
+N013,B0045,p,Main text > Introduction and conceptual framework > What metabolic fuels sustain cardiac ATP generation? > Amino acids,P28,1
+N013,B0046,p,Main text > Introduction and conceptual framework > What metabolic fuels sustain cardiac ATP generation? > Amino acids,P29,2
+N013,B0047,title,Main text > Introduction and conceptual framework > What metabolic fuels sustain cardiac ATP generation? > Ketones,,1
+N013,B0048,p,Main text > Introduction and conceptual framework > What metabolic fuels sustain cardiac ATP generation? > Ketones,P30,1
+N013,B0049,p,Main text > Introduction and conceptual framework > What metabolic fuels sustain cardiac ATP generation? > Ketones,P31,2
+N013,B0050,title,Main text > Introduction and conceptual framework > Stored fuels,,1
+N013,B0051,title,Main text > Introduction and conceptual framework > Stored fuels > Myocardial TG content,,1
+N013,B0052,p,Main text > Introduction and conceptual framework > Stored fuels > Myocardial TG content,P32,1
+N013,B0053,title,Main text > Introduction and conceptual framework > Stored fuels > Glycogen content,,1
+N013,B0054,p,Main text > Introduction and conceptual framework > Stored fuels > Glycogen content,P33,1
+N013,B0055,title,Main text > Introduction and conceptual framework > Does aberrant metabolism contribute to heart failure?,,1
+N013,B0056,p,Main text > Introduction and conceptual framework > Does aberrant metabolism contribute to heart failure?,P34,1
+N013,B0057,title,Main text > Introduction and conceptual framework > Is the failing human heart energy starved?,,1
+N013,B0058,p,Main text > Introduction and conceptual framework > Is the failing human heart energy starved?,P35,1
+N013,B0059,p,Main text > Introduction and conceptual framework > Is the failing human heart energy starved?,P36,2
+N013,B0060,p,Main text > Introduction and conceptual framework > Is the failing human heart energy starved?,P37,3
+N013,B0061,p,Main text > Introduction and conceptual framework > Is the failing human heart energy starved?,P38,4
+N013,B0062,p,Main text > Introduction and conceptual framework > Is the failing human heart energy starved?,P39,5
+N013,B0063,p,Main text > Introduction and conceptual framework > Is the failing human heart energy starved?,P40,6
+N013,B0064,title,Main text > Introduction and conceptual framework > Are mitochondrial energetics defective in heart failure?,,1
+N013,B0065,p,Main text > Introduction and conceptual framework > Are mitochondrial energetics defective in heart failure?,P41,1
+N013,B0066,title,Main text > Introduction and conceptual framework > Altered fuel use in heart failure,,1
+N013,B0067,title,Main text > Introduction and conceptual framework > Altered fuel use in heart failure > Glucose,,1
+N013,B0068,p,Main text > Introduction and conceptual framework > Altered fuel use in heart failure > Glucose,P42,1
+N013,B0069,p,Main text > Introduction and conceptual framework > Altered fuel use in heart failure > Glucose,P43,2
+N013,B0070,p,Main text > Introduction and conceptual framework > Altered fuel use in heart failure > Glucose,P44,3
+N013,B0071,title,Main text > Introduction and conceptual framework > Altered fuel use in heart failure > Fatty acids,,1
+N013,B0072,p,Main text > Introduction and conceptual framework > Altered fuel use in heart failure > Fatty acids,P45,1
+N013,B0073,p,Main text > Introduction and conceptual framework > Altered fuel use in heart failure > Fatty acids,P46,2
+N013,B0074,p,Main text > Introduction and conceptual framework > Altered fuel use in heart failure > Fatty acids,P47,3
+N013,B0075,title,"Main text > Introduction and conceptual framework > Altered fuel use in heart failure > Lactate, ketones and AAs",,1
+N013,B0076,p,"Main text > Introduction and conceptual framework > Altered fuel use in heart failure > Lactate, ketones and AAs",P48,1
+N013,B0077,p,"Main text > Introduction and conceptual framework > Altered fuel use in heart failure > Lactate, ketones and AAs",P49,2
+N013,B0078,p,"Main text > Introduction and conceptual framework > Altered fuel use in heart failure > Lactate, ketones and AAs",P50,3
+N013,B0079,title,Main text > Introduction and conceptual framework > HFpEF,,1
+N013,B0080,p,Main text > Introduction and conceptual framework > HFpEF,P51,1
+N013,B0081,title,Main text > Introduction and conceptual framework > Therapeutic interventions: failures and unexpected successes,,1
+N013,B0082,p,Main text > Introduction and conceptual framework > Therapeutic interventions: failures and unexpected successes,P52,1
+N013,B0083,p,Main text > Introduction and conceptual framework > Therapeutic interventions: failures and unexpected successes,P53,2
+N013,B0084,p,Main text > Introduction and conceptual framework > Therapeutic interventions: failures and unexpected successes,P54,3
+N013,B0085,p,Main text > Introduction and conceptual framework > Therapeutic interventions: failures and unexpected successes,P55,4
+N013,B0086,title,Main text > Introduction and conceptual framework > Summary and future opportunities,,1
+N013,B0087,p,Main text > Introduction and conceptual framework > Summary and future opportunities,P56,1
+N013,B0088,list-item,Main text > Introduction and conceptual framework > Summary and future opportunities,,1
+N013,B0089,list-item,Main text > Introduction and conceptual framework > Summary and future opportunities,,2
+N013,B0090,list-item,Main text > Introduction and conceptual framework > Summary and future opportunities,,3
+N013,B0091,p,Main text > Introduction and conceptual framework > Summary and future opportunities,P60,2
+N013,B0092,p,Main text > Introduction and conceptual framework > Summary and future opportunities,P61,3
+N013,B0093,p,Main text > Introduction and conceptual framework > Summary and future opportunities,P62,4
+N013,B0094,title,Main text > Supplementary Material,,1
+N013,B0095,label,Main text > Supplementary Material,,1
+N013,B0096,label,Main text > Supplementary Material,,2
+N013,B0097,label,Main text > Supplementary Material,,3
+N013,B0098,label,Main text > Supplementary Material,,4
+N013,B0099,label,Main text > Supplementary Material,,5
+N013,B0100,fig,Additional figure/table/box text,F1,1
+N013,B0101,fig,Additional figure/table/box text,F2,2
+N013,B0102,fig,Additional figure/table/box text,F3,3
+N013,B0103,fig,Additional figure/table/box text,F4,4
+N013,B0104,boxed-text,Additional figure/table/box text,BX1,1
+N017,B0001,title,Abstract,,1
+N017,B0002,p,Abstract,P1,1
+N017,B0003,title,Main text > INTRODUCTION,,1
+N017,B0004,p,Main text > INTRODUCTION,P2,1
+N017,B0005,p,Main text > INTRODUCTION,P3,2
+N017,B0006,p,Main text > INTRODUCTION,P4,3
+N017,B0007,p,Main text > INTRODUCTION,P5,4
+N017,B0008,title,Main text > PATHOGENESIS,,1
+N017,B0009,title,Main text > PATHOGENESIS > CDI,,1
+N017,B0010,p,Main text > PATHOGENESIS > CDI,P6,1
+N017,B0011,p,Main text > PATHOGENESIS > CDI,P7,2
+N017,B0012,p,Main text > PATHOGENESIS > CDI,P8,3
+N017,B0013,p,Main text > PATHOGENESIS > CDI,P9,4
+N017,B0014,p,Main text > PATHOGENESIS > CDI,P10,5
+N017,B0015,title,Main text > PATHOGENESIS > C. difficile recurrence,,1
+N017,B0016,p,Main text > PATHOGENESIS > C. difficile recurrence,P11,1
+N017,B0017,title,Main text > PATHOGENESIS > FMT,,1
+N017,B0018,p,Main text > PATHOGENESIS > FMT,P12,1
+N017,B0019,title,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI,,1
+N017,B0020,title,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI > Restored microbial ecology,,1
+N017,B0021,p,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI > Restored microbial ecology,P13,1
+N017,B0022,title,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI > Restored microbial ecology > Effect of FMT on the gut bacteriome.,,1
+N017,B0023,p,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI > Restored microbial ecology > Effect of FMT on the gut bacteriome.,P14,1
+N017,B0024,p,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI > Restored microbial ecology > Effect of FMT on the gut bacteriome.,P15,2
+N017,B0025,title,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI > Restored microbial ecology > Effect of FMT on the gut virome.,,1
+N017,B0026,p,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI > Restored microbial ecology > Effect of FMT on the gut virome.,P16,1
+N017,B0027,p,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI > Restored microbial ecology > Effect of FMT on the gut virome.,P17,2
+N017,B0028,title,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI > Restored microbial ecology > Effect of FMT on the gut mycobiome.,,1
+N017,B0029,p,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI > Restored microbial ecology > Effect of FMT on the gut mycobiome.,P18,1
+N017,B0030,p,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI > Restored microbial ecology > Effect of FMT on the gut mycobiome.,P19,2
+N017,B0031,title,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI > Changes in microbial-derived metabolites,,1
+N017,B0032,p,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI > Changes in microbial-derived metabolites,P20,1
+N017,B0033,title,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI > Changes in microbial-derived metabolites > Bile acids.,,1
+N017,B0034,p,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI > Changes in microbial-derived metabolites > Bile acids.,P21,1
+N017,B0035,p,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI > Changes in microbial-derived metabolites > Bile acids.,P22,2
+N017,B0036,p,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI > Changes in microbial-derived metabolites > Bile acids.,P23,3
+N017,B0037,p,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI > Changes in microbial-derived metabolites > Bile acids.,P24,4
+N017,B0038,p,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI > Changes in microbial-derived metabolites > Bile acids.,P25,5
+N017,B0039,p,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI > Changes in microbial-derived metabolites > Bile acids.,P26,6
+N017,B0040,title,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI > Changes in microbial-derived metabolites > SCFAs.,,1
+N017,B0041,p,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI > Changes in microbial-derived metabolites > SCFAs.,P27,1
+N017,B0042,p,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI > Changes in microbial-derived metabolites > SCFAs.,P28,2
+N017,B0043,p,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI > Changes in microbial-derived metabolites > SCFAs.,P29,3
+N017,B0044,title,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI > Immune-mediated mechanisms of FMT,,1
+N017,B0045,p,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI > Immune-mediated mechanisms of FMT,P30,1
+N017,B0046,p,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI > Immune-mediated mechanisms of FMT,P31,2
+N017,B0047,title,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI > Immune-mediated mechanisms of FMT > Effects on adaptive immunity.,,1
+N017,B0048,p,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI > Immune-mediated mechanisms of FMT > Effects on adaptive immunity.,P32,1
+N017,B0049,p,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI > Immune-mediated mechanisms of FMT > Effects on adaptive immunity.,P33,2
+N017,B0050,p,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI > Immune-mediated mechanisms of FMT > Effects on adaptive immunity.,P34,3
+N017,B0051,p,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI > Immune-mediated mechanisms of FMT > Effects on adaptive immunity.,P35,4
+N017,B0052,p,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI > Immune-mediated mechanisms of FMT > Effects on adaptive immunity.,P36,5
+N017,B0053,title,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI > Epigenetic-related mechanisms,,1
+N017,B0054,p,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI > Epigenetic-related mechanisms,P37,1
+N017,B0055,p,Main text > PATHOGENESIS > Potential mechanisms contributing to FMT efficacy in rCDI > Epigenetic-related mechanisms,P38,2
+N017,B0056,title,Main text > INSIGHTS AND FUTURE DIRECTIONS,,1
+N017,B0057,p,Main text > INSIGHTS AND FUTURE DIRECTIONS,P39,1
+N017,B0058,p,Main text > INSIGHTS AND FUTURE DIRECTIONS,P40,2
+N017,B0059,p,Main text > INSIGHTS AND FUTURE DIRECTIONS,P41,3
+N017,B0060,p,Main text > INSIGHTS AND FUTURE DIRECTIONS,P42,4
+N017,B0061,p,Main text > INSIGHTS AND FUTURE DIRECTIONS,P43,5
+N017,B0062,p,Main text > INSIGHTS AND FUTURE DIRECTIONS,P44,6
+N017,B0063,fig,Additional figure/table/box text,F1,1
+N017,B0064,fig,Additional figure/table/box text,F2,2
+N017,B0065,fig,Additional figure/table/box text,F3,3
+N017,B0066,fig,Additional figure/table/box text,F4,4
+N017,B0067,table-wrap,Additional figure/table/box text,T1,1
+N026,B0001,p,Abstract,P1,1
+N026,B0002,p,Main text,P2,1
+N026,B0003,p,Main text,P3,2
+N026,B0004,p,Main text,P4,3
+N026,B0005,p,Main text,P5,4
+N026,B0006,p,Main text,P6,5
+N026,B0007,title,Main text > Early detection of cancer,,1
+N026,B0008,p,Main text > Early detection of cancer,P7,1
+N026,B0009,title,Main text > Early detection of cancer > Clinically validated single-cancer early detection approaches,,1
+N026,B0010,p,Main text > Early detection of cancer > Clinically validated single-cancer early detection approaches,P8,1
+N026,B0011,p,Main text > Early detection of cancer > Clinically validated single-cancer early detection approaches,P9,2
+N026,B0012,p,Main text > Early detection of cancer > Clinically validated single-cancer early detection approaches,P10,3
+N026,B0013,p,Main text > Early detection of cancer > Clinically validated single-cancer early detection approaches,P11,4
+N026,B0014,title,Main text > Early detection of cancer > Emerging approaches to single-cancer liquid biopsy screening,,1
+N026,B0015,p,Main text > Early detection of cancer > Emerging approaches to single-cancer liquid biopsy screening,P12,1
+N026,B0016,p,Main text > Early detection of cancer > Emerging approaches to single-cancer liquid biopsy screening,P13,2
+N026,B0017,p,Main text > Early detection of cancer > Emerging approaches to single-cancer liquid biopsy screening,P14,3
+N026,B0018,title,Main text > Early detection of cancer > Liquid biopsies for MCED,,1
+N026,B0019,p,Main text > Early detection of cancer > Liquid biopsies for MCED,P15,1
+N026,B0020,p,Main text > Early detection of cancer > Liquid biopsies for MCED,P16,2
+N026,B0021,p,Main text > Early detection of cancer > Liquid biopsies for MCED,P17,3
+N026,B0022,p,Main text > Early detection of cancer > Liquid biopsies for MCED,P18,4
+N026,B0023,title,Main text > pCGP for genotype-matched therapy selection,,1
+N026,B0024,p,Main text > pCGP for genotype-matched therapy selection,P19,1
+N026,B0025,p,Main text > pCGP for genotype-matched therapy selection,P20,2
+N026,B0026,p,Main text > pCGP for genotype-matched therapy selection,P21,3
+N026,B0027,p,Main text > pCGP for genotype-matched therapy selection,P22,4
+N026,B0028,p,Main text > pCGP for genotype-matched therapy selection,P23,5
+N026,B0029,title,Main text > Liquid biopsies in residual disease detection and therapy optimization,,1
+N026,B0030,p,Main text > Liquid biopsies in residual disease detection and therapy optimization,P24,1
+N026,B0031,p,Main text > Liquid biopsies in residual disease detection and therapy optimization,P25,2
+N026,B0032,title,Main text > Liquid biopsies in residual disease detection and therapy optimization > ctDNA molecular response as an indicator of immunotherapy response,,1
+N026,B0033,p,Main text > Liquid biopsies in residual disease detection and therapy optimization > ctDNA molecular response as an indicator of immunotherapy response,P26,1
+N026,B0034,p,Main text > Liquid biopsies in residual disease detection and therapy optimization > ctDNA molecular response as an indicator of immunotherapy response,P27,2
+N026,B0035,p,Main text > Liquid biopsies in residual disease detection and therapy optimization > ctDNA molecular response as an indicator of immunotherapy response,P28,3
+N026,B0036,title,Main text > Liquid biopsies in residual disease detection and therapy optimization > Liquid biopsy-informed treatment optimization to circumvent resistance,,1
+N026,B0037,p,Main text > Liquid biopsies in residual disease detection and therapy optimization > Liquid biopsy-informed treatment optimization to circumvent resistance,P29,1
+N026,B0038,p,Main text > Liquid biopsies in residual disease detection and therapy optimization > Liquid biopsy-informed treatment optimization to circumvent resistance,P30,2
+N026,B0039,title,Main text > Liquid biopsies in residual disease detection and therapy optimization > ctDNA residual disease during neoadjuvant therapy predicts clinical outcomes,,1
+N026,B0040,p,Main text > Liquid biopsies in residual disease detection and therapy optimization > ctDNA residual disease during neoadjuvant therapy predicts clinical outcomes,P31,1
+N026,B0041,p,Main text > Liquid biopsies in residual disease detection and therapy optimization > ctDNA residual disease during neoadjuvant therapy predicts clinical outcomes,P32,2
+N026,B0042,p,Main text > Liquid biopsies in residual disease detection and therapy optimization > ctDNA residual disease during neoadjuvant therapy predicts clinical outcomes,P33,3
+N026,B0043,title,Main text > Liquid biopsies in residual disease detection and therapy optimization > Liquid biopsies detect MRD after curative-intent surgery,,1
+N026,B0044,p,Main text > Liquid biopsies in residual disease detection and therapy optimization > Liquid biopsies detect MRD after curative-intent surgery,P34,1
+N026,B0045,p,Main text > Liquid biopsies in residual disease detection and therapy optimization > Liquid biopsies detect MRD after curative-intent surgery,P35,2
+N026,B0046,p,Main text > Liquid biopsies in residual disease detection and therapy optimization > Liquid biopsies detect MRD after curative-intent surgery,P36,3
+N026,B0047,p,Main text > Liquid biopsies in residual disease detection and therapy optimization > Liquid biopsies detect MRD after curative-intent surgery,P37,4
+N026,B0048,title,Main text > Liquid biopsies in residual disease detection and therapy optimization > Clinical sensitivity and specificity of perioperative ctDNA residual disease,,1
+N026,B0049,p,Main text > Liquid biopsies in residual disease detection and therapy optimization > Clinical sensitivity and specificity of perioperative ctDNA residual disease,P38,1
+N026,B0050,p,Main text > Liquid biopsies in residual disease detection and therapy optimization > Clinical sensitivity and specificity of perioperative ctDNA residual disease,P39,2
+N026,B0051,title,Main text > Challenges and future directions,,1
+N026,B0052,p,Main text > Challenges and future directions,P40,1
+N026,B0053,title,Main text > Challenges and future directions > Balancing cost-effectiveness of early detection tests with public health benefits,,1
+N026,B0054,p,Main text > Challenges and future directions > Balancing cost-effectiveness of early detection tests with public health benefits,P41,1
+N026,B0055,title,Main text > Challenges and future directions > Capitalizing on multimodal cfDNA feature integration and AI,,1
+N026,B0056,p,Main text > Challenges and future directions > Capitalizing on multimodal cfDNA feature integration and AI,P42,1
+N026,B0057,p,Main text > Challenges and future directions > Capitalizing on multimodal cfDNA feature integration and AI,P43,2
+N026,B0058,title,Main text > Challenges and future directions > Limitations to clinical implementation in the MRD setting,,1
+N026,B0059,p,Main text > Challenges and future directions > Limitations to clinical implementation in the MRD setting,P44,1
+N026,B0060,title,Main text > Challenges and future directions > Augmenting the sensitivity of liquid biopsies by testing proximal fluids,,1
+N026,B0061,p,Main text > Challenges and future directions > Augmenting the sensitivity of liquid biopsies by testing proximal fluids,P45,1
+N026,B0062,title,Main text > Conclusions,,1
+N026,B0063,p,Main text > Conclusions,P46,1
+N026,B0064,title,Main text > Supplementary Material,,1
+N026,B0065,label,Main text > Supplementary Material,,1
+N026,B0066,p,Main text > Supplementary Material,P47,1
+N026,B0067,fig,Additional figure/table/box text,F1,1
+N026,B0068,fig,Additional figure/table/box text,F2,2
+N026,B0069,fig,Additional figure/table/box text,F3,3
+N026,B0070,fig,Additional figure/table/box text,F4,4
+N026,B0071,table-wrap,Additional figure/table/box text,T1,1
+N041,B0001,p,Abstract,P1,1
+N041,B0002,p,Main text,P2,1
+N041,B0003,p,Main text,P3,2
+N041,B0004,p,Main text,P4,3
+N041,B0005,title,Main text > Mitochondrial adaptations in progenitor cell plasticity,,1
+N041,B0006,p,Main text > Mitochondrial adaptations in progenitor cell plasticity,P5,1
+N041,B0007,p,Main text > Mitochondrial adaptations in progenitor cell plasticity,P6,2
+N041,B0008,p,Main text > Mitochondrial adaptations in progenitor cell plasticity,P7,3
+N041,B0009,p,Main text > Mitochondrial adaptations in progenitor cell plasticity,P8,4
+N041,B0010,title,Main text > Mitochondrial network changes in development,,1
+N041,B0011,title,Main text > Mitochondrial network changes in development > Mitochondrial adaptations in development,,1
+N041,B0012,p,Main text > Mitochondrial network changes in development > Mitochondrial adaptations in development,P9,1
+N041,B0013,p,Main text > Mitochondrial network changes in development > Mitochondrial adaptations in development,P10,2
+N041,B0014,title,Main text > Mitochondrial network changes in development > Mitochondrial control of developmental rates,,1
+N041,B0015,p,Main text > Mitochondrial network changes in development > Mitochondrial control of developmental rates,P11,1
+N041,B0016,p,Main text > Mitochondrial network changes in development > Mitochondrial control of developmental rates,P12,2
+N041,B0017,title,Main text > The role of mitochondria in tissue remodelling,,1
+N041,B0018,title,Main text > The role of mitochondria in tissue remodelling > Adipose tissue remodelling,,1
+N041,B0019,p,Main text > The role of mitochondria in tissue remodelling > Adipose tissue remodelling,P13,1
+N041,B0020,p,Main text > The role of mitochondria in tissue remodelling > Adipose tissue remodelling,P14,2
+N041,B0021,p,Main text > The role of mitochondria in tissue remodelling > Adipose tissue remodelling,P15,3
+N041,B0022,p,Main text > The role of mitochondria in tissue remodelling > Adipose tissue remodelling,P16,4
+N041,B0023,title,"Main text > The role of mitochondria in tissue remodelling > Connecting the mitochondria, the actin cytoskeleton network and the ECM",,1
+N041,B0024,p,"Main text > The role of mitochondria in tissue remodelling > Connecting the mitochondria, the actin cytoskeleton network and the ECM",P17,1
+N041,B0025,p,"Main text > The role of mitochondria in tissue remodelling > Connecting the mitochondria, the actin cytoskeleton network and the ECM",P18,2
+N041,B0026,title,Main text > Metabolic adaptation to bioenergetic demands,,1
+N041,B0027,p,Main text > Metabolic adaptation to bioenergetic demands,P19,1
+N041,B0028,title,Main text > Metabolic adaptation to bioenergetic demands > The brain,,1
+N041,B0029,p,Main text > Metabolic adaptation to bioenergetic demands > The brain,P20,1
+N041,B0030,p,Main text > Metabolic adaptation to bioenergetic demands > The brain,P21,2
+N041,B0031,title,Main text > Metabolic adaptation to bioenergetic demands > Skeletal muscle,,1
+N041,B0032,p,Main text > Metabolic adaptation to bioenergetic demands > Skeletal muscle,P22,1
+N041,B0033,p,Main text > Metabolic adaptation to bioenergetic demands > Skeletal muscle,P23,2
+N041,B0034,p,Main text > Metabolic adaptation to bioenergetic demands > Skeletal muscle,P24,3
+N041,B0035,title,Main text > Metabolic adaptation to bioenergetic demands > The liver,,1
+N041,B0036,p,Main text > Metabolic adaptation to bioenergetic demands > The liver,P25,1
+N041,B0037,p,Main text > Metabolic adaptation to bioenergetic demands > The liver,P26,2
+N041,B0038,title,Main text > Future directions,,1
+N041,B0039,p,Main text > Future directions,P27,1
+N041,B0040,p,Main text > Future directions,P28,2
+N041,B0041,fig,Additional figure/table/box text,F1,1
+N041,B0042,fig,Additional figure/table/box text,F2,2
+N041,B0043,fig,Additional figure/table/box text,F3,3
+N041,B0044,fig,Additional figure/table/box text,F4,4
+N041,B0045,table-wrap,Additional figure/table/box text,T1,1
+N041,B0046,boxed-text,Additional figure/table/box text,BX1,1
+N094,B0001,title,Abstract,,1
+N094,B0002,p,Abstract,,1
+N094,B0003,title,Abstract,,2
+N094,B0004,p,Abstract,,2
+N094,B0005,p,Abstract,,3
+N094,B0006,p,Abstract,,4
+N094,B0007,title,Main text > Introduction,,1
+N094,B0008,p,Main text > Introduction,,1
+N094,B0009,boxed-text,Main text > Introduction,ehaf367-box1,1
+N094,B0010,p,Main text > Introduction,,2
+N094,B0011,fig,Main text > Introduction,ehaf367-F1,1
+N094,B0012,p,Main text > Introduction,,3
+N094,B0013,p,Main text > Introduction,,4
+N094,B0014,fig,Main text > Introduction,ehaf367-F2,2
+N094,B0015,p,Main text > Introduction,,5
+N094,B0016,p,Main text > Introduction,,6
+N094,B0017,p,Main text > Introduction,,7
+N094,B0018,table-wrap,Main text > Introduction,ehaf367-T1,1
+N094,B0019,title,Main text > Methods,,1
+N094,B0020,p,Main text > Methods,,1
+N094,B0021,title,Main text > Results,,1
+N094,B0022,title,Main text > Results > Circadian influences on ischaemic heart disease,,1
+N094,B0023,title,Main text > Results > Circadian influences on ischaemic heart disease > Daily patterns and myocardial infarction risk,,1
+N094,B0024,p,Main text > Results > Circadian influences on ischaemic heart disease > Daily patterns and myocardial infarction risk,,1
+N094,B0025,title,Main text > Results > Circadian influences on ischaemic heart disease > Infarct size and prognosis,,1
+N094,B0026,p,Main text > Results > Circadian influences on ischaemic heart disease > Infarct size and prognosis,,1
+N094,B0027,p,Main text > Results > Circadian influences on ischaemic heart disease > Infarct size and prognosis,,2
+N094,B0028,title,Main text > Results > Circadian influences on ischaemic heart disease > Diagnostic tools,,1
+N094,B0029,p,Main text > Results > Circadian influences on ischaemic heart disease > Diagnostic tools,,1
+N094,B0030,p,Main text > Results > Circadian influences on ischaemic heart disease > Diagnostic tools,,2
+N094,B0031,title,Main text > Results > Circadian influences on ischaemic heart disease > Clinical evidence,,1
+N094,B0032,p,Main text > Results > Circadian influences on ischaemic heart disease > Clinical evidence,,1
+N094,B0033,title,Main text > Results > Circadian influences in heart failure,,1
+N094,B0034,title,Main text > Results > Circadian influences in heart failure > Disruption of circadian biology in heart failure,,1
+N094,B0035,p,Main text > Results > Circadian influences in heart failure > Disruption of circadian biology in heart failure,,1
+N094,B0036,title,Main text > Results > Circadian influences in heart failure > Diagnostic opportunities,,1
+N094,B0037,p,Main text > Results > Circadian influences in heart failure > Diagnostic opportunities,,1
+N094,B0038,title,Main text > Results > Circadian influences in heart failure > Prognostic implications,,1
+N094,B0039,p,Main text > Results > Circadian influences in heart failure > Prognostic implications,,1
+N094,B0040,p,Main text > Results > Circadian influences in heart failure > Prognostic implications,,2
+N094,B0041,title,Main text > Results > Circadian influences in heart failure > Therapeutic interventions,,1
+N094,B0042,p,Main text > Results > Circadian influences in heart failure > Therapeutic interventions,,1
+N094,B0043,p,Main text > Results > Circadian influences in heart failure > Therapeutic interventions,,2
+N094,B0044,title,Main text > Results > Circadian rhythms in electrophysiology and arrhythmias,,1
+N094,B0045,p,Main text > Results > Circadian rhythms in electrophysiology and arrhythmias,,1
+N094,B0046,p,Main text > Results > Circadian rhythms in electrophysiology and arrhythmias,,2
+N094,B0047,p,Main text > Results > Circadian rhythms in electrophysiology and arrhythmias,,3
+N094,B0048,p,Main text > Results > Circadian rhythms in electrophysiology and arrhythmias,,4
+N094,B0049,p,Main text > Results > Circadian rhythms in electrophysiology and arrhythmias,,5
+N094,B0050,p,Main text > Results > Circadian rhythms in electrophysiology and arrhythmias,,6
+N094,B0051,title,"Main text > Results > Circadian rhythms in electrophysiology and arrhythmias > Diagnostic, therapeutic and prognostic implications",,1
+N094,B0052,p,"Main text > Results > Circadian rhythms in electrophysiology and arrhythmias > Diagnostic, therapeutic and prognostic implications",,1
+N094,B0053,title,Main text > Results > Circadian rhythms in other cardio- and cerebrovascular complications,,1
+N094,B0054,p,Main text > Results > Circadian rhythms in other cardio- and cerebrovascular complications,,1
+N094,B0055,p,Main text > Results > Circadian rhythms in other cardio- and cerebrovascular complications,,2
+N094,B0056,p,Main text > Results > Circadian rhythms in other cardio- and cerebrovascular complications,,3
+N094,B0057,title,Main text > Results > Modification of circadian rhythms and the interactome by risk factors and risk modifiers,,1
+N094,B0058,p,Main text > Results > Modification of circadian rhythms and the interactome by risk factors and risk modifiers,,1
+N094,B0059,fig,Main text > Results > Modification of circadian rhythms and the interactome by risk factors and risk modifiers,ehaf367-F3,1
+N094,B0060,title,Main text > Results > Modification of circadian rhythms and the interactome by risk factors and risk modifiers > Physiological factors and comorbidities,,1
+N094,B0061,p,Main text > Results > Modification of circadian rhythms and the interactome by risk factors and risk modifiers > Physiological factors and comorbidities,,1
+N094,B0062,title,Main text > Results > Modification of circadian rhythms and the interactome by risk factors and risk modifiers > Psychological and lifestyle factors,,1
+N094,B0063,p,Main text > Results > Modification of circadian rhythms and the interactome by risk factors and risk modifiers > Psychological and lifestyle factors,,1
+N094,B0064,title,Main text > Results > Modification of circadian rhythms and the interactome by risk factors and risk modifiers > Environmental factors,,1
+N094,B0065,p,Main text > Results > Modification of circadian rhythms and the interactome by risk factors and risk modifiers > Environmental factors,,1
+N094,B0066,title,Main text > Results > Chronomodulation of cardiovascular medicine,,1
+N094,B0067,p,Main text > Results > Chronomodulation of cardiovascular medicine,,1
+N094,B0068,p,Main text > Results > Chronomodulation of cardiovascular medicine,,2
+N094,B0069,p,Main text > Results > Chronomodulation of cardiovascular medicine,,3
+N094,B0070,p,Main text > Results > Chronomodulation of cardiovascular medicine,,4
+N094,B0071,title,Main text > Results > Incorporation of circadian medicine in clinical care and research,,1
+N094,B0072,p,Main text > Results > Incorporation of circadian medicine in clinical care and research,,1
+N094,B0073,p,Main text > Results > Incorporation of circadian medicine in clinical care and research,,2
+N094,B0074,p,Main text > Results > Incorporation of circadian medicine in clinical care and research,,3
+N094,B0075,p,Main text > Results > Incorporation of circadian medicine in clinical care and research,,4
+N094,B0076,title,Main text > Conclusions,,1
+N094,B0077,p,Main text > Conclusions,,1
+N094,B0078,title,Main text > Supplementary Material,,1
+N094,B0079,label,Main text > Supplementary Material,,1
+N102,B0001,title,Abstract,,1
+N102,B0002,p,Abstract,P2,1
+N102,B0003,title,Abstract,,2
+N102,B0004,p,Abstract,P3,2
+N102,B0005,label,Main text > Introduction,,1
+N102,B0006,title,Main text > Introduction,,1
+N102,B0007,p,Main text > Introduction,P4,1
+N102,B0008,p,Main text > Introduction,P5,2
+N102,B0009,p,Main text > Introduction,P6,3
+N102,B0010,label,Main text > An overview of current strand-specific sequencing technologies,,1
+N102,B0011,title,Main text > An overview of current strand-specific sequencing technologies,,1
+N102,B0012,p,Main text > An overview of current strand-specific sequencing technologies,P7,1
+N102,B0013,label,Main text > An overview of current strand-specific sequencing technologies > General principles of strand-specific NGS library preparation,,1
+N102,B0014,title,Main text > An overview of current strand-specific sequencing technologies > General principles of strand-specific NGS library preparation,,1
+N102,B0015,p,Main text > An overview of current strand-specific sequencing technologies > General principles of strand-specific NGS library preparation,P8,1
+N102,B0016,label,Main text > An overview of current strand-specific sequencing technologies > OK-seq,,1
+N102,B0017,title,Main text > An overview of current strand-specific sequencing technologies > OK-seq,,1
+N102,B0018,p,Main text > An overview of current strand-specific sequencing technologies > OK-seq,P9,1
+N102,B0019,p,Main text > An overview of current strand-specific sequencing technologies > OK-seq,P10,2
+N102,B0020,label,Main text > An overview of current strand-specific sequencing technologies > eSPAN,,1
+N102,B0021,title,Main text > An overview of current strand-specific sequencing technologies > eSPAN,,1
+N102,B0022,p,Main text > An overview of current strand-specific sequencing technologies > eSPAN,P11,1
+N102,B0023,p,Main text > An overview of current strand-specific sequencing technologies > eSPAN,P12,2
+N102,B0024,p,Main text > An overview of current strand-specific sequencing technologies > eSPAN,P13,3
+N102,B0025,label,Main text > An overview of current strand-specific sequencing technologies > nasBS-seq and ssMeDIP-Seq,,1
+N102,B0026,title,Main text > An overview of current strand-specific sequencing technologies > nasBS-seq and ssMeDIP-Seq,,1
+N102,B0027,p,Main text > An overview of current strand-specific sequencing technologies > nasBS-seq and ssMeDIP-Seq,P14,1
+N102,B0028,p,Main text > An overview of current strand-specific sequencing technologies > nasBS-seq and ssMeDIP-Seq,P15,2
+N102,B0029,p,Main text > An overview of current strand-specific sequencing technologies > nasBS-seq and ssMeDIP-Seq,P16,3
+N102,B0030,label,Main text > An overview of current strand-specific sequencing technologies > Sequencing of ribonucleotides in DNA,,1
+N102,B0031,title,Main text > An overview of current strand-specific sequencing technologies > Sequencing of ribonucleotides in DNA,,1
+N102,B0032,p,Main text > An overview of current strand-specific sequencing technologies > Sequencing of ribonucleotides in DNA,P17,1
+N102,B0033,p,Main text > An overview of current strand-specific sequencing technologies > Sequencing of ribonucleotides in DNA,P18,2
+N102,B0034,label,Main text > An overview of current strand-specific sequencing technologies > Long-read sequencing (Replicon-seq and more),,1
+N102,B0035,title,Main text > An overview of current strand-specific sequencing technologies > Long-read sequencing (Replicon-seq and more),,1
+N102,B0036,p,Main text > An overview of current strand-specific sequencing technologies > Long-read sequencing (Replicon-seq and more),P19,1
+N102,B0037,label,Main text > Mechanistic insights revealed by strand-specific sequencing technologies,,1
+N102,B0038,title,Main text > Mechanistic insights revealed by strand-specific sequencing technologies,,1
+N102,B0039,p,Main text > Mechanistic insights revealed by strand-specific sequencing technologies,P20,1
+N102,B0040,label,Main text > Mechanistic insights revealed by strand-specific sequencing technologies > Mechanisms and functional impacts of parental histone transfer,,1
+N102,B0041,title,Main text > Mechanistic insights revealed by strand-specific sequencing technologies > Mechanisms and functional impacts of parental histone transfer,,1
+N102,B0042,p,Main text > Mechanistic insights revealed by strand-specific sequencing technologies > Mechanisms and functional impacts of parental histone transfer,P21,1
+N102,B0043,label,Main text > Mechanistic insights revealed by strand-specific sequencing technologies > Mechanisms and functional impacts of parental histone transfer > Parental histone transfer to the leading strand,,1
+N102,B0044,title,Main text > Mechanistic insights revealed by strand-specific sequencing technologies > Mechanisms and functional impacts of parental histone transfer > Parental histone transfer to the leading strand,,1
+N102,B0045,p,Main text > Mechanistic insights revealed by strand-specific sequencing technologies > Mechanisms and functional impacts of parental histone transfer > Parental histone transfer to the leading strand,P22,1
+N102,B0046,label,Main text > Mechanistic insights revealed by strand-specific sequencing technologies > Mechanisms and functional impacts of parental histone transfer > Parental histone transfer to the lagging strand,,1
+N102,B0047,title,Main text > Mechanistic insights revealed by strand-specific sequencing technologies > Mechanisms and functional impacts of parental histone transfer > Parental histone transfer to the lagging strand,,1
+N102,B0048,p,Main text > Mechanistic insights revealed by strand-specific sequencing technologies > Mechanisms and functional impacts of parental histone transfer > Parental histone transfer to the lagging strand,P23,1
+N102,B0049,p,Main text > Mechanistic insights revealed by strand-specific sequencing technologies > Mechanisms and functional impacts of parental histone transfer > Parental histone transfer to the lagging strand,P24,2
+N102,B0050,p,Main text > Mechanistic insights revealed by strand-specific sequencing technologies > Mechanisms and functional impacts of parental histone transfer > Parental histone transfer to the lagging strand,P25,3
+N102,B0051,label,Main text > Mechanistic insights revealed by strand-specific sequencing technologies > Mechanisms and functional impacts of parental histone transfer > Unique patterns of H3K9me3 deposition during DNA replication,,1
+N102,B0052,title,Main text > Mechanistic insights revealed by strand-specific sequencing technologies > Mechanisms and functional impacts of parental histone transfer > Unique patterns of H3K9me3 deposition during DNA replication,,1
+N102,B0053,p,Main text > Mechanistic insights revealed by strand-specific sequencing technologies > Mechanisms and functional impacts of parental histone transfer > Unique patterns of H3K9me3 deposition during DNA replication,P26,1
+N102,B0054,label,Main text > Mechanistic insights revealed by strand-specific sequencing technologies > Mechanisms and functional impacts of parental histone transfer > Functional implications of parental histone deposition,,1
+N102,B0055,title,Main text > Mechanistic insights revealed by strand-specific sequencing technologies > Mechanisms and functional impacts of parental histone transfer > Functional implications of parental histone deposition,,1
+N102,B0056,p,Main text > Mechanistic insights revealed by strand-specific sequencing technologies > Mechanisms and functional impacts of parental histone transfer > Functional implications of parental histone deposition,P27,1
+N102,B0057,label,Main text > Mechanistic insights revealed by strand-specific sequencing technologies > Novel insights into DNA replication under normal conditions,,1
+N102,B0058,title,Main text > Mechanistic insights revealed by strand-specific sequencing technologies > Novel insights into DNA replication under normal conditions,,1
+N102,B0059,p,Main text > Mechanistic insights revealed by strand-specific sequencing technologies > Novel insights into DNA replication under normal conditions,P28,1
+N102,B0060,p,Main text > Mechanistic insights revealed by strand-specific sequencing technologies > Novel insights into DNA replication under normal conditions,P29,2
+N102,B0061,label,Main text > Mechanistic insights revealed by strand-specific sequencing technologies > Novel insights into DNA replication under replication stress,,1
+N102,B0062,title,Main text > Mechanistic insights revealed by strand-specific sequencing technologies > Novel insights into DNA replication under replication stress,,1
+N102,B0063,p,Main text > Mechanistic insights revealed by strand-specific sequencing technologies > Novel insights into DNA replication under replication stress,P30,1
+N102,B0064,label,Main text > Mechanistic insights revealed by strand-specific sequencing technologies > PCNA dynamics during DNA replication and sister chromatid cohesion,,1
+N102,B0065,title,Main text > Mechanistic insights revealed by strand-specific sequencing technologies > PCNA dynamics during DNA replication and sister chromatid cohesion,,1
+N102,B0066,p,Main text > Mechanistic insights revealed by strand-specific sequencing technologies > PCNA dynamics during DNA replication and sister chromatid cohesion,P31,1
+N102,B0067,p,Main text > Mechanistic insights revealed by strand-specific sequencing technologies > PCNA dynamics during DNA replication and sister chromatid cohesion,P32,2
+N102,B0068,label,Main text > Mechanistic insights revealed by strand-specific sequencing technologies > Replication-coupled DNA lesion processing and repair,,1
+N102,B0069,title,Main text > Mechanistic insights revealed by strand-specific sequencing technologies > Replication-coupled DNA lesion processing and repair,,1
+N102,B0070,p,Main text > Mechanistic insights revealed by strand-specific sequencing technologies > Replication-coupled DNA lesion processing and repair,P33,1
+N102,B0071,p,Main text > Mechanistic insights revealed by strand-specific sequencing technologies > Replication-coupled DNA lesion processing and repair,P34,2
+N102,B0072,label,Main text > Technological challenges and future directions,,1
+N102,B0073,title,Main text > Technological challenges and future directions,,1
+N102,B0074,p,Main text > Technological challenges and future directions,P35,1
+N102,B0075,label,Main text > Technological challenges and future directions > Achieving single-cell resolution,,1
+N102,B0076,title,Main text > Technological challenges and future directions > Achieving single-cell resolution,,1
+N102,B0077,p,Main text > Technological challenges and future directions > Achieving single-cell resolution,P36,1
+N102,B0078,p,Main text > Technological challenges and future directions > Achieving single-cell resolution,P37,2
+N102,B0079,label,Main text > Technological challenges and future directions > Measuring chromatin replication at the dark regions of the genome,,1
+N102,B0080,title,Main text > Technological challenges and future directions > Measuring chromatin replication at the dark regions of the genome,,1
+N102,B0081,p,Main text > Technological challenges and future directions > Measuring chromatin replication at the dark regions of the genome,P38,1
+N102,B0082,p,Main text > Technological challenges and future directions > Measuring chromatin replication at the dark regions of the genome,P39,2
+N102,B0083,label,Main text > Technological challenges and future directions > Uncovering the dynamic and temporal regulation of chromatin replication,,1
+N102,B0084,title,Main text > Technological challenges and future directions > Uncovering the dynamic and temporal regulation of chromatin replication,,1
+N102,B0085,p,Main text > Technological challenges and future directions > Uncovering the dynamic and temporal regulation of chromatin replication,P40,1
+N102,B0086,label,Main text > Concluding remarks and perspectives,,1
+N102,B0087,title,Main text > Concluding remarks and perspectives,,1
+N102,B0088,p,Main text > Concluding remarks and perspectives,P41,1
+N102,B0089,fig,Additional figure/table/box text,F1,1
+N102,B0090,fig,Additional figure/table/box text,F2,2
+N102,B0091,fig,Additional figure/table/box text,F3,3
+N102,B0092,fig,Additional figure/table/box text,F4,4
+N102,B0093,table-wrap,Additional figure/table/box text,T1,1
+N102,B0094,table-wrap,Additional figure/table/box text,T2,2
+N105,B0001,title,Abstract,,1
+N105,B0002,p,Abstract,P6,1
+N105,B0003,title,Main text > Introduction,,1
+N105,B0004,p,Main text > Introduction,P7,1
+N105,B0005,p,Main text > Introduction,P8,2
+N105,B0006,p,Main text > Introduction,P9,3
+N105,B0007,p,Main text > Introduction,P10,4
+N105,B0008,p,Main text > Introduction,P11,5
+N105,B0009,title,Main text > Search strategy and selection criteria,,1
+N105,B0010,p,Main text > Search strategy and selection criteria,P12,1
+N105,B0011,title,Main text > When does HTE matter?,,1
+N105,B0012,p,Main text > When does HTE matter?,P13,1
+N105,B0013,p,Main text > When does HTE matter?,P14,2
+N105,B0014,title,Main text > When does HTE matter? > Analysing HTE in trials with a null average treatment effect,,1
+N105,B0015,p,Main text > When does HTE matter? > Analysing HTE in trials with a null average treatment effect,P15,1
+N105,B0016,title,Main text > Conceptual approaches to analysing HTE,,1
+N105,B0017,p,Main text > Conceptual approaches to analysing HTE,P16,1
+N105,B0018,p,Main text > Conceptual approaches to analysing HTE,P17,2
+N105,B0019,title,Main text > Conceptual approaches to analysing HTE > Conventional subgroups,,1
+N105,B0020,p,Main text > Conceptual approaches to analysing HTE > Conventional subgroups,P18,1
+N105,B0021,title,Main text > Conceptual approaches to analysing HTE > Data-derived subgroups,,1
+N105,B0022,p,Main text > Conceptual approaches to analysing HTE > Data-derived subgroups,P19,1
+N105,B0023,p,Main text > Conceptual approaches to analysing HTE > Data-derived subgroups,P20,2
+N105,B0024,title,Main text > Conceptual approaches to analysing HTE > Risk-based analysis,,1
+N105,B0025,p,Main text > Conceptual approaches to analysing HTE > Risk-based analysis,P21,1
+N105,B0026,p,Main text > Conceptual approaches to analysing HTE > Risk-based analysis,P22,2
+N105,B0027,p,Main text > Conceptual approaches to analysing HTE > Risk-based analysis,P23,3
+N105,B0028,title,Main text > Conceptual approaches to analysing HTE > Effect-based analysis,,1
+N105,B0029,p,Main text > Conceptual approaches to analysing HTE > Effect-based analysis,P24,1
+N105,B0030,title,Main text > Quantifying ITE using effect-based models,,1
+N105,B0031,p,Main text > Quantifying ITE using effect-based models,P25,1
+N105,B0032,p,Main text > Quantifying ITE using effect-based models,P26,2
+N105,B0033,p,Main text > Quantifying ITE using effect-based models,P27,3
+N105,B0034,title,Main text > Designing clinical trials in the context of HTE,,1
+N105,B0035,p,Main text > Designing clinical trials in the context of HTE,P28,1
+N105,B0036,title,Main text > Designing clinical trials in the context of HTE > Predictive biomarkers: Addressing HTE in trial design,,1
+N105,B0037,p,Main text > Designing clinical trials in the context of HTE > Predictive biomarkers: Addressing HTE in trial design,P29,1
+N105,B0038,title,Main text > Designing clinical trials in the context of HTE > Predictive enrichment,,1
+N105,B0039,p,Main text > Designing clinical trials in the context of HTE > Predictive enrichment,P30,1
+N105,B0040,p,Main text > Designing clinical trials in the context of HTE > Predictive enrichment,P31,2
+N105,B0041,p,Main text > Designing clinical trials in the context of HTE > Predictive enrichment,P32,3
+N105,B0042,title,Main text > Designing clinical trials in the context of HTE > Identification of relevant predictive biomarkers during trials,,1
+N105,B0043,p,Main text > Designing clinical trials in the context of HTE > Identification of relevant predictive biomarkers during trials,P33,1
+N105,B0044,p,Main text > Designing clinical trials in the context of HTE > Identification of relevant predictive biomarkers during trials,P34,2
+N105,B0045,p,Main text > Designing clinical trials in the context of HTE > Identification of relevant predictive biomarkers during trials,P35,3
+N105,B0046,title,Main text > Designing clinical trials in the context of HTE > Large scale trials to predict ITEs,,1
+N105,B0047,p,Main text > Designing clinical trials in the context of HTE > Large scale trials to predict ITEs,P36,1
+N105,B0048,title,Main text > Challenges in applying HTE in practice,,1
+N105,B0049,p,Main text > Challenges in applying HTE in practice,P37,1
+N105,B0050,p,Main text > Challenges in applying HTE in practice,P38,2
+N105,B0051,p,Main text > Challenges in applying HTE in practice,P39,3
+N105,B0052,p,Main text > Challenges in applying HTE in practice,P40,4
+N105,B0053,p,Main text > Challenges in applying HTE in practice,P41,5
+N105,B0054,p,Main text > Challenges in applying HTE in practice,P42,6
+N105,B0055,title,Main text > Challenges in applying HTE in practice > Limitations to ITE,,1
+N105,B0056,p,Main text > Challenges in applying HTE in practice > Limitations to ITE,P43,1
+N105,B0057,p,Main text > Challenges in applying HTE in practice > Limitations to ITE,P44,2
+N105,B0058,p,Main text > Challenges in applying HTE in practice > Limitations to ITE,P45,3
+N105,B0059,title,Main text > Conclusions and Future Directions,,1
+N105,B0060,p,Main text > Conclusions and Future Directions,P46,1
+N105,B0061,title,Main text > Supplementary Material,,1
+N105,B0062,label,Main text > Supplementary Material,,1
+N105,B0063,fig,Additional figure/table/box text,F1,1
+N105,B0064,fig,Additional figure/table/box text,F2,2
+N105,B0065,fig,Additional figure/table/box text,F3,3
+N105,B0066,table-wrap,Additional figure/table/box text,T1,1
+N105,B0067,table-wrap,Additional figure/table/box text,T2,2
+N105,B0068,boxed-text,Additional figure/table/box text,BX1,1
+N105,B0069,boxed-text,Additional figure/table/box text,BX2,2

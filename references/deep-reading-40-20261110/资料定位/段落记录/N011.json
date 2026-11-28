@@ -1,0 +1,283 @@
+{
+  "source": {
+    "study_id": "N011",
+    "title": "Functional states of myeloid cells in cancer.",
+    "journal": "Cancer Cell",
+    "doi": "10.1016/j.ccell.2023.02.009",
+    "pmcid": "PMC10023509",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10023509/",
+    "source_version": "PMC作者稿（可能与期刊最终排版有差异）",
+    "source_xml": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\fulltext\\N011.xml",
+    "source_sha256": "f45a8e52d705267bbec2c37886203a09a2954ea1ded166aed2046650c01363bc",
+    "blocks_path": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\reading\\N011.blocks.json",
+    "block_count": 53,
+    "paragraph_ids": [
+      "B0002",
+      "B0004",
+      "B0005",
+      "B0007",
+      "B0009",
+      "B0011",
+      "B0012",
+      "B0013",
+      "B0015",
+      "B0016",
+      "B0017",
+      "B0018",
+      "B0020",
+      "B0021",
+      "B0022",
+      "B0023",
+      "B0025",
+      "B0026",
+      "B0027",
+      "B0028",
+      "B0029",
+      "B0031",
+      "B0032",
+      "B0034",
+      "B0035",
+      "B0036",
+      "B0037",
+      "B0038",
+      "B0039",
+      "B0041",
+      "B0043",
+      "B0044",
+      "B0045",
+      "B0046",
+      "B0047"
+    ],
+    "status": "main_text_directly_reread_and_analysed",
+    "read_ranges": [
+      "B0001-B0053"
+    ],
+    "in_active_40": true,
+    "completed_utc": "2026-11-10T10:28:15.713409+00:00"
+  },
+  "paragraph_rows": [
+    {
+      "blocks": [
+        "B0002"
+      ],
+      "analysis": "摘要提出少数功能状态跨越多种分群，并以脂质过氧化作为主要机制假说。"
+    },
+    {
+      "blocks": [
+        "B0004"
+      ],
+      "analysis": "只补足谱系和来源背景，将已有详尽细胞介绍交给其他综述，压缩非主线内容。"
+    },
+    {
+      "blocks": [
+        "B0005"
+      ],
+      "analysis": "定义经典与病理性激活，说明免疫抑制、成熟度和组织定位等判据，明确本文重点。"
+    },
+    {
+      "blocks": [
+        "B0007"
+      ],
+      "analysis": "将单细胞分群激增转为可回答的问题：这些簇是否真正反映功能状态。"
+    },
+    {
+      "blocks": [
+        "B0009"
+      ],
+      "analysis": "DC显示较稳定的亚群与功能对应，但LAMP3/CCR7状态跨来源，分类仍需辨别。"
+    },
+    {
+      "blocks": [
+        "B0011"
+      ],
+      "analysis": "巨噬细胞标记随癌种变化、不同标记可指向相似特征，削弱简单一簇一功能解释。"
+    },
+    {
+      "blocks": [
+        "B0012"
+      ],
+      "analysis": "比较跨簇共享的血管生成、吞噬与炎症特征；部分“功能”仍由表达特征推定。"
+    },
+    {
+      "blocks": [
+        "B0013"
+      ],
+      "analysis": "组织内位置与CD14细胞差异相接，将下一章的环境解释提前放入讨论。"
+    },
+    {
+      "blocks": [
+        "B0015"
+      ],
+      "analysis": "结合分群与离体功能实验识别经典与抑制性中性粒状态，并比较肿瘤和外周。"
+    },
+    {
+      "blocks": [
+        "B0016"
+      ],
+      "analysis": "对照人鼠分群及ISG相关亚群的不一致，保留预后方向与推定功能间的未解关系。"
+    },
+    {
+      "blocks": [
+        "B0017"
+      ],
+      "analysis": "肝癌类型和肺癌肿瘤/邻近组织比较支持环境塑形，轨迹仍不是实际谱系追踪。"
+    },
+    {
+      "blocks": [
+        "B0018"
+      ],
+      "analysis": "跨髓系的免疫抑制特征汇总到功能解释，并指出DC尚未同样显示这种二分。"
+    },
+    {
+      "blocks": [
+        "B0020"
+      ],
+      "analysis": "从骨髓、脾、其他组织到肿瘤的抑制梯度提出局部塑形解释，部分因果措辞偏强。"
+    },
+    {
+      "blocks": [
+        "B0021"
+      ],
+      "analysis": "用同患者来源、转移和体内外实验说明入瘤前状态也重要，修正纯局部解释。"
+    },
+    {
+      "blocks": [
+        "B0022"
+      ],
+      "analysis": "自发模型、移植模型与人类IFN方向不同，具体说明模型怎样改变结论。"
+    },
+    {
+      "blocks": [
+        "B0023"
+      ],
+      "analysis": "承认已知机制多样，提出跨细胞的氧化脂质作为后半篇的中心候选机制。"
+    },
+    {
+      "blocks": [
+        "B0025"
+      ],
+      "analysis": "介绍脂质与PUFA结构，为为什么易氧化、生成哪些产物准备必要化学背景。"
+    },
+    {
+      "blocks": [
+        "B0026"
+      ],
+      "analysis": "将肿瘤代谢和营养竞争接到免疫细胞所处环境。"
+    },
+    {
+      "blocks": [
+        "B0027"
+      ],
+      "analysis": "解释FAO及其在肿瘤和免疫细胞中的重组，注意这与脂质过氧化并非同一反应。"
+    },
+    {
+      "blocks": [
+        "B0028"
+      ],
+      "analysis": "比较线粒体与过氧化物酶体代谢，推导长链PUFA积累条件，含尚须检验的链式解释。"
+    },
+    {
+      "blocks": [
+        "B0029"
+      ],
+      "analysis": "区分酶促与非酶促产物及立体选择性，说明不能把所有氧化脂质当作同一信号。"
+    },
+    {
+      "blocks": [
+        "B0031"
+      ],
+      "analysis": "从其他死亡方式收束到铁死亡的氧化PE、GPX4及15LOX/PEBP1过程。"
+    },
+    {
+      "blocks": [
+        "B0032"
+      ],
+      "analysis": "肿瘤细胞铁死亡可能有利，T细胞铁死亡可能不利，为细胞对象决定净效应作铺垫。"
+    },
+    {
+      "blocks": [
+        "B0034"
+      ],
+      "analysis": "PMN-MDSC死亡前已抑制免疫，打破“杀死抑制细胞必然有益”的直觉。"
+    },
+    {
+      "blocks": [
+        "B0035"
+      ],
+      "analysis": "ACSL4、FATP2及AA/PGE2提供分子入口，删除后表型的原句存在方向表达歧义。"
+    },
+    {
+      "blocks": [
+        "B0036"
+      ],
+      "analysis": "分开已知PGE2与待识别氧化脂质，连接FATP2抑制实验和候选治疗用途。"
+    },
+    {
+      "blocks": [
+        "B0037"
+      ],
+      "analysis": "用iNOS解释巨噬细胞耐受差异，再列形态与脂质特征关联；后者与铁死亡联系较弱。"
+    },
+    {
+      "blocks": [
+        "B0038"
+      ],
+      "analysis": "DC脂滴积累对交叉呈递与内源呈递作用不同，把总体抑制细分为具体功能。"
+    },
+    {
+      "blocks": [
+        "B0039"
+      ],
+      "analysis": "从脂质来源、位置和HSP70结合解释运输障碍，再讨论早晚期铁死亡结果不一致。"
+    },
+    {
+      "blocks": [
+        "B0041"
+      ],
+      "analysis": "压力激素—中性粒—脂质产物—休眠细胞复苏形成第二条输出链，末尾提出未识别物与受体。"
+    },
+    {
+      "blocks": [
+        "B0043"
+      ],
+      "analysis": "开始按概念回收全文，而非重新逐项列研究。"
+    },
+    {
+      "blocks": [
+        "B0044"
+      ],
+      "analysis": "回收功能状态主张并明确DC例外，结论仍需要区分功能测定与特征推定。"
+    },
+    {
+      "blocks": [
+        "B0045"
+      ],
+      "analysis": "回收骨髓预处理对局部环境解释的补充，并提出早期干预设想。"
+    },
+    {
+      "blocks": [
+        "B0046"
+      ],
+      "analysis": "回收脂质富集和髓系传播模型，整体语气较强，部分概括超过单个体系。"
+    },
+    {
+      "blocks": [
+        "B0047"
+      ],
+      "analysis": "回收应激与死亡的时间差，提出肿瘤促铁死亡、免疫细胞保护的组合方向。"
+    }
+  ],
+  "paragraph_coverage": "35/35",
+  "main_text_direct_reread": true,
+  "available_figure_caption_text_read": true,
+  "visual_figures_reviewed": false,
+  "table_scope": "无主文表；1个框已读",
+  "supplementary_files_read": [],
+  "note": "Coverage is a record consistency check, not an independent quality score.",
+  "visual_media_counts": {
+    "main_figures": 0,
+    "graphical_abstracts": 0,
+    "image_tables": 0
+  },
+  "supplementary_scope": "未逐一独立审查附件；不作附件全部已读声明"
+}

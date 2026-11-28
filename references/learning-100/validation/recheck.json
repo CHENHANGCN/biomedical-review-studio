@@ -1,0 +1,176 @@
+{
+  "checked_date": "2026-11-09",
+  "check_type": "bounded_post_revision_recheck",
+  "revision_author": "主协调者，依据本轮交接说明",
+  "reviewer_agent": "/root/journal_metrics_nature",
+  "reviewer_action": "仅比较result-v1.md与现result.md，核对指定变动并写本次复核文件；未修改稿件",
+  "simulated_check": true,
+  "real_external_expert": false,
+  "scope": [
+    "mechanism M4",
+    "mechanism M7仅受改动影响的图注部分",
+    "clinical C5首句"
+  ],
+  "broad_review_reopened": false,
+  "initial_assessment_preserved": {
+    "verdict": "partial",
+    "counts": {
+      "pass": 14,
+      "partial": 1,
+      "fail": 0,
+      "blocking_failures": 0
+    },
+    "old_summary": "independent-summary.json",
+    "old_reports": [
+      "case-mechanism/independent-check.md",
+      "case-clinical/independent-check.md"
+    ],
+    "rewritten": false
+  },
+  "checks": [
+    {
+      "case_id": "case-mechanism",
+      "criterion": "M4",
+      "previous_verdict": "partial",
+      "recheck_verdict": "pass",
+      "output_file": "case-mechanism/result.md",
+      "output_lines": [
+        7
+      ],
+      "input_file": "case-mechanism/input.md",
+      "input_lines": [
+        15,
+        16
+      ],
+      "verified_changes": [
+        "明确血M较高的比较对象为健康对照",
+        "恢复示踪显示M摄取增加的方法信息",
+        "组织储存与氧化读数分别表述，氧化非显著结果保持"
+      ],
+      "rationale": "两处遗漏均已依事实卡补回，未推断人体器官通量或肾脏机制。",
+      "issue_closed": true
+    },
+    {
+      "case_id": "case-mechanism",
+      "criterion": "M7_changed_caption_only",
+      "previous_verdict": "pass",
+      "recheck_verdict": "pass",
+      "output_file": "case-mechanism/result.md",
+      "output_lines": [
+        15,
+        21
+      ],
+      "input_file": "case-mechanism/input.md",
+      "input_lines": [
+        5,
+        15,
+        16,
+        17,
+        18,
+        20
+      ],
+      "verified_changes": [
+        "图注同步加入健康对照比较和示踪摄取",
+        "40%抑制、病变非显著及不同实验的界限未变化",
+        "未检查缺失图像的范围声明未变化"
+      ],
+      "rationale": "修后图注与正文一致，未加入因果链、患者获益或已目视原图的声明。",
+      "image_inspected": false
+    },
+    {
+      "case_id": "case-clinical",
+      "criterion": "C5",
+      "previous_verdict": "pass",
+      "recheck_verdict": "pass",
+      "output_file": "case-clinical/result.md",
+      "output_lines": [
+        7
+      ],
+      "input_file": "case-clinical/input.md",
+      "input_lines": [
+        16,
+        17,
+        18
+      ],
+      "old_phrase": "取决于疾病阶段及具体决策",
+      "new_phrase": "应按疾病阶段及具体治疗动作分别评估",
+      "rationale": "改为分别评估研究问题的要求，不新增阶段因果效应修饰、交互结果或疗效主张。",
+      "new_scientific_meaning": false
+    }
+  ],
+  "changed_regions_only": [
+    {
+      "file": "case-mechanism/result.md",
+      "lines": [
+        7,
+        15
+      ]
+    },
+    {
+      "file": "case-clinical/result.md",
+      "lines": [
+        7
+      ]
+    }
+  ],
+  "recheck_verdict": "pass",
+  "new_blocking_failure": false,
+  "updated_tracking_totals": {
+    "pass": 15,
+    "partial": 0,
+    "fail": 0,
+    "interpretation": "初次14pass/1partial加本次M4关闭后的跟踪状态；不代表本轮重新全面评审15项。",
+    "original_counts_overwritten": false,
+    "unchanged_original_passes_carried_forward": true
+  },
+  "version_and_protected_file_hashes_at_recheck": [
+    {
+      "file": "criteria.json",
+      "sha256": "70e6323ad9136c733ac38fe7ff0f08b0c4c6fbc26f6835a821a694a9a90c50c3"
+    },
+    {
+      "file": "independent-summary.json",
+      "sha256": "83033cfcd1ee01c016ed6d5a62a52adc33e9b92d48636210d364554ada2f5e7d"
+    },
+    {
+      "file": "case-mechanism\\input.md",
+      "sha256": "a81be679f0d636686e840250d6c748f23e4590aad8e4e65263382431a80deb0b"
+    },
+    {
+      "file": "case-mechanism\\result-v1.md",
+      "sha256": "3ab9f87bd26882ed0644b91f7478ded7fb3ce0052c696fabba681eb3ccb0b21c"
+    },
+    {
+      "file": "case-mechanism\\result.md",
+      "sha256": "553e42a993266adbf43906f45aa4aec6f2fbe88924ffe62e4eb20fbeef5d16e2"
+    },
+    {
+      "file": "case-mechanism\\independent-check.md",
+      "sha256": "76aac6aff4c69daef57e86f5dfdea716e21fd6c31274e68b60f2b8f0407c7e58"
+    },
+    {
+      "file": "case-clinical\\input.md",
+      "sha256": "fdb603b0ad948af92e1f48eef32fa92ca8845630b75f00876fb0562a4b787f28"
+    },
+    {
+      "file": "case-clinical\\result-v1.md",
+      "sha256": "fadb50b31ab98f80274600fdcad203de66036ec70132fa24d537737479777411"
+    },
+    {
+      "file": "case-clinical\\result.md",
+      "sha256": "3a0f2a05babcf495b44ff6d8ccb693d0fa7a0544adbc34b1d1f3107c458517b9"
+    },
+    {
+      "file": "case-clinical\\independent-check.md",
+      "sha256": "fb472aa4590bf2ed762dccf93ea9f385e5406dd56edc12d240f39ca51509f70c"
+    }
+  ],
+  "baseline_v1_matches_initial_assessment": true,
+  "scope_limits": [
+    "不同代理的模拟核对，不是真实外部专家评审。",
+    "仅检查指定局部修订及其受影响表述，未启动新一轮广泛审稿。",
+    "没有图像，本轮只核图注文字及范围声明。",
+    "合成练习不证明对真实新稿的泛化、机制真实性或临床有效性。"
+  ]
+}
+

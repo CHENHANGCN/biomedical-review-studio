@@ -1,0 +1,4 @@
+interface:
+  display_name: "六专家生物医学综述工作室"
+  short_description: "生物医学综述选题与写作、四位虚拟专家独立审稿、实质修订和逐项复核"
+  default_prompt: "请使用 $biomedical-review-studio，按我的任务完成综述选题、写作、独立模拟审稿或修订；按意见修改时逐项复核实际改文，明确已解决与未解决的问题。"

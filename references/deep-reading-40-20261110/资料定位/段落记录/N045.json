@@ -1,0 +1,387 @@
+{
+  "source": {
+    "study_id": "N045",
+    "title": "The complex interplay between aging and cancer.",
+    "journal": "Nature Aging",
+    "doi": "10.1038/s43587-025-00827-z",
+    "pmcid": "PMC7618899",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618899/",
+    "source_version": "PMC作者稿（可能与期刊最终排版有差异）",
+    "source_xml": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\fulltext\\N045.xml",
+    "source_sha256": "cbea985976f23c137db29c25825bca0dc4897923153a2d9a75f42664975b1d54",
+    "blocks_path": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\reading\\N045.blocks.json",
+    "block_count": 65,
+    "paragraph_ids": [
+      "B0001",
+      "B0002",
+      "B0003",
+      "B0004",
+      "B0005",
+      "B0006",
+      "B0008",
+      "B0009",
+      "B0010",
+      "B0011",
+      "B0012",
+      "B0013",
+      "B0015",
+      "B0016",
+      "B0017",
+      "B0018",
+      "B0019",
+      "B0021",
+      "B0022",
+      "B0023",
+      "B0024",
+      "B0026",
+      "B0027",
+      "B0028",
+      "B0029",
+      "B0030",
+      "B0031",
+      "B0032",
+      "B0034",
+      "B0035",
+      "B0036",
+      "B0037",
+      "B0038",
+      "B0039",
+      "B0040",
+      "B0042",
+      "B0043",
+      "B0044",
+      "B0045",
+      "B0046",
+      "B0047",
+      "B0048",
+      "B0050",
+      "B0051",
+      "B0052",
+      "B0053",
+      "B0054",
+      "B0056",
+      "B0057"
+    ],
+    "status": "main_text_directly_reread_and_analysed",
+    "read_ranges": [
+      "B0001-B0065"
+    ],
+    "in_active_40": true,
+    "completed_utc": "2026-11-10T10:56:52.849323+00:00"
+  },
+  "paragraph_rows": [
+    {
+      "blocks": [
+        "B0001"
+      ],
+      "analysis": "摘要限定讨论的机制和动物证据，突出衰老与癌症并非单向关系。"
+    },
+    {
+      "blocks": [
+        "B0002"
+      ],
+      "analysis": "年龄分布提出关联，极高龄发病下降同时引出诊断遗漏解释。"
+    },
+    {
+      "blocks": [
+        "B0003"
+      ],
+      "analysis": "从损伤积累和维护失衡解释衰老，进化解释保留为理论。"
+    },
+    {
+      "blocks": [
+        "B0004"
+      ],
+      "analysis": "早衰和长寿物种案例表明年龄表型与癌症风险不能简单等同。"
+    },
+    {
+      "blocks": [
+        "B0005"
+      ],
+      "analysis": "区分共享与相互拮抗的途径，建立全文需要解释的关系。"
+    },
+    {
+      "blocks": [
+        "B0006"
+      ],
+      "analysis": "界定基因组、端粒、细胞衰老、免疫范围及动物模型用途。"
+    },
+    {
+      "blocks": [
+        "B0008"
+      ],
+      "analysis": "先给时间允许突变积累的常见模型。"
+    },
+    {
+      "blocks": [
+        "B0009"
+      ],
+      "analysis": "儿童癌、肠段差别和测量限制共同说明突变负荷解释不完整。"
+    },
+    {
+      "blocks": [
+        "B0010"
+      ],
+      "analysis": "将突变的后果扩展到非癌性的细胞功能变化。"
+    },
+    {
+      "blocks": [
+        "B0011"
+      ],
+      "analysis": "正常组织克隆扩增说明带驱动突变的克隆也可长期存在。"
+    },
+    {
+      "blocks": [
+        "B0012"
+      ],
+      "analysis": "线性突变与非线性发病不匹配，正常克隆甚至可能排除早期肿瘤。"
+    },
+    {
+      "blocks": [
+        "B0013"
+      ],
+      "analysis": "从突变结果回到损伤及修复的产生过程。"
+    },
+    {
+      "blocks": [
+        "B0015"
+      ],
+      "analysis": "分开物理损伤和序列突变，建立后面不可互换的解释变量。"
+    },
+    {
+      "blocks": [
+        "B0016"
+      ],
+      "analysis": "修复缺陷和跨物种速率关联支持维护的重要性，阈值仍是解释。"
+    },
+    {
+      "blocks": [
+        "B0017"
+      ],
+      "analysis": "修复下降与突变速率稳定的张力引出选择和细胞分裂的替代解释。"
+    },
+    {
+      "blocks": [
+        "B0018"
+      ],
+      "analysis": "不同修复分支分别关联早衰或癌症，限制共同机制的概括。"
+    },
+    {
+      "blocks": [
+        "B0019"
+      ],
+      "analysis": "提示损伤还可留下表观遗传后果，接下一节。"
+    },
+    {
+      "blocks": [
+        "B0021"
+      ],
+      "analysis": "表观状态、转座元件和重编程引入另一类损伤后果。"
+    },
+    {
+      "blocks": [
+        "B0022"
+      ],
+      "analysis": "解释表观变化怎样影响肿瘤相关基因和修复过程。"
+    },
+    {
+      "blocks": [
+        "B0023"
+      ],
+      "analysis": "给出判断特定表观改变因果作用的检测、功能和逆转要求。"
+    },
+    {
+      "blocks": [
+        "B0024"
+      ],
+      "analysis": "收束突变及表观改变的不确定性，转到持续未修复损伤和端粒。"
+    },
+    {
+      "blocks": [
+        "B0026"
+      ],
+      "analysis": "从保护、缩短和不可修复性推到端粒功能失常，解释长度指标的不足。"
+    },
+    {
+      "blocks": [
+        "B0027"
+      ],
+      "analysis": "癌细胞维持端粒的主要方式及少数例外，避免把永生性机制绝对化。"
+    },
+    {
+      "blocks": [
+        "B0028"
+      ],
+      "analysis": "短端粒、长端粒的疾病差异及检查点失活解释方向反转。"
+    },
+    {
+      "blocks": [
+        "B0029"
+      ],
+      "analysis": "人鼠端粒差别先于模型结果介绍，说明模型为何会产生不同表现。"
+    },
+    {
+      "blocks": [
+        "B0030"
+      ],
+      "analysis": "代数、细胞范围和催化外功能解释端粒酶敲除模型。"
+    },
+    {
+      "blocks": [
+        "B0031"
+      ],
+      "analysis": "将相反肿瘤结果归到检查点、端粒状态及酶的其他功能。"
+    },
+    {
+      "blocks": [
+        "B0032"
+      ],
+      "analysis": "用持续损伤反应和细胞衰老连接下一章。"
+    },
+    {
+      "blocks": [
+        "B0034"
+      ],
+      "analysis": "定义细胞衰老并指出损伤信号和突变生成难以解耦。"
+    },
+    {
+      "blocks": [
+        "B0035"
+      ],
+      "analysis": "衰老细胞生成、旁分泌传播和清除共同解释负荷积累。"
+    },
+    {
+      "blocks": [
+        "B0036"
+      ],
+      "analysis": "注入与去除实验分别提供充分性及干预证据，落到动物范围。"
+    },
+    {
+      "blocks": [
+        "B0037"
+      ],
+      "analysis": "细胞内停滞及外部免疫监视提供抑癌机制，逃逸则改变结局。"
+    },
+    {
+      "blocks": [
+        "B0038"
+      ],
+      "analysis": "共注射、免疫条件和去除实验解释促癌的细胞外作用。"
+    },
+    {
+      "blocks": [
+        "B0039"
+      ],
+      "analysis": "治疗诱导的衰老将前述机制接到疗效与副作用。"
+    },
+    {
+      "blocks": [
+        "B0040"
+      ],
+      "analysis": "将衰老负荷的净效应落在免疫清除能力，转入免疫章。"
+    },
+    {
+      "blocks": [
+        "B0042"
+      ],
+      "analysis": "区分免疫功能随龄变化与免疫细胞发生细胞衰老。"
+    },
+    {
+      "blocks": [
+        "B0043"
+      ],
+      "analysis": "免疫系统限定的遗传模型和人体关联共同讨论系统衰老。"
+    },
+    {
+      "blocks": [
+        "B0044"
+      ],
+      "analysis": "免疫编辑和炎症解释环境如何使已有突变的细胞更易成瘤。"
+    },
+    {
+      "blocks": [
+        "B0045"
+      ],
+      "analysis": "注射位置、骨髓年龄和炎症干预把免疫年龄的作用进一步拆开。"
+    },
+    {
+      "blocks": [
+        "B0046"
+      ],
+      "analysis": "巨噬细胞去除及端粒模型中的抗炎效应连接前述几章。"
+    },
+    {
+      "blocks": [
+        "B0047"
+      ],
+      "analysis": "展开端粒损伤、炎症和克隆扩增的反馈，不再只是并列机制。"
+    },
+    {
+      "blocks": [
+        "B0048"
+      ],
+      "analysis": "全身互作使模型的年龄与免疫条件成为下一章的问题。"
+    },
+    {
+      "blocks": [
+        "B0050"
+      ],
+      "analysis": "对实际动物年龄、性别和患者年龄提出匹配要求。"
+    },
+    {
+      "blocks": [
+        "B0051"
+      ],
+      "analysis": "说明操纵单个衰老过程能够检验因果，也会改变模型适用范围。"
+    },
+    {
+      "blocks": [
+        "B0052"
+      ],
+      "analysis": "免疫缺陷与完整模型、异龄骨髓移植分别回答不同问题。"
+    },
+    {
+      "blocks": [
+        "B0053"
+      ],
+      "analysis": "移植、化学诱导和遗传模型按起始、异质性及微环境比较。"
+    },
+    {
+      "blocks": [
+        "B0054"
+      ],
+      "analysis": "归纳模型覆盖不全，但“无完美模型”较前段具体比较信息少。"
+    },
+    {
+      "blocks": [
+        "B0056"
+      ],
+      "analysis": "回到多病共存和互相借用治疗策略，同时强调动物研究的作用。"
+    },
+    {
+      "blocks": [
+        "B0057"
+      ],
+      "analysis": "重申选择的范围和未讨论机制，展望相对宽泛。"
+    }
+  ],
+  "paragraph_coverage": "49/49",
+  "main_text_direct_reread": true,
+  "available_figure_caption_text_read": true,
+  "visual_figures_reviewed": true,
+  "table_scope": "1张表及3个框已读；表格单元格另查",
+  "supplementary_files_read": [],
+  "note": "Coverage is a record consistency check, not an independent quality score.",
+  "visual_scope": [
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+  ],
+  "visual_media_counts": {
+    "main_figures": 4,
+    "graphical_abstracts": 0,
+    "image_tables": 0
+  },
+  "supplementary_scope": "未逐一独立审查附件；不作附件全部已读声明"
+}

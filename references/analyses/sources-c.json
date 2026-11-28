@@ -1,0 +1,145 @@
+{
+  "verified_date": "2026-10-29",
+  "journal_metrics": {
+    "source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "heading": "2025 Journal Metrics",
+    "Nature Reviews Neuroscience": {
+      "jif": 29.0,
+      "jif_year": 2025
+    },
+    "Nature Reviews Endocrinology": {
+      "jif": 39.1,
+      "jif_year": 2025
+    },
+    "note": "Publisher-reported JIF; journal-level metric, not a quality score for individual papers."
+  },
+  "volume_proxies": [
+    {
+      "journal": "Nat Rev Neurosci",
+      "query": "JOURNAL:\"Nat Rev Neurosci\" AND FIRST_PDATE:[2025-01-01 TO 2025-12-31] AND SRC:MED",
+      "count": 112,
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=JOURNAL%3A%22Nat+Rev+Neurosci%22+AND+FIRST_PDATE%3A%5B2025-01-01+TO+2025-12-31%5D+AND+SRC%3AMED&format=json&pageSize=1",
+      "verified": "2026-10-29",
+      "meaning": "Europe PMC MED-source records whose first publication date falls in calendar 2025, all indexed publication types; an indexed-volume proxy, not exact publisher annual output"
+    },
+    {
+      "journal": "Nat Rev Endocrinol",
+      "query": "JOURNAL:\"Nat Rev Endocrinol\" AND FIRST_PDATE:[2025-01-01 TO 2025-12-31] AND SRC:MED",
+      "count": 146,
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=JOURNAL%3A%22Nat+Rev+Endocrinol%22+AND+FIRST_PDATE%3A%5B2025-01-01+TO+2025-12-31%5D+AND+SRC%3AMED&format=json&pageSize=1",
+      "verified": "2026-10-29",
+      "meaning": "Europe PMC MED-source records whose first publication date falls in calendar 2025, all indexed publication types; an indexed-volume proxy, not exact publisher annual output"
+    }
+  ],
+  "discovery_queries": [
+    {
+      "query": "JOURNAL:\"Nat Rev Neurosci\" AND FIRST_PDATE:[2019-01-01 TO 2025-12-31] AND HAS_FT:Y",
+      "source": "Europe PMC REST search",
+      "hitCount": 136
+    },
+    {
+      "query": "JOURNAL:\"Nat Rev Endocrinol\" AND FIRST_PDATE:[2019-01-01 TO 2025-12-31] AND HAS_FT:Y",
+      "source": "Europe PMC REST search",
+      "hitCount": 151
+    }
+  ],
+  "paper_sources": [
+    {
+      "id": "C01",
+      "publisher": "https://www.nature.com/articles/s41583-023-00684-y",
+      "fulltext": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10026800/fullTextXML",
+      "pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10026800/",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/36941369/",
+      "verified": "2026-10-29"
+    },
+    {
+      "id": "C02",
+      "publisher": "https://www.nature.com/articles/s41583-022-00609-1",
+      "fulltext": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9997616/fullTextXML",
+      "pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9997616/",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/35831442/",
+      "verified": "2026-10-29"
+    },
+    {
+      "id": "C03",
+      "publisher": "https://www.nature.com/articles/s41583-021-00525-w",
+      "fulltext": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8527980/fullTextXML",
+      "pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8527980/",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/34671105/",
+      "verified": "2026-10-29"
+    },
+    {
+      "id": "C04",
+      "publisher": "https://www.nature.com/articles/s41583-025-00945-y",
+      "fulltext": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7619050/fullTextXML",
+      "pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7619050/",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/40745219/",
+      "verified": "2026-10-29"
+    },
+    {
+      "id": "C05",
+      "publisher": "https://www.nature.com/articles/s41583-021-00428-w",
+      "fulltext": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7856857/fullTextXML",
+      "pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7856857/",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/33536614/",
+      "verified": "2026-10-29"
+    },
+    {
+      "id": "C06",
+      "publisher": "https://www.nature.com/articles/s41574-023-00833-4",
+      "fulltext": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10153049/fullTextXML",
+      "pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10153049/",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/37130947/",
+      "verified": "2026-10-29"
+    },
+    {
+      "id": "C07",
+      "publisher": "https://www.nature.com/articles/s41574-022-00747-7",
+      "fulltext": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9590398/fullTextXML",
+      "pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9590398/",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/36280789/",
+      "verified": "2026-10-29"
+    },
+    {
+      "id": "C08",
+      "publisher": "https://www.nature.com/articles/s41574-023-00845-0",
+      "fulltext": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10204695/fullTextXML",
+      "pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204695/",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/37221402/",
+      "verified": "2026-10-29"
+    },
+    {
+      "id": "C09",
+      "publisher": "https://www.nature.com/articles/s41574-021-00593-z",
+      "fulltext": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8609267/fullTextXML",
+      "pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8609267/",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/34815552/",
+      "verified": "2026-10-29"
+    },
+    {
+      "id": "C10",
+      "publisher": "https://www.nature.com/articles/s41574-022-00655-w",
+      "fulltext": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8999997/fullTextXML",
+      "pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8999997/",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/35411073/",
+      "verified": "2026-10-29"
+    }
+  ],
+  "screening_notes": [
+    {
+      "pmcid": "PMC8081006",
+      "title": "Environmental influences on the pace of brain development",
+      "decision": "Excluded: main body explicitly describes itself as Perspective despite XML review-article label."
+    },
+    {
+      "pmcid": "PMC8762447",
+      "decision": "Excluded: XML brief-report, not selected as a narrative Review."
+    }
+  ],
+  "limitations": [
+    "Purposive OA/fulltext-accessible sample, not a systematic census or unbiased sample of high-impact reviews.",
+    "Main body and captions deeply read; figure pixels, all supplements and all cited primary studies were not independently audited.",
+    "Publication-volume proxy alone does not establish journal quality, and high output alone does not establish poor quality.",
+    "Years for C03, C07 and C09 use issue year and separately retain earlier online publication dates."
+  ]
+}

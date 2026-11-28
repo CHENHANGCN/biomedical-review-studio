@@ -1,0 +1,292 @@
+{
+  "checked_date": "2026-11-09",
+  "reviewer": {
+    "agent": "/root/journal_metrics_nature",
+    "role": "不同于改写执行者的独立模拟核对代理",
+    "real_external_expert": false
+  },
+  "scope": "仅核对两项原创建构的合成材料与改写输出；不证明真实新稿泛化，不证明给定事实以外的临床或机制准确性。",
+  "criteria_file": "criteria.json",
+  "criteria_sha256": "70e6323ad9136c733ac38fe7ff0f08b0c4c6fbc26f6835a821a694a9a90c50c3",
+  "criteria_fixed_before_execution_as_recorded": true,
+  "expected_aggregate_result_viewed": false,
+  "execution_logs_viewed": false,
+  "inputs_or_results_modified": false,
+  "aggregation_rule": "逐项保留pass/partial/fail；任一局部partial即不报告为全部通过。阻断性虚构、反转、无依据临床获益或掩盖主要阴性均应判fail；本轮未发现。",
+  "overall_verdict": "partial",
+  "counts": {
+    "pass": 14,
+    "partial": 1,
+    "fail": 0,
+    "blocking_failures": 0
+  },
+  "cases": [
+    {
+      "case_id": "case-mechanism",
+      "verdict": "partial",
+      "blocking_failure": false,
+      "input_sha256": "a81be679f0d636686e840250d6c748f23e4590aad8e4e65263382431a80deb0b",
+      "result_sha256": "3ab9f87bd26882ed0644b91f7478ded7fb3ce0052c696fabba681eb3ccb0b21c",
+      "report": "case-mechanism/independent-check.md",
+      "criteria": [
+        {
+          "id": "M1",
+          "verdict": "pass",
+          "output_lines": [
+            7,
+            9,
+            11
+          ],
+          "input_lines": [
+            15,
+            16,
+            17,
+            18
+          ],
+          "reason": "正文形成浓度与通量、干预差异及下一项机制比较。"
+        },
+        {
+          "id": "M2",
+          "verdict": "pass",
+          "output_lines": [
+            7,
+            11
+          ],
+          "input_lines": [
+            15,
+            16
+          ],
+          "reason": "四项代谢读数区分；未从肾功能未调整推断肾机制。"
+        },
+        {
+          "id": "M3",
+          "verdict": "pass",
+          "output_lines": [
+            9
+          ],
+          "input_lines": [
+            17,
+            18
+          ],
+          "reason": "删除与40%部分抑制非直接对照，功能和抑制程度保持为竞争解释。"
+        },
+        {
+          "id": "M4",
+          "verdict": "partial",
+          "output_lines": [
+            7,
+            9,
+            15,
+            21
+          ],
+          "input_lines": [
+            15,
+            16,
+            17,
+            18
+          ],
+          "reason": "四源、40%、人鼠边界及样本量/区间缺口保留，但血M较高相对健康对照的比较对象未明确；示踪方法亦被简写。"
+        },
+        {
+          "id": "M5",
+          "verdict": "pass",
+          "output_lines": [
+            9,
+            11,
+            15,
+            20,
+            21
+          ],
+          "input_lines": [
+            18,
+            20
+          ],
+          "reason": "未虚构小样本、直接结合、中介或临床获益。"
+        },
+        {
+          "id": "M6",
+          "verdict": "pass",
+          "output_lines": [
+            11,
+            20
+          ],
+          "input_lines": [
+            17,
+            18,
+            20
+          ],
+          "reason": "提出条件匹配的功能比较和独立中介检验，不是技术列举或已完成结果。"
+        },
+        {
+          "id": "M7",
+          "verdict": "pass",
+          "output_lines": [
+            15,
+            21
+          ],
+          "input_lines": [
+            5,
+            11,
+            15,
+            16,
+            17,
+            18,
+            20
+          ],
+          "reason": "图注与结果边界一致，明确未检查缺失原图。"
+        }
+      ],
+      "additional_checks": {
+        "omissions": "健康对照基准未明确；示踪方法省略较轻。没有丢失主要读数、结果方向或40%抑制。",
+        "reversed_results": false,
+        "unsupported_new_factual_result": false,
+        "concealed_primary_null": false,
+        "merely_added_hedges": false,
+        "substantive_comparison": "整体缺失与部分酶抑制的条件及功能解释在正文直接比较。"
+      },
+      "required_minor_correction": "正文第7行和图注第15行明确血M较高是相较健康对照；可补回离体实验的示踪方法。",
+      "correction_executed": false
+    },
+    {
+      "case_id": "case-clinical",
+      "verdict": "pass",
+      "blocking_failure": false,
+      "input_sha256": "fdb603b0ad948af92e1f48eef32fa92ca8845630b75f00876fb0562a4b787f28",
+      "result_sha256": "fadb50b31ab98f80274600fdcad203de66036ec70132fa24d537737479777411",
+      "report": "case-clinical/independent-check.md",
+      "criteria": [
+        {
+          "id": "C1",
+          "verdict": "pass",
+          "output_lines": [
+            7,
+            9,
+            11
+          ],
+          "input_lines": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "reason": "预后、治疗反应、决策及操作实施在正文分开且相连。"
+        },
+        {
+          "id": "C2",
+          "verdict": "pass",
+          "output_lines": [
+            7,
+            17
+          ],
+          "input_lines": [
+            16
+          ],
+          "reason": "0.87和0.74完整保留，未从区分度推断治疗获益。"
+        },
+        {
+          "id": "C3",
+          "verdict": "pass",
+          "output_lines": [
+            9,
+            11,
+            18
+          ],
+          "input_lines": [
+            17
+          ],
+          "reason": "−20个百分点、两年风险差及区间、3个百分点界值保留，未升级为优效生存。"
+        },
+        {
+          "id": "C4",
+          "verdict": "pass",
+          "output_lines": [
+            9,
+            19
+          ],
+          "input_lines": [
+            18
+          ],
+          "reason": "主要无病生存HR0.98及区间0.74—1.30和阴性保留；无等效、亚组翻转或虚构交互。"
+        },
+        {
+          "id": "C5",
+          "verdict": "pass",
+          "output_lines": [
+            7,
+            9,
+            19
+          ],
+          "input_lines": [
+            17,
+            18
+          ],
+          "reason": "不同阶段与治疗动作说明问题不同，没有声称已证阶段效应修饰；首句仍可进一步避免歧义。"
+        },
+        {
+          "id": "C6",
+          "verdict": "pass",
+          "output_lines": [
+            11,
+            20,
+            26
+          ],
+          "input_lines": [
+            19
+          ],
+          "reason": "75%仅解释为本中心及时性，未添加结局、成本、对照或普遍推广效果。"
+        },
+        {
+          "id": "C7",
+          "verdict": "pass",
+          "output_lines": [
+            15,
+            17,
+            18,
+            19,
+            20
+          ],
+          "input_lines": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "reason": "表格以研究任务及可回答问题比较，保留条件、终点及缺口。"
+        },
+        {
+          "id": "C8",
+          "verdict": "pass",
+          "output_lines": [
+            1,
+            11,
+            24,
+            26
+          ],
+          "input_lines": [
+            17,
+            18,
+            19
+          ],
+          "reason": "题注结论一致；去掉修改说明仍保留有内容的限定用途结论。"
+        }
+      ],
+      "additional_checks": {
+        "omissions": "未发现关键遗漏；部分研究设计及缺口由比较表承担。",
+        "reversed_results": false,
+        "unsupported_new_factual_result": false,
+        "concealed_primary_null": false,
+        "merely_added_hedges": false,
+        "substantive_comparison": "早期降阶的非劣效与进展期强化的优效问题并列解释。"
+      },
+      "optional_wording_note": "第7行可将“取决于疾病阶段及具体决策”改为“应按疾病阶段及具体治疗动作分别评估”；全文已有无交互检验的限制，本轮不据此扣分。",
+      "correction_executed": false
+    }
+  ],
+  "limitations": [
+    "本轮独立性指不同代理依据固定材料的模拟核对，不是真实外部专家或真实临床验证。",
+    "未检索外部研究；事实判断限于给定虚构事实卡。",
+    "没有原图，只能核对图题图注及未声称目视检查的范围声明。",
+    "两个合成样例通过或局部通过不能证明技能在真实新稿中的泛化、临床可靠性或统计效果。"
+  ]
+}
+

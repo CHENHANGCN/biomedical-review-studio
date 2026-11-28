@@ -1,0 +1,248 @@
+{
+  "source": {
+    "study_id": "N042",
+    "title": "Prospects for ferroptosis therapies in cancer.",
+    "journal": "Nature Cancer",
+    "doi": "10.1038/s43018-025-01037-7",
+    "pmcid": "PMC13066655",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13066655/",
+    "source_version": "PMC作者稿（可能与期刊最终排版有差异）",
+    "source_xml": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\fulltext\\N042.xml",
+    "source_sha256": "e1b330a9588971e09a36416dd05043162b948fc9a8efaf01fceb4e7ecb8249a0",
+    "blocks_path": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\reading\\N042.blocks.json",
+    "block_count": 51,
+    "paragraph_ids": [
+      "B0001",
+      "B0002",
+      "B0004",
+      "B0006",
+      "B0007",
+      "B0009",
+      "B0010",
+      "B0011",
+      "B0013",
+      "B0015",
+      "B0017",
+      "B0018",
+      "B0019",
+      "B0021",
+      "B0023",
+      "B0024",
+      "B0026",
+      "B0027",
+      "B0029",
+      "B0031",
+      "B0033",
+      "B0035",
+      "B0037",
+      "B0039",
+      "B0041",
+      "B0043",
+      "B0044",
+      "B0045",
+      "B0046",
+      "B0047"
+    ],
+    "status": "main_text_directly_reread_and_analysed",
+    "read_ranges": [
+      "B0001-B0051"
+    ],
+    "in_active_40": true,
+    "completed_utc": "2026-11-10T10:50:46.755458+00:00"
+  },
+  "paragraph_rows": [
+    {
+      "blocks": [
+        "B0001"
+      ],
+      "analysis": "摘要直接提出机制知识与治疗转化间的差距。"
+    },
+    {
+      "blocks": [
+        "B0002"
+      ],
+      "analysis": "用发现来源和动物作用建立潜力，再提出缓慢开发或关键缺口两种解释。"
+    },
+    {
+      "blocks": [
+        "B0004"
+      ],
+      "analysis": "分开死亡执行与刺激下的敏感性，为标志物和靶点讨论定坐标。"
+    },
+    {
+      "blocks": [
+        "B0006"
+      ],
+      "analysis": "介绍脂质损伤的执行过程及不同细胞差别，将差别接到预测和标记困难。"
+    },
+    {
+      "blocks": [
+        "B0007"
+      ],
+      "analysis": "膜修复和促损伤反馈并存，说明过氧化物积累后仍有调节。"
+    },
+    {
+      "blocks": [
+        "B0009"
+      ],
+      "analysis": "铁、PUFA/MUFA及防御机制共同决定敏感性，单一分子不足概括阈值。"
+    },
+    {
+      "blocks": [
+        "B0010"
+      ],
+      "analysis": "GPX4与其他防御通路比较，同时引出正常组织依赖及治疗窗口。"
+    },
+    {
+      "blocks": [
+        "B0011"
+      ],
+      "analysis": "上游代谢扩大可干预范围，也扩大影响基本代谢的可能性。"
+    },
+    {
+      "blocks": [
+        "B0013"
+      ],
+      "analysis": "状态、周期及治疗残存细胞的变化使敏感窗口具有时间性。"
+    },
+    {
+      "blocks": [
+        "B0015"
+      ],
+      "analysis": "邻接可传播死亡，高密度又可能提高耐受，两个过程需在相同情景比较。"
+    },
+    {
+      "blocks": [
+        "B0017"
+      ],
+      "analysis": "肿瘤死亡释放危险信号，却未必形成有效免疫原性死亡和疫苗保护。"
+    },
+    {
+      "blocks": [
+        "B0018"
+      ],
+      "analysis": "区分免疫细胞响应肿瘤死亡与自己发生死亡，两者可产生不同净效应。"
+    },
+    {
+      "blocks": [
+        "B0019"
+      ],
+      "analysis": "免疫缺陷模型漏掉免疫细胞自身敏感性，因此模型选择影响治疗解释。"
+    },
+    {
+      "blocks": [
+        "B0021"
+      ],
+      "analysis": "将既有靶点和其他诱导方式带入效力与代价比较。"
+    },
+    {
+      "blocks": [
+        "B0023"
+      ],
+      "analysis": "system xc−的作用理由、正常组织耐受及现有工具提供候选基础。"
+    },
+    {
+      "blocks": [
+        "B0024"
+      ],
+      "analysis": "肿瘤消退有限可能来自药物不足，也可能来自替代半胱氨酸来源和耐受。"
+    },
+    {
+      "blocks": [
+        "B0026"
+      ],
+      "analysis": "GPX4工具的选择性、暴露、靶点占有与毒性分层解释体内效果。"
+    },
+    {
+      "blocks": [
+        "B0027"
+      ],
+      "analysis": "上游GCL抑制的既往失败提醒通路合理不等于已获得治疗窗口。"
+    },
+    {
+      "blocks": [
+        "B0029"
+      ],
+      "analysis": "FSP1的人鼠差别、作用位点和正常组织耐受，与单药效果未知并列。"
+    },
+    {
+      "blocks": [
+        "B0031"
+      ],
+      "analysis": "药物重用案例及临床失败不能只凭体外铁死亡结果重新宣称成功。"
+    },
+    {
+      "blocks": [
+        "B0033"
+      ],
+      "analysis": "纳米颗粒、饮食和细胞工程扩展操作方式，模型与组合条件仍需保留。"
+    },
+    {
+      "blocks": [
+        "B0035"
+      ],
+      "analysis": "回到最可能有效的癌种和时机，说明工具出现后仍有患者选择问题。"
+    },
+    {
+      "blocks": [
+        "B0037"
+      ],
+      "analysis": "谱系与突变可提供依赖，但MYCN模型仍需多重操作，不能只看高敏标签。"
+    },
+    {
+      "blocks": [
+        "B0039"
+      ],
+      "analysis": "按脂质、抗氧化和铁代谢解释癌种脆弱性，临床窗口尚未兑现。"
+    },
+    {
+      "blocks": [
+        "B0041"
+      ],
+      "analysis": "转移路径和部位改变环境，原发瘤生长抑制不等于延长总体生存。"
+    },
+    {
+      "blocks": [
+        "B0043"
+      ],
+      "analysis": "结尾先明确尚缺安全、有效和体内机制确认，接下来逐项回收。"
+    },
+    {
+      "blocks": [
+        "B0044"
+      ],
+      "analysis": "细胞内外变化共同决定窗口，免疫保护与杀瘤需要同时考虑。"
+    },
+    {
+      "blocks": [
+        "B0045"
+      ],
+      "analysis": "分开敏感性预测与已发生死亡的识别，说明现有组织标记的特异性限制。"
+    },
+    {
+      "blocks": [
+        "B0046"
+      ],
+      "analysis": "靶向递送、替代靶点和免疫细胞保护分别回应前文毒性与净效应问题。"
+    },
+    {
+      "blocks": [
+        "B0047"
+      ],
+      "analysis": "提出可用工具应检验消退、耐受、组合和免疫完整模型，结论保留可检验任务。"
+    }
+  ],
+  "paragraph_coverage": "30/30",
+  "main_text_direct_reread": true,
+  "available_figure_caption_text_read": true,
+  "visual_figures_reviewed": false,
+  "table_scope": "1张表文字已读",
+  "supplementary_files_read": [],
+  "note": "Coverage is a record consistency check, not an independent quality score.",
+  "visual_media_counts": {
+    "main_figures": 0,
+    "graphical_abstracts": 0,
+    "image_tables": 0
+  },
+  "supplementary_scope": "未逐一独立审查附件；不作附件全部已读声明"
+}

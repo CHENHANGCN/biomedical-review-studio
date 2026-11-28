@@ -1,0 +1,47 @@
+[
+  {
+    "study_id": "N007",
+    "title": "Human determinants of age-dependent patterns of death from infection.",
+    "doi": "10.1016/j.immuni.2024.05.020",
+    "reason": "正式Perspective；完整阅读后作为补充，不纳入叙述Review主样本。",
+    "replacement": "N104",
+    "type_source": "https://www.sciencedirect.com/science/article/pii/S1074761324002747",
+    "full_main_text_read": true
+  },
+  {
+    "study_id": "N021",
+    "title": "Regulation of RNA polymerase II transcription through re-initiation and bursting.",
+    "doi": "10.1016/j.molcel.2025.04.011",
+    "reason": "正式Perspective；仅完成体裁筛查，不称阅读全文。",
+    "replacement": "N102",
+    "type_source": "https://www.sciencedirect.com/science/article/pii/S1097276525003144",
+    "full_main_text_read": false
+  },
+  {
+    "study_id": "N032",
+    "title": "Cell Painting: a decade of discovery and innovation in cellular imaging.",
+    "doi": "10.1038/s41592-024-02528-8",
+    "reason": "正文报告系统检索、PRISMA及研究级筛选，按系统综述排除；仅读类型筛查所需部分。",
+    "replacement": "N103",
+    "type_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11810604/",
+    "full_main_text_read": false
+  },
+  {
+    "study_id": "N077",
+    "title": "Rise of precision medicine: can it deliver on its promise in IBD?",
+    "doi": "10.1136/gutjnl-2023-330000",
+    "reason": "正式栏目和摘要有Review属性，正文自称perspective paper；为保守划定样本边界移出，不能断言正式非综述。完整阅读保留补充。",
+    "replacement": "N101",
+    "type_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12703253/",
+    "full_main_text_read": true
+  },
+  {
+    "study_id": "N099",
+    "title": "Reframing sepsis immunobiology for translation: towards informative subtyping and targeted immunomodulatory therapies.",
+    "doi": "10.1016/s2213-2600(23)00468-x",
+    "reason": "出版社正式栏目Personal View，平台另有通用Review article标签；完整阅读保留补充。",
+    "replacement": "N105",
+    "type_source": "https://www.sciencedirect.com/science/article/pii/S221326002300468X",
+    "full_main_text_read": true
+  }
+]

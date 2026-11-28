@@ -1,0 +1,350 @@
+{
+  "source": {
+    "study_id": "N017",
+    "title": "Beneficial effects of fecal microbiota transplantation in recurrent Clostridioides difficile infection.",
+    "journal": "Cell Host & Microbe",
+    "doi": "10.1016/j.chom.2023.03.019",
+    "pmcid": "PMC10966711",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10966711/",
+    "source_version": "PMC作者稿（可能与期刊最终排版有差异）",
+    "source_xml": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\fulltext\\N017.xml",
+    "source_sha256": "b58a917f093aa910305e6ecca2d1bc177bd864016e29bc433f535c7907fe6e25",
+    "blocks_path": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\reading\\N017.blocks.json",
+    "block_count": 67,
+    "paragraph_ids": [
+      "B0002",
+      "B0004",
+      "B0005",
+      "B0006",
+      "B0007",
+      "B0010",
+      "B0011",
+      "B0012",
+      "B0013",
+      "B0014",
+      "B0016",
+      "B0018",
+      "B0021",
+      "B0023",
+      "B0024",
+      "B0026",
+      "B0027",
+      "B0029",
+      "B0030",
+      "B0032",
+      "B0034",
+      "B0035",
+      "B0036",
+      "B0037",
+      "B0038",
+      "B0039",
+      "B0041",
+      "B0042",
+      "B0043",
+      "B0045",
+      "B0046",
+      "B0048",
+      "B0049",
+      "B0050",
+      "B0051",
+      "B0052",
+      "B0054",
+      "B0055",
+      "B0057",
+      "B0058",
+      "B0059",
+      "B0060",
+      "B0061",
+      "B0062"
+    ],
+    "status": "completed_in_first_eight",
+    "read_ranges": [],
+    "first_batch_record": "D:\\codex\\2026-11-09\\new-chat\\work\\deep-writing-relearning-20261110\\analyses\\N017.md",
+    "in_active_40": true
+  },
+  "paragraph_rows": [
+    {
+      "blocks": [
+        "B0002"
+      ],
+      "analysis": "摘要将疗效与机制未知并置，提出转向明确成分的目标 | 路线清楚，但“确认因果”的未来措辞偏强。"
+    },
+    {
+      "blocks": [
+        "B0004"
+      ],
+      "analysis": "从感染、治疗进入复发难题 | 开篇负担服务于特定临床问题，未停留在疾病简介。"
+    },
+    {
+      "blocks": [
+        "B0005"
+      ],
+      "analysis": "给出FMT效果范围、随访定义和研究/给药条件 | 数字差异在同段解释，避免把不同研究当同一效应。"
+    },
+    {
+      "blocks": [
+        "B0006"
+      ],
+      "analysis": "指出只看粪便与相关性无法充分解释疗效 | 缺口具体到样本和设计，不是研究少的套话。"
+    },
+    {
+      "blocks": [
+        "B0007"
+      ],
+      "analysis": "明确病理—机制—研究设计的路线 | 适合这篇较长的方法导向综述，短文可以更简。"
+    },
+    {
+      "blocks": [
+        "B0010"
+      ],
+      "analysis": "限定病理背景只讨论影响FMT的关系 | 主动交出不服务主线的百科内容。"
+    },
+    {
+      "blocks": [
+        "B0011"
+      ],
+      "analysis": "定植、黏液与协作细菌 | 为后文生态恢复提供疾病背景。"
+    },
+    {
+      "blocks": [
+        "B0012"
+      ],
+      "analysis": "毒素作用连接屏障损伤与炎症 | 后续丁酸、免疫及miRNA机制将回到这些损伤。"
+    },
+    {
+      "blocks": [
+        "B0013"
+      ],
+      "analysis": "补充非毒素免疫刺激因素 | 说明宿主响应不能只由毒素一项解释。"
+    },
+    {
+      "blocks": [
+        "B0014"
+      ],
+      "analysis": "肠球菌与病原菌的代谢互利 | 将“菌群失调”细化为可检验的种间相互作用。"
+    },
+    {
+      "blocks": [
+        "B0016"
+      ],
+      "analysis": "把首次感染推进到复发、孢子保留和免疫保护 | 直接服务题目中的复发，而非复述首次感染。"
+    },
+    {
+      "blocks": [
+        "B0018"
+      ],
+      "analysis": "FMT定义、当时使用背景和机制研究价值 | 监管信息较长，主要论证功能在最后的机制入口。"
+    },
+    {
+      "blocks": [
+        "B0021"
+      ],
+      "analysis": "将微生物组从细菌扩大到跨界群落 | 后文病毒、真菌不是无缘由的补充栏目。"
+    },
+    {
+      "blocks": [
+        "B0023"
+      ],
+      "analysis": "定植与群落恢复的多个研究，再指出成功者选择问题 | 详述的缺口直接限制能提出哪种疗效解释。"
+    },
+    {
+      "blocks": [
+        "B0024"
+      ],
+      "analysis": "用生态位、竞争、优先效应解释定植差异 | 将多项观察综合成可理解的生态关系。"
+    },
+    {
+      "blocks": [
+        "B0026"
+      ],
+      "analysis": "病毒组的多模型线索与无菌滤液案例 | 对“活细菌是否必需”的问题形成挑战，但材料较密集。"
+    },
+    {
+      "blocks": [
+        "B0027"
+      ],
+      "analysis": "说明病毒提取、测序和注释遗漏 | 未知并非只有缺论文，还来自观察工具的偏向。"
+    },
+    {
+      "blocks": [
+        "B0029"
+      ],
+      "analysis": "区分可定植真菌与食物/环境来源检测 | 给下一段因果解释建立必要条件。"
+    },
+    {
+      "blocks": [
+        "B0030"
+      ],
+      "analysis": "真菌与响应关联、动物干预及检测偏差 | 后半段技术细节过密，可由表格承担部分内容。"
+    },
+    {
+      "blocks": [
+        "B0032"
+      ],
+      "analysis": "简短说明重点讨论两类代谢物 | 导航段不强行补数据或结论。"
+    },
+    {
+      "blocks": [
+        "B0034"
+      ],
+      "analysis": "胆汁酸的宿主来源与微生物转化 | 从群落组成转到功能产物。"
+    },
+    {
+      "blocks": [
+        "B0035"
+      ],
+      "analysis": "两步转化及其菌群分布 | 只介绍后文比较需要的酶和底物。"
+    },
+    {
+      "blocks": [
+        "B0036"
+      ],
+      "analysis": "不同胆汁酸家族对萌发的作用 | 比较基于具体化合物，避免简单初级/次级二分。"
+    },
+    {
+      "blocks": [
+        "B0037"
+      ],
+      "analysis": "把FMT前后变化与单菌动物干预相连 | 同一机制跨观察与操纵，但对象仍需分开。"
+    },
+    {
+      "blocks": [
+        "B0038"
+      ],
+      "analysis": "增加宿主反馈及人鼠差异 | 种属限制具体到FXR相关分子，影响模型选择。"
+    },
+    {
+      "blocks": [
+        "B0039"
+      ],
+      "analysis": "用缺失模型和替代代谢竞争挑战机制必要性 | 不是列出矛盾后停止，而是指向另一解释。"
+    },
+    {
+      "blocks": [
+        "B0041"
+      ],
+      "analysis": "SCFA在抗生素处理、FMT后的变化 | 建立代谢物恢复现象。"
+    },
+    {
+      "blocks": [
+        "B0042"
+      ],
+      "analysis": "丁酸保护屏障而未改变定植/毒素的分离结果 | 非显著/未改变结果承担机制辨别功能。"
+    },
+    {
+      "blocks": [
+        "B0043"
+      ],
+      "analysis": "戊酸恢复与抗生素停用对照，并连接生长抑制 | 对照帮助区分FMT作用与时间/停药效应。"
+    },
+    {
+      "blocks": [
+        "B0045"
+      ],
+      "analysis": "从毒素损伤转入免疫调节，说明保护性反应的复杂性 | 免疫不能仅以促炎/抗炎二分。"
+    },
+    {
+      "blocks": [
+        "B0046"
+      ],
+      "analysis": "嗜酸粒细胞与细胞因子的临床、动物线索 | 宿主反应成为选择移植物成分的新坐标。"
+    },
+    {
+      "blocks": [
+        "B0048"
+      ],
+      "analysis": "免疫缺失模型引出Treg及耐受 | 与前述代谢物相连，避免免疫章完全重新开始。"
+    },
+    {
+      "blocks": [
+        "B0049"
+      ],
+      "analysis": "简要解释Th细胞的功能背景 | 为抗毒素特异反应提供词汇；篇幅较短。"
+    },
+    {
+      "blocks": [
+        "B0050"
+      ],
+      "analysis": "人群中特异Th17反应与FMT后改变 | 具体到靶抗原，超越总免疫细胞计数。"
+    },
+    {
+      "blocks": [
+        "B0051"
+      ],
+      "analysis": "并置恢复伴随变化与缺失后仍可恢复的结果 | “伴随”“必需”在研究比较中区分；抗衰老解释偏远。"
+    },
+    {
+      "blocks": [
+        "B0052"
+      ],
+      "analysis": "从疗效相关免疫扩展到长期免疫记忆 | 由可见变化提出同采血液/肠组织的研究要求。"
+    },
+    {
+      "blocks": [
+        "B0054"
+      ],
+      "analysis": "miRNA观察经动物及类器官验证，再找毒素机制 | 在一条研究链中推进，未按模型另写三个独立摘要。"
+    },
+    {
+      "blocks": [
+        "B0055"
+      ],
+      "analysis": "具体miRNA干预和保护作用，再提出长期问题 | 后续治疗前景多于已显示的直接证据。"
+    },
+    {
+      "blocks": [
+        "B0057"
+      ],
+      "analysis": "汇总各机制研究深度不均、定植必要性未明 | 是比较后的综合，不把每条通路定为已证机制。"
+    },
+    {
+      "blocks": [
+        "B0058"
+      ],
+      "analysis": "用失败病例追问饮食、匹配及宿主因素 | 保留失败者改变问题提出方式。"
+    },
+    {
+      "blocks": [
+        "B0059"
+      ],
+      "analysis": "对照其他疾病说明FMT不能共享同一疗效预期 | 解释依据是病理驱动因素和持续性，而非空泛外推警告。"
+    },
+    {
+      "blocks": [
+        "B0060"
+      ],
+      "analysis": "将来源不明、成分变异和长期问题聚为产品需求 | 直接准备下一段的简化制剂。"
+    },
+    {
+      "blocks": [
+        "B0061"
+      ],
+      "analysis": "用不同菌群制剂的效果比较提出最小有效组合问题 | 多并不自动更好；不同设计不能直接排优劣。"
+    },
+    {
+      "blocks": [
+        "B0062"
+      ],
+      "analysis": "将明确组分干预、纵向样本与模型验证接成研究方案 | 回答从机制未知走向定向治疗的全文承诺。"
+    }
+  ],
+  "paragraph_coverage": "44/44",
+  "body_and_available_figure_table_box_text_reread": true,
+  "visual_figures_reviewed": true,
+  "supplementary_files_read": [],
+  "note": "Paragraph coverage checks presence of analysis; semantic quality is the assistant's own source-based interpretation, not an independent score.",
+  "visual_scope": {
+    "main_figures_viewed": 4,
+    "graphical_abstract_viewed": false,
+    "main_figures_caption_only": 0,
+    "independent_scientific_arrow_or_numeric_audit": false
+  },
+  "main_text_direct_reread": true,
+  "visual_media_counts": {
+    "main_figures": 4,
+    "graphical_abstracts": 0,
+    "image_tables": 0
+  },
+  "table_scope": "1张表文字已读",
+  "supplementary_scope": "未逐一独立审查附件；不作附件全部已读声明"
+}

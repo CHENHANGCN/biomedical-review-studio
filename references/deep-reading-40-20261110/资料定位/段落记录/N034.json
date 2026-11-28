@@ -1,0 +1,374 @@
+{
+  "source": {
+    "study_id": "N034",
+    "title": "Probing the physical hallmarks of cancer.",
+    "journal": "Nature Methods",
+    "doi": "10.1038/s41592-024-02564-4",
+    "pmcid": "PMC13003409",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13003409/",
+    "source_version": "PMC作者稿（可能与期刊最终排版有差异）",
+    "source_xml": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\fulltext\\N034.xml",
+    "source_sha256": "a9952e70eff16678fc9756662f36b0079128ce2b5b84663213ff214f7e37b188",
+    "blocks_path": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\reading\\N034.blocks.json",
+    "block_count": 70,
+    "paragraph_ids": [
+      "B0001",
+      "B0002",
+      "B0003",
+      "B0004",
+      "B0006",
+      "B0007",
+      "B0009",
+      "B0010",
+      "B0011",
+      "B0012",
+      "B0014",
+      "B0015",
+      "B0016",
+      "B0018",
+      "B0019",
+      "B0020",
+      "B0022",
+      "B0024",
+      "B0025",
+      "B0026",
+      "B0028",
+      "B0029",
+      "B0031",
+      "B0033",
+      "B0034",
+      "B0036",
+      "B0037",
+      "B0038",
+      "B0039",
+      "B0040",
+      "B0041",
+      "B0043",
+      "B0045",
+      "B0048",
+      "B0049",
+      "B0050",
+      "B0051",
+      "B0052",
+      "B0053",
+      "B0055",
+      "B0057",
+      "B0058",
+      "B0059",
+      "B0061",
+      "B0062",
+      "B0063",
+      "B0064",
+      "B0065"
+    ],
+    "status": "main_text_directly_reread_and_analysed",
+    "read_ranges": [
+      "B0001-B0070"
+    ],
+    "in_active_40": true,
+    "completed_utc": "2026-11-10T10:46:26.622643+00:00"
+  },
+  "paragraph_rows": [
+    {
+      "blocks": [
+        "B0001"
+      ],
+      "analysis": "摘要提出四种物理特征及工具需求，中心是如何探测机制。"
+    },
+    {
+      "blocks": [
+        "B0002"
+      ],
+      "analysis": "肿瘤与正常环境互相改变，建立物理特征的疾病意义。"
+    },
+    {
+      "blocks": [
+        "B0003"
+      ],
+      "analysis": "定义四类特征的不同来源和后果，再指出测量方法缺口。"
+    },
+    {
+      "blocks": [
+        "B0004"
+      ],
+      "analysis": "说明各章按定义、意义、测量和模型推进，服务跨章比较。"
+    },
+    {
+      "blocks": [
+        "B0006"
+      ],
+      "analysis": "从固相、液相和单位说明固体应力，用人鼠测量差别提示实际证据范围。"
+    },
+    {
+      "blocks": [
+        "B0007"
+      ],
+      "analysis": "用有无受力和释放后变形区分应力与刚度，并与液体压力分开。"
+    },
+    {
+      "blocks": [
+        "B0009"
+      ],
+      "analysis": "球体生长、血管受压和细胞直接应答构成固体应力的作用层。"
+    },
+    {
+      "blocks": [
+        "B0010"
+      ],
+      "analysis": "ECM干预从动物机制接到临床结果，同时保留组合治疗失败。"
+    },
+    {
+      "blocks": [
+        "B0011"
+      ],
+      "analysis": "继续列临床未成功的转化，未把前临床改善写成普遍患者获益。"
+    },
+    {
+      "blocks": [
+        "B0012"
+      ],
+      "analysis": "机械敏感通道连接先天和适应性免疫，扩展功能问题。"
+    },
+    {
+      "blocks": [
+        "B0014"
+      ],
+      "analysis": "切割释放应力的历史例子解释测量原理及模型假设。"
+    },
+    {
+      "blocks": [
+        "B0015"
+      ],
+      "analysis": "比较切面、切片和活检方法的空间与边界条件，并指出剪切成分缺口。"
+    },
+    {
+      "blocks": [
+        "B0016"
+      ],
+      "analysis": "液滴与可压缩微凝胶的差别说明某种探针看不到哪类应力。"
+    },
+    {
+      "blocks": [
+        "B0018"
+      ],
+      "analysis": "凝胶生长和渗透施压比较控制性与生长依赖，建立各向同性模型。"
+    },
+    {
+      "blocks": [
+        "B0019"
+      ],
+      "analysis": "单层负重与预拉伸膜提供方向性作用，氧气营养变化可能混淆机械效应。"
+    },
+    {
+      "blocks": [
+        "B0020"
+      ],
+      "analysis": "活体磁力及脑组织机械装置提供慢性操作，并将结节/浸润生长接回应力来源。"
+    },
+    {
+      "blocks": [
+        "B0022"
+      ],
+      "analysis": "液体压力由渗漏和引流失衡产生，压力梯度才驱动流动。"
+    },
+    {
+      "blocks": [
+        "B0024"
+      ],
+      "analysis": "瘤内与边缘压力分布解释外流，并列相关的生物与临床观察。"
+    },
+    {
+      "blocks": [
+        "B0025"
+      ],
+      "analysis": "流动影响信号和细胞活动，黏度成为除流速外的重要变量。"
+    },
+    {
+      "blocks": [
+        "B0026"
+      ],
+      "analysis": "分别解释血管进入与瘤缘外流，说明给药进入和保留是不同环节。"
+    },
+    {
+      "blocks": [
+        "B0028"
+      ],
+      "analysis": "压力探头直接测点位，Darcy关系估流还需组织通透性。"
+    },
+    {
+      "blocks": [
+        "B0029"
+      ],
+      "analysis": "示踪、FRAP与MRI比较流动测量，强调图像、扩散、流速和压力的差别。"
+    },
+    {
+      "blocks": [
+        "B0031"
+      ],
+      "analysis": "流动室与微流控提供可控压力/流动，并说明成像便利。"
+    },
+    {
+      "blocks": [
+        "B0033"
+      ],
+      "analysis": "定义弹性模量及范围，使刚度比较有明确量和单位。"
+    },
+    {
+      "blocks": [
+        "B0034"
+      ],
+      "analysis": "黏弹性加入施力速度与时间，不能只看平衡刚度。"
+    },
+    {
+      "blocks": [
+        "B0036"
+      ],
+      "analysis": "材料性质进入细胞命运和肿瘤过程，连接定义与生物意义。"
+    },
+    {
+      "blocks": [
+        "B0037"
+      ],
+      "analysis": "多癌种增硬效应与糖基化案例提供机制联系。"
+    },
+    {
+      "blocks": [
+        "B0038"
+      ],
+      "analysis": "临床相关结果后纳入骨转移中相反方向，避免刚度越高越坏的统一叙述。"
+    },
+    {
+      "blocks": [
+        "B0039"
+      ],
+      "analysis": "保持平衡弹性而改变黏弹性的材料支持变量分离。"
+    },
+    {
+      "blocks": [
+        "B0040"
+      ],
+      "analysis": "应力可改变刚度与结构，细胞反馈又进一步重塑基质。"
+    },
+    {
+      "blocks": [
+        "B0041"
+      ],
+      "analysis": "组学和基质基因库可提示变化，却不直接给出物理量。"
+    },
+    {
+      "blocks": [
+        "B0043"
+      ],
+      "analysis": "触诊到AFM、MRI及光学技术，按尺度、范围和样本条件比较。"
+    },
+    {
+      "blocks": [
+        "B0045"
+      ],
+      "analysis": "比较二维、三维及动态材料模型，指出改变密度可能同时改变生化与结构线索。"
+    },
+    {
+      "blocks": [
+        "B0048"
+      ],
+      "analysis": "二维与三维及胶原取向说明组织结构本身能影响行为。"
+    },
+    {
+      "blocks": [
+        "B0049"
+      ],
+      "analysis": "微图案和柱阵列分离接触面积与刚度，定义细胞几何的操作入口。"
+    },
+    {
+      "blocks": [
+        "B0050"
+      ],
+      "analysis": "细胞形状、核形状和狭窄迁移相接，走向表达和核损伤。"
+    },
+    {
+      "blocks": [
+        "B0051"
+      ],
+      "analysis": "YAP/TAZ定位将几何变化接到细胞信号。"
+    },
+    {
+      "blocks": [
+        "B0052"
+      ],
+      "analysis": "拓扑趋向与正常/肿瘤细胞不同增殖反应细化结构作用。"
+    },
+    {
+      "blocks": [
+        "B0053"
+      ],
+      "analysis": "大小匹配的不同生长模式对周围肺泡结构和功能不同，形成跨尺度比较。"
+    },
+    {
+      "blocks": [
+        "B0055"
+      ],
+      "analysis": "SHG与连续切片三维重建各有用途，活体结构和固定样本范围不同。"
+    },
+    {
+      "blocks": [
+        "B0057"
+      ],
+      "analysis": "微接触、柱阵列、沟槽和通道按几何控制任务组织。"
+    },
+    {
+      "blocks": [
+        "B0058"
+      ],
+      "analysis": "取向改变伴随刚度和孔隙变化，改进模型尝试独立调节这些因素。"
+    },
+    {
+      "blocks": [
+        "B0059"
+      ],
+      "analysis": "类器官增加三维相似性，但其他物理特征仍需测量和校准。"
+    },
+    {
+      "blocks": [
+        "B0061"
+      ],
+      "analysis": "展望回到物理与生物概念互通的需要。"
+    },
+    {
+      "blocks": [
+        "B0062"
+      ],
+      "analysis": "需要长期、代表性模型和更好测量，以识别应力来源及不同效应。"
+    },
+    {
+      "blocks": [
+        "B0063"
+      ],
+      "analysis": "临床干预常同时影响应力和刚度，疗效解释需辨别实际物理作用。"
+    },
+    {
+      "blocks": [
+        "B0064"
+      ],
+      "analysis": "几何基础研究丰富，患者中可控操作不足，解释转化为何滞后。"
+    },
+    {
+      "blocks": [
+        "B0065"
+      ],
+      "analysis": "数字病理、单细胞和全器官模型分别补结构、细胞异质性与功能条件。"
+    }
+  ],
+  "paragraph_coverage": "48/48",
+  "main_text_direct_reread": true,
+  "available_figure_caption_text_read": true,
+  "visual_figures_reviewed": false,
+  "table_scope": "1张表文字已读",
+  "supplementary_files_read": [],
+  "note": "Coverage is a record consistency check, not an independent quality score.",
+  "visual_media_counts": {
+    "main_figures": 0,
+    "graphical_abstracts": 0,
+    "image_tables": 0
+  },
+  "supplementary_scope": "未逐一独立审查附件；不作附件全部已读声明"
+}

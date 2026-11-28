@@ -1,0 +1,371 @@
+{
+  "source": {
+    "study_id": "N026",
+    "title": "Liquid biopsies across the cancer care continuum.",
+    "journal": "Nature Medicine",
+    "doi": "10.1038/s41591-025-04093-9",
+    "pmcid": "PMC13429241",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13429241/",
+    "source_version": "PMC作者稿（可能与期刊最终排版有差异）",
+    "source_xml": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\fulltext\\N026.xml",
+    "source_sha256": "75ba77a4f311d96631191265a2325aa3ec60c7328f592b23c7d1f2147a982525",
+    "blocks_path": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\reading\\N026.blocks.json",
+    "block_count": 71,
+    "paragraph_ids": [
+      "B0001",
+      "B0002",
+      "B0003",
+      "B0004",
+      "B0005",
+      "B0006",
+      "B0008",
+      "B0010",
+      "B0011",
+      "B0012",
+      "B0013",
+      "B0015",
+      "B0016",
+      "B0017",
+      "B0019",
+      "B0020",
+      "B0021",
+      "B0022",
+      "B0024",
+      "B0025",
+      "B0026",
+      "B0027",
+      "B0028",
+      "B0030",
+      "B0031",
+      "B0033",
+      "B0034",
+      "B0035",
+      "B0037",
+      "B0038",
+      "B0040",
+      "B0041",
+      "B0042",
+      "B0044",
+      "B0045",
+      "B0046",
+      "B0047",
+      "B0049",
+      "B0050",
+      "B0052",
+      "B0054",
+      "B0056",
+      "B0057",
+      "B0059",
+      "B0061",
+      "B0063",
+      "B0066"
+    ],
+    "status": "completed_in_first_eight",
+    "read_ranges": [],
+    "first_batch_record": "D:\\codex\\2026-11-09\\new-chat\\work\\deep-writing-relearning-20261110\\analyses\\N026.md",
+    "in_active_40": true
+  },
+  "paragraph_rows": [
+    {
+      "blocks": [
+        "B0001"
+      ],
+      "analysis": "摘要串联技术变化、临床用途与障碍 | 题目中的全过程得到任务化说明。"
+    },
+    {
+      "blocks": [
+        "B0002"
+      ],
+      "analysis": "提出早发现、选治疗和监测的临床需要 | 为后续分章提供决策坐标。"
+    },
+    {
+      "blocks": [
+        "B0003"
+      ],
+      "analysis": "cfDNA来源及ctDNA定义 | 供后文解释背景噪声、取样和低丰度。"
+    },
+    {
+      "blocks": [
+        "B0004"
+      ],
+      "analysis": "基因、表观与片段特征为什么携带信息 | 技术特征来自生物学过程，不是孤立方法清单。"
+    },
+    {
+      "blocks": [
+        "B0005"
+      ],
+      "analysis": "检测下限取决于分子数、位点和错误 | 后续早期疾病、阴性结果解释的共同前提。"
+    },
+    {
+      "blocks": [
+        "B0006"
+      ],
+      "analysis": "概括不同情境采用不同策略并给路线 | 不预设一种方法通吃所有用途。"
+    },
+    {
+      "blocks": [
+        "B0008"
+      ],
+      "analysis": "无已知肿瘤时的早筛技术要求 | “未知肿瘤谱”自然解释为何不能先做肿瘤定制。"
+    },
+    {
+      "blocks": [
+        "B0010"
+      ],
+      "analysis": "交代现有疾病特异筛查路径 | 为血液检测嵌入何处建立临床基线。"
+    },
+    {
+      "blocks": [
+        "B0011"
+      ],
+      "analysis": "把检测定义为已有筛查路径中的一个步骤 | 阳性之后怎么做比单一性能数字更关键。"
+    },
+    {
+      "blocks": [
+        "B0012"
+      ],
+      "analysis": "肺癌检测的验证与模型预测 | 应区分临床测得性能和模拟估计获益。"
+    },
+    {
+      "blocks": [
+        "B0013"
+      ],
+      "analysis": "结直肠和肝癌实例，突出早期/癌前敏感度 | 分期数据修正整体敏感度的直观印象。"
+    },
+    {
+      "blocks": [
+        "B0015"
+      ],
+      "analysis": "已有筛查路径中的新方法 | 与已验证检测区分，继续用同一用途比较。"
+    },
+    {
+      "blocks": [
+        "B0016"
+      ],
+      "analysis": "缺少筛查路径时的用途，并以卵巢癌引出死亡结局 | 检出更多早癌并不自动解决临床价值问题。"
+    },
+    {
+      "blocks": [
+        "B0017"
+      ],
+      "analysis": "小结扩大特征空间的潜力 | 是作者技术方向判断，不是方法间直接优效结论。"
+    },
+    {
+      "blocks": [
+        "B0019"
+      ],
+      "analysis": "多癌检测同时面对检出和来源定位 | 病例对照与前瞻性结果的差别构成论证材料。"
+    },
+    {
+      "blocks": [
+        "B0020"
+      ],
+      "analysis": "从定位优势转到甲基化处理成本和新方法 | 优势背后的技术代价在同一问题内讨论。"
+    },
+    {
+      "blocks": [
+        "B0021"
+      ],
+      "analysis": "其他特征也可协助来源判别 | 回接引言的片段生物学。"
+    },
+    {
+      "blocks": [
+        "B0022"
+      ],
+      "analysis": "将性能、后续诊断、过度诊断与生存获益合并 | 对实施条件作综合，而非只给技术展望。"
+    },
+    {
+      "blocks": [
+        "B0024"
+      ],
+      "analysis": "分型选药的现有应用及检测演变 | 与筛查相比，问题从是否有癌变为何种可用靶点。"
+    },
+    {
+      "blocks": [
+        "B0025"
+      ],
+      "analysis": "TMB等指标的测量与解释难点 | “有一个数值”不足以成为选择患者的阈值。"
+    },
+    {
+      "blocks": [
+        "B0026"
+      ],
+      "analysis": "缩短治疗启动时间且未见PFS损失的研究 | 保留流程收益与临床终点的各自身份。"
+    },
+    {
+      "blocks": [
+        "B0027"
+      ],
+      "analysis": "动态再分型捕捉治疗下的肿瘤演化 | 以时间间隔解释组织/血浆差异。"
+    },
+    {
+      "blocks": [
+        "B0028"
+      ],
+      "analysis": "给上述差异补充技术误差和非肿瘤来源解释 | 防止上一段的单因解释，随后给出对应测量办法。"
+    },
+    {
+      "blocks": [
+        "B0030"
+      ],
+      "analysis": "介绍残留病情境的肿瘤知情方法 | 增加检测范围回应极低负荷问题。"
+    },
+    {
+      "blocks": [
+        "B0031"
+      ],
+      "analysis": "比较无需肿瘤组织的方法，并说明章节次序 | 导航有明确阅读理由。"
+    },
+    {
+      "blocks": [
+        "B0033"
+      ],
+      "analysis": "免疫治疗反应异质及影像不足 | 为动态检测确立临床任务。"
+    },
+    {
+      "blocks": [
+        "B0034"
+      ],
+      "analysis": "多时间点、单时间点及不同信号的反应判断 | 比较依据是使用方式与结局一致性，而非方法新旧。"
+    },
+    {
+      "blocks": [
+        "B0035"
+      ],
+      "analysis": "BR.36从一致性评价推进到干预阶段 | 最清楚地区分预测用途与改变治疗的获益。"
+    },
+    {
+      "blocks": [
+        "B0037"
+      ],
+      "analysis": "提前发现耐药后调整治疗的多项试验 | 共同动作是据分子变化改变治疗；各癌种仍需辨认。"
+    },
+    {
+      "blocks": [
+        "B0038"
+      ],
+      "analysis": "从升级治疗转向降阶 | 同一检测可承担相反决策，不能共用风险标准。"
+    },
+    {
+      "blocks": [
+        "B0040"
+      ],
+      "analysis": "新辅助治疗中清除与病理/生存结局关联 | 把是否据此调整治疗留给干预问题。"
+    },
+    {
+      "blocks": [
+        "B0041"
+      ],
+      "analysis": "无手术管理的潜力与假阴性的后果 | 具体决策代价解释为什么需要更高可靠性。"
+    },
+    {
+      "blocks": [
+        "B0042"
+      ],
+      "analysis": "未达病理完全缓解者内部仍有异质性 | 补充标志物可能改变现有分类的地方。"
+    },
+    {
+      "blocks": [
+        "B0044"
+      ],
+      "analysis": "术后时间窗、连续取样及复发预测 | 将“什么时候测”纳入解释。"
+    },
+    {
+      "blocks": [
+        "B0045"
+      ],
+      "analysis": "II期与III期降阶试验结果对照 | 人群分期不是末尾备注，而是结果差异的中心。"
+    },
+    {
+      "blocks": [
+        "B0046"
+      ],
+      "analysis": "阳性患者强化治疗的支持与未获益结果 | 高风险并不自动等于该强化方案有效。"
+    },
+    {
+      "blocks": [
+        "B0047"
+      ],
+      "analysis": "从混合结果提出动态信号与组织分型整合 | 研究建议由上一段未解决的分层问题推出。"
+    },
+    {
+      "blocks": [
+        "B0049"
+      ],
+      "analysis": "作者重分析选定试验，量化信号与结局不一致 | 是新增分析，不能当作纯叙述汇总。"
+    },
+    {
+      "blocks": [
+        "B0050"
+      ],
+      "analysis": "给不一致增加终点本身的解释 | 避免把所有偏差都归咎于检测性能。"
+    },
+    {
+      "blocks": [
+        "B0052"
+      ],
+      "analysis": "综合早筛需要达到的临床条件 | 回到引言的用途定位。"
+    },
+    {
+      "blocks": [
+        "B0054"
+      ],
+      "analysis": "成本、依从性、后续检查与模拟获益 | 将技术花费扩展为整个诊疗路径的代价。"
+    },
+    {
+      "blocks": [
+        "B0056"
+      ],
+      "analysis": "多特征整合的性能与成本权衡 | 沿前文技术问题提出发展方向。"
+    },
+    {
+      "blocks": [
+        "B0057"
+      ],
+      "analysis": "AI可用于解释与信息整合 | 较远期的设想，不能与已验证检测并列为成熟应用。"
+    },
+    {
+      "blocks": [
+        "B0059"
+      ],
+      "analysis": "MRD的解释、标准化和患者体验 | 增加以往性能讨论没有覆盖的患者层面。"
+    },
+    {
+      "blocks": [
+        "B0061"
+      ],
+      "analysis": "局部体液提高信号的可能性及获取代价 | 技术问题驱动扩展样本，而非只增加样本种类。"
+    },
+    {
+      "blocks": [
+        "B0063"
+      ],
+      "analysis": "回到全过程并概括后续方向 | 肯定语气偏宽，应结合前文各用途成熟度理解。"
+    },
+    {
+      "blocks": [
+        "B0066"
+      ],
+      "analysis": "补充材料入口 | 非论证段；计入来源覆盖，不计入实质正文分析。"
+    }
+  ],
+  "paragraph_coverage": "47/47",
+  "body_and_available_figure_table_box_text_reread": true,
+  "visual_figures_reviewed": false,
+  "supplementary_files_read": [],
+  "note": "Paragraph coverage checks presence of analysis; semantic quality is the assistant's own source-based interpretation, not an independent score.",
+  "visual_scope": {
+    "main_figures_viewed": 0,
+    "graphical_abstract_viewed": false,
+    "main_figures_caption_only": 4,
+    "independent_scientific_arrow_or_numeric_audit": false
+  },
+  "main_text_direct_reread": true,
+  "visual_media_counts": {
+    "main_figures": 0,
+    "graphical_abstracts": 0,
+    "image_tables": 0
+  },
+  "table_scope": "1张表文字已读",
+  "supplementary_scope": "补充表未取得"
+}

@@ -1,0 +1,406 @@
+{
+  "source": {
+    "study_id": "N059",
+    "title": "Hypoxia as a medicine.",
+    "journal": "Science Translational Medicine",
+    "doi": "10.1126/scitranslmed.adr4049",
+    "pmcid": "PMC12342338",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12342338/",
+    "source_version": "PMC作者稿（可能与期刊最终排版有差异）",
+    "source_xml": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\fulltext\\N059.xml",
+    "source_sha256": "e9450d226761aae0506e7f12c62c59bfc94ea6eff72fb3db9890ddfa38310724",
+    "blocks_path": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\reading\\N059.blocks.json",
+    "block_count": 86,
+    "paragraph_ids": [
+      "B0001",
+      "B0003",
+      "B0005",
+      "B0006",
+      "B0007",
+      "B0008",
+      "B0009",
+      "B0010",
+      "B0011",
+      "B0013",
+      "B0014",
+      "B0015",
+      "B0016",
+      "B0017",
+      "B0018",
+      "B0019",
+      "B0021",
+      "B0023",
+      "B0025",
+      "B0027",
+      "B0028",
+      "B0030",
+      "B0032",
+      "B0035",
+      "B0036",
+      "B0037",
+      "B0038",
+      "B0039",
+      "B0041",
+      "B0042",
+      "B0044",
+      "B0046",
+      "B0048",
+      "B0050",
+      "B0052",
+      "B0053",
+      "B0055",
+      "B0058",
+      "B0060",
+      "B0062",
+      "B0064",
+      "B0066",
+      "B0067",
+      "B0068",
+      "B0070",
+      "B0071",
+      "B0073",
+      "B0075",
+      "B0076",
+      "B0078",
+      "B0079",
+      "B0081"
+    ],
+    "status": "main_text_directly_reread_and_analysed",
+    "read_ranges": [
+      "B0001-B0086"
+    ],
+    "in_active_40": true,
+    "completed_utc": "2026-11-10T11:06:40.753354+00:00"
+  },
+  "paragraph_rows": [
+    {
+      "blocks": [
+        "B0001"
+      ],
+      "analysis": "摘要同时给动物潜力与转化问题，界定研究性质。"
+    },
+    {
+      "blocks": [
+        "B0003"
+      ],
+      "analysis": "一句摘要压缩反常现象和临床路线。"
+    },
+    {
+      "blocks": [
+        "B0005"
+      ],
+      "analysis": "用基因环境关系将氧提出为可研究的环境变量。"
+    },
+    {
+      "blocks": [
+        "B0006"
+      ],
+      "analysis": "既有氧干预范式为新概念划定邻近范围。"
+    },
+    {
+      "blocks": [
+        "B0007"
+      ],
+      "analysis": "动物疾病列举及常压/低压区分建立实际操作对象。"
+    },
+    {
+      "blocks": [
+        "B0008"
+      ],
+      "analysis": "给作者定义的时长和程度分组，不能当成通用临床阈值。"
+    },
+    {
+      "blocks": [
+        "B0009"
+      ],
+      "analysis": "极小短期人体耐受研究支持继续研究，不证明长期安全。"
+    },
+    {
+      "blocks": [
+        "B0010"
+      ],
+      "analysis": "有效性需连续、风险及可行性成为全文要解决的问题。"
+    },
+    {
+      "blocks": [
+        "B0011"
+      ],
+      "analysis": "明确六部分阅读路线。"
+    },
+    {
+      "blocks": [
+        "B0013"
+      ],
+      "analysis": "基因亚单位、时机和物种差别限定最初有效模型。"
+    },
+    {
+      "blocks": [
+        "B0014"
+      ],
+      "analysis": "HIF和抗氧化操作不能复现全部救援，引向其他解释。"
+    },
+    {
+      "blocks": [
+        "B0015"
+      ],
+      "analysis": "FXN模型从合成与稳定性解释铁硫簇恢复。"
+    },
+    {
+      "blocks": [
+        "B0016"
+      ],
+      "analysis": "两模型并排比较共同点、器官差别及连续性要求。"
+    },
+    {
+      "blocks": [
+        "B0017"
+      ],
+      "analysis": "缺血后的心肌模型与遗传性心脏病不同，剂量和病程也不同。"
+    },
+    {
+      "blocks": [
+        "B0018"
+      ],
+      "analysis": "神经细胞保护与小胶质细胞反应并非总同步。"
+    },
+    {
+      "blocks": [
+        "B0019"
+      ],
+      "analysis": "非原发线粒体模型扩展候选机制，但不能据共同炎症判定唯一作用。"
+    },
+    {
+      "blocks": [
+        "B0021"
+      ],
+      "analysis": "从表型转向这些结果提示的新生物学。"
+    },
+    {
+      "blocks": [
+        "B0023"
+      ],
+      "analysis": "输送与消耗共同决定组织氧，改变“低氧”的目标定义。"
+    },
+    {
+      "blocks": [
+        "B0025"
+      ],
+      "analysis": "抗氧化失败引出氧化底物损害假说，区分观察与推测。"
+    },
+    {
+      "blocks": [
+        "B0027"
+      ],
+      "analysis": "氧感知酶和血管反应建立机制背景。"
+    },
+    {
+      "blocks": [
+        "B0028"
+      ],
+      "analysis": "高氧压低感知基线，提出恢复基线而非单纯增强信号。"
+    },
+    {
+      "blocks": [
+        "B0030"
+      ],
+      "analysis": "借温敏突变提出氧敏突变，用筛选连接候选疾病。"
+    },
+    {
+      "blocks": [
+        "B0032"
+      ],
+      "analysis": "胎内低氧作为允许突变存活的假说，例证并未直接证明整个假说。"
+    },
+    {
+      "blocks": [
+        "B0035"
+      ],
+      "analysis": "从已有效模型的共同特征提出三类候选疾病。"
+    },
+    {
+      "blocks": [
+        "B0036"
+      ],
+      "analysis": "罕见病异质性及器官选择要求限制泛化。"
+    },
+    {
+      "blocks": [
+        "B0037"
+      ],
+      "analysis": "炎症共同特征提供方向，部分模型是否改善炎症仍未知。"
+    },
+    {
+      "blocks": [
+        "B0038"
+      ],
+      "analysis": "缺血后时间窗和实际功能改善支持另一类候选。"
+    },
+    {
+      "blocks": [
+        "B0039"
+      ],
+      "analysis": "高氧也有效的反例引出时机差异，未消解成简单优劣。"
+    },
+    {
+      "blocks": [
+        "B0041"
+      ],
+      "analysis": "高海拔人群可提供线索，遗传和环境选择限制归因。"
+    },
+    {
+      "blocks": [
+        "B0042"
+      ],
+      "analysis": "历史军人分派研究增加比较性，但未隔离氧之外全部差别。"
+    },
+    {
+      "blocks": [
+        "B0044"
+      ],
+      "analysis": "细胞筛选具体给出候选，仍需整体验证。"
+    },
+    {
+      "blocks": [
+        "B0046"
+      ],
+      "analysis": "连续暴露和返回常氧的后果提出递送约束。"
+    },
+    {
+      "blocks": [
+        "B0048"
+      ],
+      "analysis": "现有设备说明技术起点，家庭系统仍是愿景。"
+    },
+    {
+      "blocks": [
+        "B0050"
+      ],
+      "analysis": "迁居是作者的实施设想，城市人口不直接证明医疗承载能力。"
+    },
+    {
+      "blocks": [
+        "B0052"
+      ],
+      "analysis": "血红蛋白亲和力调节提出药理路线，需区别既有适应证和新用途。"
+    },
+    {
+      "blocks": [
+        "B0053"
+      ],
+      "analysis": "单药补偿抵消目标，联合抑制补偿才在小鼠降低组织氧。"
+    },
+    {
+      "blocks": [
+        "B0055"
+      ],
+      "analysis": "其他程序性方案仅为探索，临床先例不证明同一机制或适用性。"
+    },
+    {
+      "blocks": [
+        "B0058"
+      ],
+      "analysis": "代谢、血流分配和亲和力差别解释不能照搬小鼠吸入浓度。"
+    },
+    {
+      "blocks": [
+        "B0060"
+      ],
+      "analysis": "早衰幼鼠改善与老年野生鼠死亡增加，揭示模型和时机条件。"
+    },
+    {
+      "blocks": [
+        "B0062"
+      ],
+      "analysis": "测量组织氧的可行性及代理读数决定怎样确认目标被改变。"
+    },
+    {
+      "blocks": [
+        "B0064"
+      ],
+      "analysis": "急慢性风险按器官和持续性整理，回到候选患者选择。"
+    },
+    {
+      "blocks": [
+        "B0066"
+      ],
+      "analysis": "人体脑氧测量展示吸入刺激与实际靶组织变化不一致。"
+    },
+    {
+      "blocks": [
+        "B0067"
+      ],
+      "analysis": "通气、心排量、脑血流和红细胞时间尺度解释补偿。"
+    },
+    {
+      "blocks": [
+        "B0068"
+      ],
+      "analysis": "线粒体病的补偿可能不同，人体数据仍待取得。"
+    },
+    {
+      "blocks": [
+        "B0070"
+      ],
+      "analysis": "有限恢复窗口与遗传疾病长期需求分开，较长暴露也可能增害。"
+    },
+    {
+      "blocks": [
+        "B0071"
+      ],
+      "analysis": "间歇无效、有害和短暂操作中断区分正式实验与实践观察。"
+    },
+    {
+      "blocks": [
+        "B0073"
+      ],
+      "analysis": "常见病和罕见病按可入组性、时长、病程及需求比较。"
+    },
+    {
+      "blocks": [
+        "B0075"
+      ],
+      "analysis": "不同递送方式影响首批受试对象的选择，属于作者建议。"
+    },
+    {
+      "blocks": [
+        "B0076"
+      ],
+      "analysis": "递增暴露和测量设计具体化，但代偿指标并非等于脑靶点改变。"
+    },
+    {
+      "blocks": [
+        "B0078"
+      ],
+      "analysis": "连续性要求使阶段衔接及试验后访问成为实质问题。"
+    },
+    {
+      "blocks": [
+        "B0079"
+      ],
+      "analysis": "动物反应速度不能决定人类时长，实际生活约束再次出现。"
+    },
+    {
+      "blocks": [
+        "B0081"
+      ],
+      "analysis": "结尾回收技术、维持治疗和历史类比，乐观程度高于当前证据。"
+    }
+  ],
+  "paragraph_coverage": "52/52",
+  "main_text_direct_reread": true,
+  "available_figure_caption_text_read": true,
+  "visual_figures_reviewed": true,
+  "table_scope": "3张表文字已读",
+  "supplementary_files_read": [],
+  "note": "Coverage is a record consistency check, not an independent quality score.",
+  "visual_scope": [
+    "F1",
+    "F2"
+  ],
+  "visual_media_counts": {
+    "main_figures": 2,
+    "graphical_abstracts": 0,
+    "image_tables": 0
+  },
+  "supplementary_scope": "未逐一独立审查附件；不作附件全部已读声明"
+}

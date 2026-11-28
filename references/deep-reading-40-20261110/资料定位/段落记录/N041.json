@@ -1,0 +1,238 @@
+{
+  "source": {
+    "study_id": "N041",
+    "title": "Mitochondrial heterogeneity and adaptations to cellular needs.",
+    "journal": "Nature Cell Biology",
+    "doi": "10.1038/s41556-024-01410-1",
+    "pmcid": "PMC12204375",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12204375/",
+    "source_version": "PMC作者稿（可能与期刊最终排版有差异）",
+    "source_xml": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\fulltext\\N041.xml",
+    "source_sha256": "981ae8862110123ee8cbe5b788b1251708e5025d2213044b465258ab76fc8710",
+    "blocks_path": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\reading\\N041.blocks.json",
+    "block_count": 46,
+    "paragraph_ids": [
+      "B0001",
+      "B0002",
+      "B0003",
+      "B0004",
+      "B0006",
+      "B0007",
+      "B0008",
+      "B0009",
+      "B0012",
+      "B0013",
+      "B0015",
+      "B0016",
+      "B0019",
+      "B0020",
+      "B0021",
+      "B0022",
+      "B0024",
+      "B0025",
+      "B0027",
+      "B0029",
+      "B0030",
+      "B0032",
+      "B0033",
+      "B0034",
+      "B0036",
+      "B0037",
+      "B0039",
+      "B0040"
+    ],
+    "status": "completed_in_first_eight",
+    "read_ranges": [],
+    "first_batch_record": "D:\\codex\\2026-11-09\\new-chat\\work\\deep-writing-relearning-20261110\\analyses\\N041.md",
+    "in_active_40": true
+  },
+  "paragraph_rows": [
+    {
+      "blocks": [
+        "B0001"
+      ],
+      "analysis": "摘要从 ATP 扩大到适应、命运和重塑 | 把全文对象限定为功能差异的解释。"
+    },
+    {
+      "blocks": [
+        "B0002"
+      ],
+      "analysis": "不同细胞需要不同燃料用途 | 共同细胞器与不同细胞任务构成开篇张力。"
+    },
+    {
+      "blocks": [
+        "B0003"
+      ],
+      "analysis": "以组织特异蛋白把功能差异具体化 | 承接需要差异，提供组成层面的解释。"
+    },
+    {
+      "blocks": [
+        "B0004"
+      ],
+      "analysis": "从细胞差异扩大到发育和组织行为 | 指明正文将在哪些尺度检验同一问题。"
+    },
+    {
+      "blocks": [
+        "B0006"
+      ],
+      "analysis": "建立干细胞偏好糖酵解的常见认识，再引入生态位和培养环境 | 不是取消共同模式，而是寻找模式形成的条件。"
+    },
+    {
+      "blocks": [
+        "B0007"
+      ],
+      "analysis": "用脂肪和肠干细胞说明代谢变化可以改变命运 | 从环境影响代谢，转到代谢反过来影响细胞行为；段内案例偏多。"
+    },
+    {
+      "blocks": [
+        "B0008"
+      ],
+      "analysis": "造血和骨祖细胞进一步表明糖酵解偏好并不消除呼吸的必要性 | 将“主要使用什么”与“缺少什么就失效”分开，修正单一二分法。"
+    },
+    {
+      "blocks": [
+        "B0009"
+      ],
+      "analysis": "追问功能性线粒体为何保留，引出中间产物和核内调控 | 以肠与神经祖细胞的 MPC 差异结尾，保留细胞身份这个解释变量。"
+    },
+    {
+      "blocks": [
+        "B0012"
+      ],
+      "analysis": "将组成、定位、结构和活动纳入器官发育 | 末尾提出变化发生时间与是否先于命运决定两个问题。"
+    },
+    {
+      "blocks": [
+        "B0013"
+      ],
+      "analysis": "用卵母细胞说明长期静息状态中的功能配置 | 是特殊状态的解释案例；与上一段两问的连接较间接。"
+    },
+    {
+      "blocks": [
+        "B0015"
+      ],
+      "analysis": "结构变化与发育速度并置，并引入人鼠差异 | 从发育所需的形态转到成熟节律，不只是继续枚举器官。"
+    },
+    {
+      "blocks": [
+        "B0016"
+      ],
+      "analysis": "用氧化还原干预和核—线粒体联系加强发育时序解释 | 将相关表型推进到可操纵过程，再限定尚未解析的器官特异机制。"
+    },
+    {
+      "blocks": [
+        "B0019"
+      ],
+      "analysis": "先介绍脂肪组织的细胞构成与适应性重塑 | 为随后从脂肪细胞转入巨噬细胞预留位置。"
+    },
+    {
+      "blocks": [
+        "B0020"
+      ],
+      "analysis": "冷刺激下米色脂肪生成与消退 | 同一组织内同时呈现形成和逆转，突出动态可塑性。"
+    },
+    {
+      "blocks": [
+        "B0021"
+      ],
+      "analysis": "肥胖中的肥大、缺氧、代谢和纤维化 | 与健康重塑形成条件对照；末句把问题交给非脂肪细胞。"
+    },
+    {
+      "blocks": [
+        "B0022"
+      ],
+      "analysis": "巨噬细胞、祖细胞与基质共同塑造重塑环境 | ECM 从结果成为下一小节的信号输入，完成跨节承接。"
+    },
+    {
+      "blocks": [
+        "B0024"
+      ],
+      "analysis": "直接追问细胞器如何协调这些变化，提出肌动蛋白连接 | 问句对应此前的协调难题；随后给出双向影响的具体途径。"
+    },
+    {
+      "blocks": [
+        "B0025"
+      ],
+      "analysis": "用软骨与基质硬度补充环境反馈 | 将单向“线粒体影响组织”扩展为双向通讯。"
+    },
+    {
+      "blocks": [
+        "B0027"
+      ],
+      "analysis": "解释为何总量/标志物不足以表征功能异质性 | 为脑、肌肉、肝的功能比较建立测量理由，并把广度交给表格。"
+    },
+    {
+      "blocks": [
+        "B0029"
+      ],
+      "analysis": "脑内不同细胞通过不同燃料处理承担分工 | 星形胶质细胞与神经元构成互补关系，避免两份平行简介。"
+    },
+    {
+      "blocks": [
+        "B0030"
+      ],
+      "analysis": "同一神经元的区室、快速与持续供能、饥饿适应 | 异质性从细胞间缩小到细胞内，并增加时间维度。"
+    },
+    {
+      "blocks": [
+        "B0032"
+      ],
+      "analysis": "运动后线粒体的多种适应 | 从已知生物发生扩展到代谢物、脂滴联系与修复；材料多而负担较重。"
+    },
+    {
+      "blocks": [
+        "B0033"
+      ],
+      "analysis": "以脂肪酸氧化干预追问燃料选择与纤维转换 | 比较不同基因干预产生的代偿，避免“氧化降低=一种固定结局”。"
+    },
+    {
+      "blocks": [
+        "B0034"
+      ],
+      "analysis": "将形态、呼吸能力、纤维身份的关系拆开 | 以可检验的选择性阻断问题收束，疑问由前面的分离现象产生。"
+    },
+    {
+      "blocks": [
+        "B0036"
+      ],
+      "analysis": "肝脏在进食/禁食中的通量切换 | 情境是组织段落的内部骨架，具体蛋白服务于通量方向。"
+    },
+    {
+      "blocks": [
+        "B0037"
+      ],
+      "analysis": "肝脏分区产生空间异质性 | 将上一段的时间条件再与位置条件相交，回到题目核心。"
+    },
+    {
+      "blocks": [
+        "B0039"
+      ],
+      "analysis": "将细胞器的被动供能改写为参与决定细胞行为 | 从同源性误推功能、定位和测量困难推出具体研究需求。"
+    },
+    {
+      "blocks": [
+        "B0040"
+      ],
+      "analysis": "综合环境、状态和时间对适应的共同作用 | 结尾把未来工作落在真实细胞环境中的特异性测量，而非再列器官。"
+    }
+  ],
+  "paragraph_coverage": "28/28",
+  "body_and_available_figure_table_box_text_reread": true,
+  "visual_figures_reviewed": true,
+  "supplementary_files_read": [],
+  "note": "Paragraph coverage checks presence of analysis; semantic quality is the assistant's own source-based interpretation, not an independent score.",
+  "visual_scope": {
+    "main_figures_viewed": 4,
+    "graphical_abstract_viewed": false,
+    "main_figures_caption_only": 0,
+    "independent_scientific_arrow_or_numeric_audit": false
+  },
+  "main_text_direct_reread": true,
+  "visual_media_counts": {
+    "main_figures": 4,
+    "graphical_abstracts": 0,
+    "image_tables": 0
+  },
+  "table_scope": "1张表及1个框已读",
+  "supplementary_scope": "未逐一独立审查附件；不作附件全部已读声明"
+}

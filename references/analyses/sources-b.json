@@ -1,0 +1,103 @@
+{
+  "access_date": "2026-10-29",
+  "selection": "Purposeful sample of open-access full-text narrative reviews, 5 per journal. Not an exhaustive review corpus. Samples use publication year 2020–2023; selection date range query uses first publication date 2019–2025.",
+  "journal_metrics": [
+    {
+      "journal": "Nature Reviews Molecular Cell Biology",
+      "jif": 118.0,
+      "jif_year": 2025,
+      "source": "https://www.nature.com/nrm/journal-impact",
+      "source2": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+      "source_access": "official page text retrieved by web search"
+    },
+    {
+      "journal": "Nature Reviews Genetics",
+      "jif": 51.4,
+      "jif_year": 2025,
+      "source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+      "source_access": "official page text retrieved by web search"
+    }
+  ],
+  "volume_proxy": [
+    {
+      "journal": "Nat Rev Mol Cell Biol",
+      "query": "JOURNAL:\"Nat Rev Mol Cell Biol\" AND FIRST_PDATE:[2025-01-01 TO 2025-12-31]",
+      "count": 116,
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=JOURNAL%3A%22Nat+Rev+Mol+Cell+Biol%22+AND+FIRST_PDATE%3A%5B2025-01-01+TO+2025-12-31%5D&format=json&pageSize=1",
+      "access_date": "2026-10-29",
+      "definition": "Europe PMC indexed records by first publication date; proxy only, not exact publisher annual publication count"
+    },
+    {
+      "journal": "Nat Rev Genet",
+      "query": "JOURNAL:\"Nat Rev Genet\" AND FIRST_PDATE:[2025-01-01 TO 2025-12-31]",
+      "count": 114,
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=JOURNAL%3A%22Nat+Rev+Genet%22+AND+FIRST_PDATE%3A%5B2025-01-01+TO+2025-12-31%5D&format=json&pageSize=1",
+      "access_date": "2026-10-29",
+      "definition": "Europe PMC indexed records by first publication date; proxy only, not exact publisher annual publication count"
+    }
+  ],
+  "searches": [
+    {
+      "query": "JOURNAL:\"Nat Rev Mol Cell Biol\" AND OPEN_ACCESS:Y AND FIRST_PDATE:[2019-01-01 TO 2025-12-31] AND PUB_TYPE:review",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=JOURNAL%3A%22Nat+Rev+Mol+Cell+Biol%22+AND+OPEN_ACCESS%3AY+AND+FIRST_PDATE%3A%5B2019-01-01+TO+2025-12-31%5D+AND+PUB_TYPE%3Areview&format=json&pageSize=100&resultType=core",
+      "hitCount": 22
+    },
+    {
+      "query": "JOURNAL:\"Nat Rev Genet\" AND OPEN_ACCESS:Y AND FIRST_PDATE:[2019-01-01 TO 2025-12-31] AND PUB_TYPE:review",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=JOURNAL%3A%22Nat+Rev+Genet%22+AND+OPEN_ACCESS%3AY+AND+FIRST_PDATE%3A%5B2019-01-01+TO+2025-12-31%5D+AND+PUB_TYPE%3Areview&format=json&pageSize=100&resultType=core",
+      "hitCount": 34
+    }
+  ],
+  "fulltexts": [
+    {
+      "id": "B01",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10242609/fullTextXML",
+      "publisher_doi": "https://doi.org/10.1038/s41580-023-00615-w"
+    },
+    {
+      "id": "B02",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9980873/fullTextXML",
+      "publisher_doi": "https://doi.org/10.1038/s41580-023-00585-z"
+    },
+    {
+      "id": "B03",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9595094/fullTextXML",
+      "publisher_doi": "https://doi.org/10.1038/s41580-022-00543-1"
+    },
+    {
+      "id": "B04",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9117997/fullTextXML",
+      "publisher_doi": "https://doi.org/10.1038/s41580-022-00490-x"
+    },
+    {
+      "id": "B05",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7339799/fullTextXML",
+      "publisher_doi": "https://doi.org/10.1038/s41580-020-0259-3"
+    },
+    {
+      "id": "B06",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10169143/fullTextXML",
+      "publisher_doi": "https://doi.org/10.1038/s41576-023-00600-1"
+    },
+    {
+      "id": "B07",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9897628/fullTextXML",
+      "publisher_doi": "https://doi.org/10.1038/s41576-022-00568-4"
+    },
+    {
+      "id": "B08",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8459824/fullTextXML",
+      "publisher_doi": "https://doi.org/10.1038/s41576-021-00414-z"
+    },
+    {
+      "id": "B09",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7649713/fullTextXML",
+      "publisher_doi": "https://doi.org/10.1038/s41576-020-00292-x"
+    },
+    {
+      "id": "B10",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7787134/fullTextXML",
+      "publisher_doi": "https://doi.org/10.1038/s41576-020-00305-9"
+    }
+  ]
+}

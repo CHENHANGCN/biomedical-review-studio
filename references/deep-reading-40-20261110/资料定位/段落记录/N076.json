@@ -1,0 +1,375 @@
+{
+  "source": {
+    "study_id": "N076",
+    "title": "Gut microbiota-related neuroinflammation at the crossroad of food reward alterations: implications for eating disorders.",
+    "journal": "Gut",
+    "doi": "10.1136/gutjnl-2024-333397",
+    "pmcid": "PMC12505111",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12505111/",
+    "source_version": "PMC收录正文版本",
+    "source_xml": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\fulltext\\N076.xml",
+    "source_sha256": "b650eae31ea2d9c46c3a84b49becfeba92e8e58388978008fb9628c9c93d9e55",
+    "blocks_path": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\reading\\N076.blocks.json",
+    "block_count": 74,
+    "paragraph_ids": [
+      "B0002",
+      "B0005",
+      "B0006",
+      "B0009",
+      "B0010",
+      "B0012",
+      "B0014",
+      "B0015",
+      "B0016",
+      "B0019",
+      "B0020",
+      "B0022",
+      "B0023",
+      "B0024",
+      "B0026",
+      "B0028",
+      "B0029",
+      "B0030",
+      "B0031",
+      "B0034",
+      "B0035",
+      "B0036",
+      "B0037",
+      "B0039",
+      "B0041",
+      "B0043",
+      "B0044",
+      "B0045",
+      "B0046",
+      "B0047",
+      "B0048",
+      "B0050",
+      "B0051",
+      "B0052",
+      "B0053",
+      "B0055",
+      "B0058",
+      "B0060",
+      "B0061",
+      "B0062",
+      "B0063",
+      "B0065",
+      "B0067",
+      "B0069",
+      "B0070",
+      "B0071",
+      "B0072",
+      "B0074"
+    ],
+    "status": "main_text_directly_reread_and_analysed",
+    "read_ranges": [
+      "B0001-B0074"
+    ],
+    "in_active_40": true,
+    "completed_utc": "2026-11-10T11:24:08.564147+00:00"
+  },
+  "paragraph_rows": [
+    {
+      "blocks": [
+        "B0002"
+      ],
+      "analysis": "摘要以潜在因果及假说定位，末句提出干预前景。"
+    },
+    {
+      "blocks": [
+        "B0005"
+      ],
+      "analysis": "稳态、喜爱、想要及回路定义，末句说明两系统互动。"
+    },
+    {
+      "blocks": [
+        "B0006"
+      ],
+      "analysis": "明确从稳态文献转奖赏主题，也说明主体为临床前证据；目的宣告偏多。"
+    },
+    {
+      "blocks": [
+        "B0009"
+      ],
+      "analysis": "无菌、抗生素、回补三个操作建立菌群参与行为的可检验性。"
+    },
+    {
+      "blocks": [
+        "B0010"
+      ],
+      "analysis": "将正常背景转高脂饮食供体，转移行为和信号表型。"
+    },
+    {
+      "blocks": [
+        "B0012"
+      ],
+      "analysis": "多巴胺测量定位到脑区、代谢物与受体，表1容纳差异。"
+    },
+    {
+      "blocks": [
+        "B0014"
+      ],
+      "analysis": "阿片机制扩展，但证据较少且作用方向未统一。"
+    },
+    {
+      "blocks": [
+        "B0015"
+      ],
+      "analysis": "独立一句泛化模型警告，可改为紧贴具体发育或去菌适应差异。"
+    },
+    {
+      "blocks": [
+        "B0016"
+      ],
+      "analysis": "其他递质及微生物合成递质作为未证实延伸。"
+    },
+    {
+      "blocks": [
+        "B0019"
+      ],
+      "analysis": "神经炎症定义及奖赏异常假说，开启中介部分。"
+    },
+    {
+      "blocks": [
+        "B0020"
+      ],
+      "analysis": "血脑屏障、外周介质与胶质反馈构成局部机制。"
+    },
+    {
+      "blocks": [
+        "B0022"
+      ],
+      "analysis": "两类胶质及常用标志，标志增加不能独自定义全部细胞状态。"
+    },
+    {
+      "blocks": [
+        "B0023"
+      ],
+      "analysis": "饮食模型炎症后加入NAc局部NF-κB抑制，增强功能联系。"
+    },
+    {
+      "blocks": [
+        "B0024"
+      ],
+      "analysis": "BH4、转运和受体把炎症接到DA，再指明患者行为链尚缺。"
+    },
+    {
+      "blocks": [
+        "B0026"
+      ],
+      "analysis": "从炎症影响奖赏转菌群影响炎症，段落任务清楚。"
+    },
+    {
+      "blocks": [
+        "B0028"
+      ],
+      "analysis": "去菌增加屏障通透，回补逆转，操作方向相配。"
+    },
+    {
+      "blocks": [
+        "B0029"
+      ],
+      "analysis": "注射LPS和SCFA调节提供候选介质，但给药不等于自然暴露已证。"
+    },
+    {
+      "blocks": [
+        "B0030"
+      ],
+      "analysis": "供体移植、TLR4缺失及脑内LPS逐步接近机制，也保留部分效应。"
+    },
+    {
+      "blocks": [
+        "B0031"
+      ],
+      "analysis": "短总结称关键触发，压掉此前调节作用的不同方向。"
+    },
+    {
+      "blocks": [
+        "B0034"
+      ],
+      "analysis": "疾病分类建立临床对象。"
+    },
+    {
+      "blocks": [
+        "B0035"
+      ],
+      "analysis": "AN、BN、BED按行为和补偿特征区分，概括个体表现较宽。"
+    },
+    {
+      "blocks": [
+        "B0036"
+      ],
+      "analysis": "从诊断表型转神经系统。"
+    },
+    {
+      "blocks": [
+        "B0037"
+      ],
+      "analysis": "治疗困难说明研究需要，不能代替候选治疗有效性的证据。"
+    },
+    {
+      "blocks": [
+        "B0039"
+      ],
+      "analysis": "转患者菌群资料，限定此节证据对象。"
+    },
+    {
+      "blocks": [
+        "B0041"
+      ],
+      "analysis": "不同菌群结果中找相对重复信号，避免简单一致化。"
+    },
+    {
+      "blocks": [
+        "B0043"
+      ],
+      "analysis": "FMT与MR补因果线索，但模型与遗传工具的任务不同。"
+    },
+    {
+      "blocks": [
+        "B0044"
+      ],
+      "analysis": "低热量摄入作为菌群改变的替代解释，具体且应保留。"
+    },
+    {
+      "blocks": [
+        "B0045"
+      ],
+      "analysis": "恢复体重后菌群未完全恢复，提出纵向与预后问题。"
+    },
+    {
+      "blocks": [
+        "B0046"
+      ],
+      "analysis": "BN/BED资料少，包含MR非显著结果，避免全靠阳性研究。"
+    },
+    {
+      "blocks": [
+        "B0047"
+      ],
+      "analysis": "食物成瘾作为邻近表型，不宜合并诊断。"
+    },
+    {
+      "blocks": [
+        "B0048"
+      ],
+      "analysis": "饮食、共病、用药和检测异质性影响因果解释，可更贴具体研究。"
+    },
+    {
+      "blocks": [
+        "B0050"
+      ],
+      "analysis": "患者成像转动物递质，疾病对应奖赏表型。"
+    },
+    {
+      "blocks": [
+        "B0051"
+      ],
+      "analysis": "AN模型神经可塑性与体重变化相关。"
+    },
+    {
+      "blocks": [
+        "B0052"
+      ],
+      "analysis": "受体缺失和定位恢复定位药物作用细胞，行为救援强于单一表达变化。"
+    },
+    {
+      "blocks": [
+        "B0053"
+      ],
+      "analysis": "菌群改变受体但未改变摄食，随后另一模型出现代谢物与行为恢复。"
+    },
+    {
+      "blocks": [
+        "B0055"
+      ],
+      "analysis": "炎症证据有限，末尾由两条边拼接干预假说，应保持假说程度。"
+    },
+    {
+      "blocks": [
+        "B0058"
+      ],
+      "analysis": "减重后奖赏异常持续，引出不同于体重的干预目标。"
+    },
+    {
+      "blocks": [
+        "B0060"
+      ],
+      "analysis": "不同底物和背景下寻食方向不同，不能统一为增加或抑制奖赏。"
+    },
+    {
+      "blocks": [
+        "B0061"
+      ],
+      "analysis": "菌株特异结果补益生元，神经炎症中介仍以可能表达。"
+    },
+    {
+      "blocks": [
+        "B0062"
+      ],
+      "analysis": "人体短期成像与主观饥饿结果，未等同临床疾病缓解。"
+    },
+    {
+      "blocks": [
+        "B0063"
+      ],
+      "analysis": "总结菌群调节，仍未明确最佳介质和策略。"
+    },
+    {
+      "blocks": [
+        "B0065"
+      ],
+      "analysis": "重复临床需求和靶点前景，新增信息较少。"
+    },
+    {
+      "blocks": [
+        "B0067"
+      ],
+      "analysis": "AN病例、补充菌株与在研试验分开，体重增加不直接证明奖赏机制。"
+    },
+    {
+      "blocks": [
+        "B0069"
+      ],
+      "analysis": "暴食动物模型按菌株与行为结果并列。"
+    },
+    {
+      "blocks": [
+        "B0070"
+      ],
+      "analysis": "术后肥胖人群量表结果与原发进食障碍不同，具体限定有必要。"
+    },
+    {
+      "blocks": [
+        "B0071"
+      ],
+      "analysis": "治疗希望的重复总结。"
+    },
+    {
+      "blocks": [
+        "B0072"
+      ],
+      "analysis": "因果、菌株、生产与个体差异是真实转化任务，宜据前文排序。"
+    },
+    {
+      "blocks": [
+        "B0074"
+      ],
+      "analysis": "重复联系和希望，未充分交代三角关系哪一条边最缺证据。"
+    }
+  ],
+  "paragraph_coverage": "48/48",
+  "main_text_direct_reread": true,
+  "available_figure_caption_text_read": true,
+  "visual_figures_reviewed": true,
+  "table_scope": "3张表及1个框已读",
+  "supplementary_files_read": [],
+  "note": "Coverage is a record consistency check, not an independent quality score.",
+  "visual_scope": "Figures 1–3 original images and captions reviewed.",
+  "visual_media_counts": {
+    "main_figures": 3,
+    "graphical_abstracts": 0,
+    "image_tables": 0
+  },
+  "supplementary_scope": "未逐一独立审查附件；不作附件全部已读声明"
+}

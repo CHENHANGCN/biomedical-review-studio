@@ -1,0 +1,381 @@
+{
+  "source": {
+    "study_id": "N006",
+    "title": "Antibody modulation of B cell responses-Incorporating positive and negative feedback.",
+    "journal": "Immunity",
+    "doi": "10.1016/j.immuni.2024.06.009",
+    "pmcid": "PMC11257158",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11257158/",
+    "source_version": "PMC作者稿（可能与期刊最终排版有差异）",
+    "source_xml": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\fulltext\\N006.xml",
+    "source_sha256": "ba07b5144403d78ebb76002bd722b95d934b0a91de8845b4746dc5c56ce7d254",
+    "blocks_path": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\reading\\N006.blocks.json",
+    "block_count": 68,
+    "paragraph_ids": [
+      "B0002",
+      "B0004",
+      "B0006",
+      "B0007",
+      "B0009",
+      "B0010",
+      "B0011",
+      "B0013",
+      "B0014",
+      "B0015",
+      "B0016",
+      "B0017",
+      "B0018",
+      "B0019",
+      "B0020",
+      "B0021",
+      "B0022",
+      "B0023",
+      "B0024",
+      "B0026",
+      "B0027",
+      "B0028",
+      "B0029",
+      "B0031",
+      "B0032",
+      "B0034",
+      "B0035",
+      "B0036",
+      "B0037",
+      "B0039",
+      "B0040",
+      "B0042",
+      "B0043",
+      "B0044",
+      "B0046",
+      "B0047",
+      "B0048",
+      "B0049",
+      "B0051",
+      "B0052",
+      "B0053",
+      "B0055",
+      "B0056",
+      "B0058",
+      "B0059",
+      "B0060",
+      "B0061",
+      "B0063",
+      "B0064"
+    ],
+    "status": "main_text_directly_reread_and_analysed",
+    "read_ranges": [
+      "B0001-B0068"
+    ],
+    "in_active_40": true,
+    "completed_utc": "2026-11-10T10:10:00.319899+00:00"
+  },
+  "paragraph_rows": [
+    {
+      "blocks": [
+        "B0002"
+      ],
+      "analysis": "摘要用疫苗广度和缓慢递送两个现象引出反馈机制与应用问题。"
+    },
+    {
+      "blocks": [
+        "B0004"
+      ],
+      "analysis": "编辑目录简介，浓缩主题，不计作完整正文论证。"
+    },
+    {
+      "blocks": [
+        "B0006"
+      ],
+      "analysis": "定义反馈并区分规模、亲和力、广度及表位/整体读出，给正负方向建立坐标。"
+    },
+    {
+      "blocks": [
+        "B0007"
+      ],
+      "analysis": "完整预告章节路径，导航清楚但较长，中文可保留必要路线而不逐节播报。"
+    },
+    {
+      "blocks": [
+        "B0009"
+      ],
+      "analysis": "抗原遇见、捕获与长期保留，为后续FDC机制提供空间背景。"
+    },
+    {
+      "blocks": [
+        "B0010"
+      ],
+      "analysis": "B细胞启动、生发中心选择和持续抗原需要，为不同反馈作用时点作准备。"
+    },
+    {
+      "blocks": [
+        "B0011"
+      ],
+      "analysis": "记忆应答进入浆细胞与生发中心的区别，提前提出后文将解释的差异。"
+    },
+    {
+      "blocks": [
+        "B0013"
+      ],
+      "analysis": "表位遮蔽的物理条件和适用实例，先建立局部抑制。"
+    },
+    {
+      "blocks": [
+        "B0014"
+      ],
+      "analysis": "用表位优势、前体频率和T细胞帮助竞争解释广度增加，校准正负标签。"
+    },
+    {
+      "blocks": [
+        "B0015"
+      ],
+      "analysis": "流感人群中已有抗体与再次应答的关联，支持假说但尚非单独机制证明。"
+    },
+    {
+      "blocks": [
+        "B0016"
+      ],
+      "analysis": "疟疾人体观察与小鼠转移/示踪相接，区分抑制应答阈值和保护阈值。"
+    },
+    {
+      "blocks": [
+        "B0017"
+      ],
+      "analysis": "人和灵长类广度变化接到小鼠血清转移与浆细胞去除，增强遮蔽解释但保留可能性。"
+    },
+    {
+      "blocks": [
+        "B0018"
+      ],
+      "analysis": "改变抗体亲和力、剂量、抗原和重复递送，说明抑制取决于可竞争条件。"
+    },
+    {
+      "blocks": [
+        "B0019"
+      ],
+      "analysis": "命运标记区分新招募与记忆来源，再把差异带回遮蔽假说。"
+    },
+    {
+      "blocks": [
+        "B0020"
+      ],
+      "analysis": "被动抗体后的人体应答提供不同干预入口，同时保留抗原展示等替代解释。"
+    },
+    {
+      "blocks": [
+        "B0021"
+      ],
+      "analysis": "立体干扰可影响邻近表位，修正严格一表位一作用的简图。"
+    },
+    {
+      "blocks": [
+        "B0022"
+      ],
+      "analysis": "将遮蔽扩到加工和T细胞表位，增加另一潜在作用层。"
+    },
+    {
+      "blocks": [
+        "B0023"
+      ],
+      "analysis": "数学模型可预测部分现象而未覆盖其他选择指标，区分拟合用途与完整机制。"
+    },
+    {
+      "blocks": [
+        "B0024"
+      ],
+      "analysis": "指出遮蔽尚不足解释抗原可用性，给下一章留下明确任务。"
+    },
+    {
+      "blocks": [
+        "B0026"
+      ],
+      "analysis": "抗体促进补体包被和FDC沉积，时间上连接初生抗体与持续递送。"
+    },
+    {
+      "blocks": [
+        "B0027"
+      ],
+      "analysis": "CR1/2、网络中心和低蛋白酶环境共同解释保留，回收背景章。"
+    },
+    {
+      "blocks": [
+        "B0028"
+      ],
+      "analysis": "非同源B细胞及边缘区B细胞转运抗原，解释它怎样到达FDC。"
+    },
+    {
+      "blocks": [
+        "B0029"
+      ],
+      "analysis": "从反应数量转到选择门槛和多价性，将沉积机制重新接回广度。"
+    },
+    {
+      "blocks": [
+        "B0031"
+      ],
+      "analysis": "补体共刺激与FDC受体占据可能竞争，明确哪些增强机制尚未在反馈情景直接测试。"
+    },
+    {
+      "blocks": [
+        "B0032"
+      ],
+      "analysis": "简短交代记忆亚群其他补体受体的候选作用，篇幅服从资料量。"
+    },
+    {
+      "blocks": [
+        "B0034"
+      ],
+      "analysis": "Fc受体引起整抗原清除，明确它与只改变部分表位竞争的遮蔽机制不同。"
+    },
+    {
+      "blocks": [
+        "B0035"
+      ],
+      "analysis": "抗原摄取也可能增强帮助，但受体缺失同时丢失结合、内吞和信号，解释不能唯一化。"
+    },
+    {
+      "blocks": [
+        "B0036"
+      ],
+      "analysis": "将炎症、糖基化和种属差异纳入具体反馈条件。"
+    },
+    {
+      "blocks": [
+        "B0037"
+      ],
+      "analysis": "回收循环延长抗原寿命，与FDC保留形成跨位置的功能对照。"
+    },
+    {
+      "blocks": [
+        "B0039"
+      ],
+      "analysis": "B细胞FcγRIIb抑制信号与细胞特异缺失支持反应上限控制，并保留不同抗原结果。"
+    },
+    {
+      "blocks": [
+        "B0040"
+      ],
+      "analysis": "从共交联抑制转到无共交联时的凋亡，体内意义和自身抗体解释分别处理。"
+    },
+    {
+      "blocks": [
+        "B0042"
+      ],
+      "analysis": "同一受体在FDC上可能承担展示而非抑制；列嵌合证据缺口并提出区分性实验。"
+    },
+    {
+      "blocks": [
+        "B0043"
+      ],
+      "analysis": "IgM促进而IgG降低某抗原沉积，把清除与展示的竞争拉回实际条件。"
+    },
+    {
+      "blocks": [
+        "B0044"
+      ],
+      "analysis": "简短纳入IgE受体及未复现的结合报道，未强行写成成熟机制。"
+    },
+    {
+      "blocks": [
+        "B0046"
+      ],
+      "analysis": "IgM受体的不同模型结果与共同观察并列，比较特异和旁观记忆细胞作用。"
+    },
+    {
+      "blocks": [
+        "B0047"
+      ],
+      "analysis": "FDC受体可能促进降解这一反直觉结果，引出IgM伴随蛋白如何改变结合。"
+    },
+    {
+      "blocks": [
+        "B0048"
+      ],
+      "analysis": "IgA的分泌/循环形式和种属受体差异决定可能的正负作用。"
+    },
+    {
+      "blocks": [
+        "B0049"
+      ],
+      "analysis": "汇总抗体类别影响受体和补体，给不同应答情景的比较建立前提。"
+    },
+    {
+      "blocks": [
+        "B0051"
+      ],
+      "analysis": "回答引言的问题：记忆细胞与初始细胞对反馈敏感性不同，提出亲和力与启动阈值解释。"
+    },
+    {
+      "blocks": [
+        "B0052"
+      ],
+      "analysis": "用反应速度与位置差异补充上一段，形成新分泌抗体改变后续表位可及性的模型。"
+    },
+    {
+      "blocks": [
+        "B0053"
+      ],
+      "analysis": "组织驻留记忆细胞面对的抗原包被和展示环境不同，进一步扩展空间条件。"
+    },
+    {
+      "blocks": [
+        "B0055"
+      ],
+      "analysis": "母源抗体对疫苗与菌群的作用说明“降低应答”的实际意义随任务改变。"
+    },
+    {
+      "blocks": [
+        "B0056"
+      ],
+      "analysis": "经典Rh预防效果虽已知，机制仍可包含抗原移除、空间干扰等解释。"
+    },
+    {
+      "blocks": [
+        "B0058"
+      ],
+      "analysis": "从寿命和暴露历程讨论人鼠差别，部分适应性解释仍属推想。"
+    },
+    {
+      "blocks": [
+        "B0059"
+      ],
+      "analysis": "用既往暴露和抗体衰减重组免疫印记，前面机制在疫苗时机问题中被再使用。"
+    },
+    {
+      "blocks": [
+        "B0060"
+      ],
+      "analysis": "以流感头/柄同一分子的不同表位检验遮蔽与整体清除解释，形成机制判别。"
+    },
+    {
+      "blocks": [
+        "B0061"
+      ],
+      "analysis": "对比其他病毒和疟疾的表位结构、变异与加强免疫，保留不同路径。"
+    },
+    {
+      "blocks": [
+        "B0063"
+      ],
+      "analysis": "将反馈知识回到递送、加强、过敏和肿瘤问题，后两种场景的展开较少。"
+    },
+    {
+      "blocks": [
+        "B0064"
+      ],
+      "analysis": "结论列出预测反馈所缺的具体输入，再提出遗传变异问题；不是笼统“大样本、多组学”。"
+    }
+  ],
+  "paragraph_coverage": "49/49",
+  "main_text_direct_reread": true,
+  "available_figure_caption_text_read": true,
+  "visual_figures_reviewed": false,
+  "table_scope": "无主文表",
+  "supplementary_files_read": [],
+  "note": "Coverage is a record consistency check, not an independent quality score.",
+  "visual_media_counts": {
+    "main_figures": 0,
+    "graphical_abstracts": 0,
+    "image_tables": 0
+  },
+  "supplementary_scope": "未逐一独立审查附件；不作附件全部已读声明"
+}

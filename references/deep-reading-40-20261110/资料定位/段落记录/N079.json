@@ -1,0 +1,423 @@
+{
+  "source": {
+    "study_id": "N079",
+    "title": "Circadian Rhythms in Gastroenterology: The Biological Clock's Impact on Gut Health.",
+    "journal": "Gastroenterology",
+    "doi": "10.1053/j.gastro.2025.06.017",
+    "pmcid": "PMC13552429",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13552429/",
+    "source_version": "PMC作者稿（可能与期刊最终排版有差异）",
+    "source_xml": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\fulltext\\N079.xml",
+    "source_sha256": "9f59e14543154264b97adbe80d3e854758876a249c0aa6c23501bd92b36be058",
+    "blocks_path": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\reading\\N079.blocks.json",
+    "block_count": 91,
+    "paragraph_ids": [
+      "B0001",
+      "B0002",
+      "B0004",
+      "B0005",
+      "B0007",
+      "B0008",
+      "B0010",
+      "B0011",
+      "B0013",
+      "B0014",
+      "B0015",
+      "B0017",
+      "B0018",
+      "B0020",
+      "B0022",
+      "B0024",
+      "B0025",
+      "B0026",
+      "B0028",
+      "B0030",
+      "B0031",
+      "B0033",
+      "B0034",
+      "B0036",
+      "B0039",
+      "B0040",
+      "B0042",
+      "B0044",
+      "B0045",
+      "B0048",
+      "B0049",
+      "B0051",
+      "B0053",
+      "B0054",
+      "B0055",
+      "B0057",
+      "B0058",
+      "B0059",
+      "B0062",
+      "B0064",
+      "B0066",
+      "B0067",
+      "B0069",
+      "B0070",
+      "B0071",
+      "B0072",
+      "B0073",
+      "B0075",
+      "B0076",
+      "B0078",
+      "B0080",
+      "B0082",
+      "B0084",
+      "B0085",
+      "B0087"
+    ],
+    "status": "main_text_directly_reread_and_analysed",
+    "read_ranges": [
+      "B0001-B0091"
+    ],
+    "in_active_40": true,
+    "completed_utc": "2026-11-10T11:28:10.724896+00:00"
+  },
+  "paragraph_rows": [
+    {
+      "blocks": [
+        "B0001"
+      ],
+      "analysis": "摘要以现代暴露、时钟与多项胃肠功能连接疾病。"
+    },
+    {
+      "blocks": [
+        "B0002"
+      ],
+      "analysis": "三部分范围与干预方向预告。"
+    },
+    {
+      "blocks": [
+        "B0004"
+      ],
+      "analysis": "从一般生活方式缩到时间错配，历史词源可压缩。"
+    },
+    {
+      "blocks": [
+        "B0005"
+      ],
+      "analysis": "指定胃肠生理到疾病的讨论范围。"
+    },
+    {
+      "blocks": [
+        "B0007"
+      ],
+      "analysis": "反馈环建立分子时钟，其他调控只保留必要连接。"
+    },
+    {
+      "blocks": [
+        "B0008"
+      ],
+      "analysis": "广泛分布的短过渡，信息量有限。"
+    },
+    {
+      "blocks": [
+        "B0010"
+      ],
+      "analysis": "中央钟光输入、运动和时型，解释个体相位差异。"
+    },
+    {
+      "blocks": [
+        "B0011"
+      ],
+      "analysis": "用活动/休息期统一跨物种时间坐标，后文实际复用。"
+    },
+    {
+      "blocks": [
+        "B0013"
+      ],
+      "analysis": "外周钟引入局部过程。"
+    },
+    {
+      "blocks": [
+        "B0014"
+      ],
+      "analysis": "食物独立移位胃肠钟，形成后续错配的机制基础。"
+    },
+    {
+      "blocks": [
+        "B0015"
+      ],
+      "analysis": "细胞定位连接运动、吸收与更新。"
+    },
+    {
+      "blocks": [
+        "B0017"
+      ],
+      "analysis": "神经内分泌通路及定时等热量/低热量实验，区分时间与内容。"
+    },
+    {
+      "blocks": [
+        "B0018"
+      ],
+      "analysis": "将同步定义为有相位关系，而非峰值完全同时；引出失同步。"
+    },
+    {
+      "blocks": [
+        "B0020"
+      ],
+      "analysis": "生理章节范围，排除肝脏主线以控制篇幅。"
+    },
+    {
+      "blocks": [
+        "B0022"
+      ],
+      "analysis": "转运体峰值和进食接近，建立功能任务。"
+    },
+    {
+      "blocks": [
+        "B0024"
+      ],
+      "analysis": "胃酸、酶和蛋白转运随相位，敲除与限时进食提供不同证据。"
+    },
+    {
+      "blocks": [
+        "B0025"
+      ],
+      "analysis": "糖与脂质吸收按同一框架延伸，MTP抑制解释失序后的持续吸收。"
+    },
+    {
+      "blocks": [
+        "B0026"
+      ],
+      "analysis": "水钠吸收补充肠段功能。"
+    },
+    {
+      "blocks": [
+        "B0028"
+      ],
+      "analysis": "生理通透变化与损伤性失衡分开，屏障功能是后文回用节点。"
+    },
+    {
+      "blocks": [
+        "B0030"
+      ],
+      "analysis": "运动节律总起句，可与下段合并。"
+    },
+    {
+      "blocks": [
+        "B0031"
+      ],
+      "analysis": "胃、小肠、结肠和直肠时相并不相同，恒暗/禁食支持内源性。"
+    },
+    {
+      "blocks": [
+        "B0033"
+      ],
+      "analysis": "激素分泌受光、睡眠和饮食影响，不能三者互相代换。"
+    },
+    {
+      "blocks": [
+        "B0034"
+      ],
+      "analysis": "胰岛内容指向已有综述以避免扩张。"
+    },
+    {
+      "blocks": [
+        "B0036"
+      ],
+      "analysis": "免疫细胞、抗体和受体的数量与功能分别有时间变化。"
+    },
+    {
+      "blocks": [
+        "B0039"
+      ],
+      "analysis": "菌群节律受饮食和宿主环境塑造，限时进食只部分恢复。"
+    },
+    {
+      "blocks": [
+        "B0040"
+      ],
+      "analysis": "去菌后宿主节律改变，形成双向关系。"
+    },
+    {
+      "blocks": [
+        "B0042"
+      ],
+      "analysis": "代谢物的生成、肠段峰值和对宿主钟的反馈相接。"
+    },
+    {
+      "blocks": [
+        "B0044"
+      ],
+      "analysis": "暴露定义转疾病，症状与病理及附加触发分开。"
+    },
+    {
+      "blocks": [
+        "B0045"
+      ],
+      "analysis": "酒精、高脂和休息期进食相互叠加，给出具体交互背景。"
+    },
+    {
+      "blocks": [
+        "B0048"
+      ],
+      "analysis": "CRC从人群关联到易感动物屏障与免疫机制，因果用语部分偏强。"
+    },
+    {
+      "blocks": [
+        "B0049"
+      ],
+      "analysis": "腺瘤研究结果不一，睡前三小时是该研究定义。"
+    },
+    {
+      "blocks": [
+        "B0051"
+      ],
+      "analysis": "胰腺癌人群、细胞和类器官并列，肿瘤可获得新节律而非只失节律。"
+    },
+    {
+      "blocks": [
+        "B0053"
+      ],
+      "analysis": "IBD时型和行为关联引出严重度。"
+    },
+    {
+      "blocks": [
+        "B0054"
+      ],
+      "analysis": "炎症与节律双向作用，DSS与无DSS比较支撑易感性解释。"
+    },
+    {
+      "blocks": [
+        "B0055"
+      ],
+      "analysis": "菌群移植未加重炎症，限制菌群足以致病的推论。"
+    },
+    {
+      "blocks": [
+        "B0057"
+      ],
+      "analysis": "轮班、旅行和进食时间的症状资料，DGBI与IBS称谓范围需核。"
+    },
+    {
+      "blocks": [
+        "B0058"
+      ],
+      "analysis": "症状也反过来干扰节律，避免单向叙述。"
+    },
+    {
+      "blocks": [
+        "B0059"
+      ],
+      "analysis": "小鼠内脏敏感性实验补因果线索，不自动覆盖全部患者疾病。"
+    },
+    {
+      "blocks": [
+        "B0062"
+      ],
+      "analysis": "GERD的主观症状、黏膜模型与客观人体验证分开。"
+    },
+    {
+      "blocks": [
+        "B0064"
+      ],
+      "analysis": "消化性溃疡中作为共同因素，具体损伤与时相相接。"
+    },
+    {
+      "blocks": [
+        "B0066"
+      ],
+      "analysis": "感染时间改变动物菌量和炎症，人类旅途还伴其他暴露。"
+    },
+    {
+      "blocks": [
+        "B0067"
+      ],
+      "analysis": "过敏时相与屏障关系，适应性演化解释属于假说。"
+    },
+    {
+      "blocks": [
+        "B0069"
+      ],
+      "analysis": "靶点随时变化自然引出给药时机。"
+    },
+    {
+      "blocks": [
+        "B0070"
+      ],
+      "analysis": "药效和代谢物两个不同终点，不能全归临床结局提升。"
+    },
+    {
+      "blocks": [
+        "B0071"
+      ],
+      "analysis": "化疗耐受与性别差异提示相位依赖，具体时刻不能普遍处方化。"
+    },
+    {
+      "blocks": [
+        "B0072"
+      ],
+      "analysis": "回顾性免疫治疗结果与动物时间机制连接，观察设计仍需保留。"
+    },
+    {
+      "blocks": [
+        "B0073"
+      ],
+      "analysis": "肿瘤特异可靶向节律提供个体化方案问题。"
+    },
+    {
+      "blocks": [
+        "B0075"
+      ],
+      "analysis": "限时进食的效应取决于模型，肠Bmal1缺失下未改善结肠炎。"
+    },
+    {
+      "blocks": [
+        "B0076"
+      ],
+      "analysis": "从可控实验转现实人群，需要可实施测量。"
+    },
+    {
+      "blocks": [
+        "B0078"
+      ],
+      "analysis": "光疗指向中央钟，其他疾病和生活质量结果不等于IBD病理已改善。"
+    },
+    {
+      "blocks": [
+        "B0080"
+      ],
+      "analysis": "褪黑素功能与临床资料并列，转运时间与运动表述需原始来源确认。"
+    },
+    {
+      "blocks": [
+        "B0082"
+      ],
+      "analysis": "分子靶向为另一干预层次，与行为调整分别验证。"
+    },
+    {
+      "blocks": [
+        "B0084"
+      ],
+      "analysis": "关键概念区分内源节律与外源周期，位置偏晚。"
+    },
+    {
+      "blocks": [
+        "B0085"
+      ],
+      "analysis": "时型、依从性和机构排程影响实施，不是单一药理问题。"
+    },
+    {
+      "blocks": [
+        "B0087"
+      ],
+      "analysis": "回扣抵抗能力下降与附加风险，完成引言到结论闭合。"
+    }
+  ],
+  "paragraph_coverage": "55/55",
+  "main_text_direct_reread": true,
+  "available_figure_caption_text_read": true,
+  "visual_figures_reviewed": false,
+  "table_scope": "1张表文字已读",
+  "supplementary_files_read": [],
+  "note": "Coverage is a record consistency check, not an independent quality score.",
+  "visual_media_counts": {
+    "main_figures": 0,
+    "graphical_abstracts": 0,
+    "image_tables": 0
+  },
+  "supplementary_scope": "未逐一独立审查附件；不作附件全部已读声明"
+}

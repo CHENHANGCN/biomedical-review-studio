@@ -1,0 +1,304 @@
+{
+  "source": {
+    "study_id": "N065",
+    "title": "Neuroimmune Circuits in Allergic Diseases.",
+    "journal": "Annual Review of Immunology",
+    "doi": "10.1146/annurev-immunol-082423-032154",
+    "pmcid": "PMC12954524",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12954524/",
+    "source_version": "PMC作者稿（可能与期刊最终排版有差异）",
+    "source_xml": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\fulltext\\N065.xml",
+    "source_sha256": "87c148ead7dfb6f966040afe4c21a40e2ee2ff81f89f93334d11f99c23084e49",
+    "blocks_path": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\reading\\N065.blocks.json",
+    "block_count": 94,
+    "paragraph_ids": [
+      "B0001",
+      "B0004",
+      "B0007",
+      "B0008",
+      "B0011",
+      "B0012",
+      "B0015",
+      "B0018",
+      "B0019",
+      "B0022",
+      "B0023",
+      "B0026",
+      "B0029",
+      "B0032",
+      "B0035",
+      "B0038",
+      "B0041",
+      "B0042",
+      "B0045",
+      "B0048",
+      "B0051",
+      "B0054",
+      "B0057",
+      "B0060",
+      "B0063",
+      "B0064",
+      "B0067",
+      "B0068",
+      "B0071",
+      "B0074",
+      "B0075",
+      "B0078",
+      "B0081",
+      "B0084",
+      "B0086",
+      "B0087",
+      "B0088",
+      "B0089"
+    ],
+    "status": "main_text_directly_reread_and_analysed",
+    "read_ranges": [
+      "B0001-B0094"
+    ],
+    "in_active_40": true,
+    "completed_utc": "2026-11-10T11:10:37.275603+00:00"
+  },
+  "paragraph_rows": [
+    {
+      "blocks": [
+        "B0001"
+      ],
+      "analysis": "摘要把感知、免疫、反馈及系统因素放入过敏任务。"
+    },
+    {
+      "blocks": [
+        "B0004"
+      ],
+      "analysis": "经典模式识别难覆盖多样过敏原，提出神经参与的认识缺口。"
+    },
+    {
+      "blocks": [
+        "B0007"
+      ],
+      "analysis": "两种进化来源假说均保留，用感知、回避和记忆组织功能。"
+    },
+    {
+      "blocks": [
+        "B0008"
+      ],
+      "analysis": "线虫食物和病原选择解释为何需要行为与免疫协同。"
+    },
+    {
+      "blocks": [
+        "B0011"
+      ],
+      "analysis": "从低等动物回到过敏原功能及毒素假说，连接并非证明同源机制。"
+    },
+    {
+      "blocks": [
+        "B0012"
+      ],
+      "analysis": "免疫流程及排出行为为后续介质提供背景。"
+    },
+    {
+      "blocks": [
+        "B0015"
+      ],
+      "analysis": "感觉神经分类与标志物说明，多肽表达并不严格服从名称。"
+    },
+    {
+      "blocks": [
+        "B0018"
+      ],
+      "analysis": "组织损伤因子激活神经，先建立间接感知路径。"
+    },
+    {
+      "blocks": [
+        "B0019"
+      ],
+      "analysis": "警报素的时间与致敏作用提示急性和慢性反应不同。"
+    },
+    {
+      "blocks": [
+        "B0022"
+      ],
+      "analysis": "警报素缺失仍有早期反应，引出神经直接感知。"
+    },
+    {
+      "blocks": [
+        "B0023"
+      ],
+      "analysis": "PAR/MRGPR候选的可激活证据尚未证明必要性，扩大到完整性感知假说。"
+    },
+    {
+      "blocks": [
+        "B0026"
+      ],
+      "analysis": "速度和输出说明神经加入的功能增量，并列四类通信方式。"
+    },
+    {
+      "blocks": [
+        "B0029"
+      ],
+      "analysis": "接触、受体配体与电耦合区分，部分过敏相关性仍待建立。"
+    },
+    {
+      "blocks": [
+        "B0032"
+      ],
+      "analysis": "线粒体转移已有神经炎症证据，过敏训练和进程应用明确为推测。"
+    },
+    {
+      "blocks": [
+        "B0035"
+      ],
+      "analysis": "EV通信以CNS和其他模型为主，不能直接算已证实过敏机制。"
+    },
+    {
+      "blocks": [
+        "B0038"
+      ],
+      "analysis": "从广义通信方式收束回屏障器官中的可溶因子。"
+    },
+    {
+      "blocks": [
+        "B0041"
+      ],
+      "analysis": "SP连接神经激活、血管反应及肥大细胞。"
+    },
+    {
+      "blocks": [
+        "B0042"
+      ],
+      "analysis": "SP经DC迁移启动适应免疫，又保留其他因子和组织保护作用。"
+    },
+    {
+      "blocks": [
+        "B0045"
+      ],
+      "analysis": "CGRP抑制证据集中，末句全球抑制的概括比其取样范围宽。"
+    },
+    {
+      "blocks": [
+        "B0048"
+      ],
+      "analysis": "NMU受体从ILC2特异概括扩展到嗜酸细胞，更新功能对象。"
+    },
+    {
+      "blocks": [
+        "B0051"
+      ],
+      "analysis": "VIP连接ILC2及后续节律/ILC3讨论。"
+    },
+    {
+      "blocks": [
+        "B0054"
+      ],
+      "analysis": "TAFA4跨损伤与过敏模型提供调节方向。"
+    },
+    {
+      "blocks": [
+        "B0057"
+      ],
+      "analysis": "多巴胺的靶细胞和乙酰胆碱的受体背景解释混合效应。"
+    },
+    {
+      "blocks": [
+        "B0060"
+      ],
+      "analysis": "由神经调免疫转向免疫调神经及行为。"
+    },
+    {
+      "blocks": [
+        "B0063"
+      ],
+      "analysis": "IgE/肥大细胞、白三烯及GDF15连接回避，同时指出解剖距离缺口。"
+    },
+    {
+      "blocks": [
+        "B0064"
+      ],
+      "analysis": "记忆可在无抗原时重现反应，回应感知与记忆主题。"
+    },
+    {
+      "blocks": [
+        "B0067"
+      ],
+      "analysis": "IL-31的来源、受体及神经活动连接痒。"
+    },
+    {
+      "blocks": [
+        "B0068"
+      ],
+      "analysis": "IL-4/13及IL-3致敏与直接激活分开，IL-5/VIP闭环补充。"
+    },
+    {
+      "blocks": [
+        "B0071"
+      ],
+      "analysis": "从固定局部模块转到为何同一过敏原在不同情景反应不同。"
+    },
+    {
+      "blocks": [
+        "B0074"
+      ],
+      "analysis": "应激各介质方向不同，整体应激标签无法预测所有输出。"
+    },
+    {
+      "blocks": [
+        "B0075"
+      ],
+      "analysis": "应激强度、时长及致敏/挑战阶段改变方向，局部来源再增加一层。"
+    },
+    {
+      "blocks": [
+        "B0078"
+      ],
+      "analysis": "中央和外周时钟经已有通路调节时间，具体致敏机制仍未知。"
+    },
+    {
+      "blocks": [
+        "B0081"
+      ],
+      "analysis": "菌群、神经、免疫多向作用扩展背景，但因果证据强度不同。"
+    },
+    {
+      "blocks": [
+        "B0084"
+      ],
+      "analysis": "发育阶段的递质/受体改变解释过敏风险，老年痒不能直接归为过敏。"
+    },
+    {
+      "blocks": [
+        "B0086"
+      ],
+      "analysis": "回收过敏原识别与CNS输出两项未解任务。"
+    },
+    {
+      "blocks": [
+        "B0087"
+      ],
+      "analysis": "非免疫细胞记忆提出新假说，其他炎症模型只提供可行性。"
+    },
+    {
+      "blocks": [
+        "B0088"
+      ],
+      "analysis": "介质是完整信息还是情境信号，提出比继续列因子更深的问题。"
+    },
+    {
+      "blocks": [
+        "B0089"
+      ],
+      "analysis": "系统因素怎样重排局部单元仍未知，结尾保留具体层次。"
+    }
+  ],
+  "paragraph_coverage": "38/38",
+  "main_text_direct_reread": true,
+  "available_figure_caption_text_read": true,
+  "visual_figures_reviewed": false,
+  "table_scope": "表1为图像型，仅表题/图注；原表未取得",
+  "supplementary_files_read": [],
+  "note": "Coverage is a record consistency check, not an independent quality score.",
+  "visual_media_counts": {
+    "main_figures": 0,
+    "graphical_abstracts": 0,
+    "image_tables": 0
+  },
+  "supplementary_scope": "未逐一独立审查附件；不作附件全部已读声明"
+}

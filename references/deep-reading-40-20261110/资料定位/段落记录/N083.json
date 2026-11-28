@@ -1,0 +1,304 @@
+{
+  "source": {
+    "study_id": "N083",
+    "title": "Battle of the biopsies: Role of tissue and liquid biopsy in hepatocellular carcinoma.",
+    "journal": "Journal of Hepatology",
+    "doi": "10.1016/j.jhep.2023.11.030",
+    "pmcid": "PMC10923008",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10923008/",
+    "source_version": "PMC作者稿（可能与期刊最终排版有差异）",
+    "source_xml": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\fulltext\\N083.xml",
+    "source_sha256": "226f9e772a2cb561f97f784d874a4cc5a9a8ac874fa5bf25288fde0e31caf785",
+    "blocks_path": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\reading\\N083.blocks.json",
+    "block_count": 68,
+    "paragraph_ids": [
+      "B0002",
+      "B0005",
+      "B0007",
+      "B0008",
+      "B0010",
+      "B0011",
+      "B0013",
+      "B0016",
+      "B0017",
+      "B0019",
+      "B0020",
+      "B0022",
+      "B0023",
+      "B0024",
+      "B0025",
+      "B0028",
+      "B0029",
+      "B0031",
+      "B0032",
+      "B0034",
+      "B0035",
+      "B0036",
+      "B0037",
+      "B0038",
+      "B0040",
+      "B0042",
+      "B0043",
+      "B0046",
+      "B0048",
+      "B0050",
+      "B0051",
+      "B0052",
+      "B0053",
+      "B0055",
+      "B0056",
+      "B0057",
+      "B0059",
+      "B0061"
+    ],
+    "status": "main_text_directly_reread_and_analysed",
+    "read_ranges": [
+      "B0001-B0068"
+    ],
+    "in_active_40": true,
+    "completed_utc": "2026-11-10T11:31:42.901373+00:00"
+  },
+  "paragraph_rows": [
+    {
+      "blocks": [
+        "B0002"
+      ],
+      "analysis": "提出替代还是互补的问题，先说明早诊和治疗分层缺口。"
+    },
+    {
+      "blocks": [
+        "B0005"
+      ],
+      "analysis": "治疗增加而诊断与分层仍不足，形成分子数据需求。"
+    },
+    {
+      "blocks": [
+        "B0007"
+      ],
+      "analysis": "精准医学愿景较宽，检测能力与改善患者结局之间多次跳步。"
+    },
+    {
+      "blocks": [
+        "B0008"
+      ],
+      "analysis": "组织稀少引出血液取样，之后回到两者的具体角色。"
+    },
+    {
+      "blocks": [
+        "B0010"
+      ],
+      "analysis": "分子异质性及Wnt免疫关联未被后续试验确认，保留不一致。"
+    },
+    {
+      "blocks": [
+        "B0011"
+      ],
+      "analysis": "候选靶点与组织形态相接，但可检测不等于已有匹配治疗。"
+    },
+    {
+      "blocks": [
+        "B0013"
+      ],
+      "analysis": "分期治疗建立临床背景，药物靶点和现状需另核。"
+    },
+    {
+      "blocks": [
+        "B0016"
+      ],
+      "analysis": "监测不只技术灵敏度，也受可及和依从性限制。"
+    },
+    {
+      "blocks": [
+        "B0017"
+      ],
+      "analysis": "影像的诊断、分期和反应任务与筛查不同。"
+    },
+    {
+      "blocks": [
+        "B0019"
+      ],
+      "analysis": "组织取样按不确定结节、鉴别及背景肝病指定用途。"
+    },
+    {
+      "blocks": [
+        "B0020"
+      ],
+      "analysis": "取样偏倚与程序风险，作者经验不能替代可比风险数据。"
+    },
+    {
+      "blocks": [
+        "B0022"
+      ],
+      "analysis": "其他癌种的靶向成功提供动机，不能直接证明HCC分层获益。"
+    },
+    {
+      "blocks": [
+        "B0023"
+      ],
+      "analysis": "AFP选药例外、候选突变及在研标志分开，状态不宜混为已用。"
+    },
+    {
+      "blocks": [
+        "B0024"
+      ],
+      "analysis": "PD-L1、TMB/MSI和签名三类证据，检测及试验设计改变解释。"
+    },
+    {
+      "blocks": [
+        "B0025"
+      ],
+      "analysis": "标本库连接发现与验证，早期切除样本代表性影响晚期迁移。"
+    },
+    {
+      "blocks": [
+        "B0028"
+      ],
+      "analysis": "连续取样和肿瘤混合信号为液体方法的特征。"
+    },
+    {
+      "blocks": [
+        "B0029"
+      ],
+      "analysis": "AFP既有位置、联合面板与非肿瘤来源干扰，引入新分析物。"
+    },
+    {
+      "blocks": [
+        "B0031"
+      ],
+      "analysis": "CTC来源与负荷影响检测，预后和治疗响应资料任务不同。"
+    },
+    {
+      "blocks": [
+        "B0032"
+      ],
+      "analysis": "CTC异质性提示应比较哪些亚群有增量信息。"
+    },
+    {
+      "blocks": [
+        "B0034"
+      ],
+      "analysis": "cfDNA与ctDNA定义及突变/甲基化，ctDNA应按来源而非固定长度理解。"
+    },
+    {
+      "blocks": [
+        "B0035"
+      ],
+      "analysis": "早期主干事件提供候选信号，仍未等同精准治疗已成熟。"
+    },
+    {
+      "blocks": [
+        "B0036"
+      ],
+      "analysis": "甲基化组织特异性及多种策略，比较需相同对照条件。"
+    },
+    {
+      "blocks": [
+        "B0037"
+      ],
+      "analysis": "片段组到多信号整合，前瞻人群与病例对照设计不可只按AUC排序。"
+    },
+    {
+      "blocks": [
+        "B0038"
+      ],
+      "analysis": "低负荷检测困难，不能据此自动推出MRD检测容易。"
+    },
+    {
+      "blocks": [
+        "B0040"
+      ],
+      "analysis": "ncRNA的生物学、检测及标准化，目录较多需回到临床任务。"
+    },
+    {
+      "blocks": [
+        "B0042"
+      ],
+      "analysis": "EV来源与货物支持候选分析物，预测与诊断分别报告。"
+    },
+    {
+      "blocks": [
+        "B0043"
+      ],
+      "analysis": "肿瘤来源、纯度和分离是具体测量问题。"
+    },
+    {
+      "blocks": [
+        "B0046"
+      ],
+      "analysis": "转多分析物平台，但突破性指定与批准的称谓混用。"
+    },
+    {
+      "blocks": [
+        "B0048"
+      ],
+      "analysis": "联合增加灵敏度同时改变特异度，不能概括全面优于单项。"
+    },
+    {
+      "blocks": [
+        "B0050"
+      ],
+      "analysis": "平台组成迭代和前瞻验证衔接，面板不同不能视为同一固定检测。"
+    },
+    {
+      "blocks": [
+        "B0051"
+      ],
+      "analysis": "HelioLiver总体与早期性能分开，人群和对照具体。"
+    },
+    {
+      "blocks": [
+        "B0052"
+      ],
+      "analysis": "HCCscreen指定、开发队列与实施规模，规模不代替临床获益。"
+    },
+    {
+      "blocks": [
+        "B0053"
+      ],
+      "analysis": "同一检测随肝病病因特异度明显不同，比泛化限制更有解释力。"
+    },
+    {
+      "blocks": [
+        "B0055"
+      ],
+      "analysis": "其他癌种的伴随诊断展示实施路径，适应证不可外推HCC。"
+    },
+    {
+      "blocks": [
+        "B0056"
+      ],
+      "analysis": "小样本HCC可操作变异、实际用药人数及单例分子响应分开。"
+    },
+    {
+      "blocks": [
+        "B0057"
+      ],
+      "analysis": "多癌检测和分子分型平台混列，产品任务需核查。"
+    },
+    {
+      "blocks": [
+        "B0059"
+      ],
+      "analysis": "有效性、评分和标准化三类问题，算法复杂化不自动解决可解释性。"
+    },
+    {
+      "blocks": [
+        "B0061"
+      ],
+      "analysis": "按四个临床任务回答互补，但多处把未来获益写得过于确定。"
+    }
+  ],
+  "paragraph_coverage": "38/38",
+  "main_text_direct_reread": true,
+  "available_figure_caption_text_read": true,
+  "visual_figures_reviewed": false,
+  "table_scope": "2张长表及1个框已读",
+  "supplementary_files_read": [],
+  "note": "Coverage is a record consistency check, not an independent quality score.",
+  "visual_media_counts": {
+    "main_figures": 0,
+    "graphical_abstracts": 0,
+    "image_tables": 0
+  },
+  "supplementary_scope": "补充材料未取得"
+}

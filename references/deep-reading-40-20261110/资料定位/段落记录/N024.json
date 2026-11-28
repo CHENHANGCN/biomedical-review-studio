@@ -1,0 +1,318 @@
+{
+  "source": {
+    "study_id": "N024",
+    "title": "Opportunities for machine learning and artificial intelligence in physiologically-based pharmacokinetic (PBPK) modeling.",
+    "journal": "Advanced Drug Delivery Reviews",
+    "doi": "10.1016/j.addr.2025.115716",
+    "pmcid": "PMC12573771",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12573771/",
+    "source_version": "PMC作者稿（可能与期刊最终排版有差异）",
+    "source_xml": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\fulltext\\N024.xml",
+    "source_sha256": "848f19aab5897611d6a0f2aeb7e29b322fdcbd85007c430a80f82ebdbc0497aa",
+    "blocks_path": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\reading\\N024.blocks.json",
+    "block_count": 62,
+    "paragraph_ids": [
+      "B0001",
+      "B0003",
+      "B0004",
+      "B0005",
+      "B0006",
+      "B0008",
+      "B0010",
+      "B0012",
+      "B0014",
+      "B0015",
+      "B0017",
+      "B0018",
+      "B0020",
+      "B0022",
+      "B0024",
+      "B0025",
+      "B0027",
+      "B0028",
+      "B0029",
+      "B0031",
+      "B0032",
+      "B0034",
+      "B0035",
+      "B0036",
+      "B0038",
+      "B0039",
+      "B0041",
+      "B0042",
+      "B0044",
+      "B0045",
+      "B0046",
+      "B0047",
+      "B0048",
+      "B0049",
+      "B0050",
+      "B0051",
+      "B0052",
+      "B0054",
+      "B0055",
+      "B0056"
+    ],
+    "status": "main_text_directly_reread_and_analysed",
+    "read_ranges": [
+      "B0001-B0062"
+    ],
+    "in_active_40": true,
+    "completed_utc": "2026-11-10T10:39:28.174453+00:00"
+  },
+  "paragraph_rows": [
+    {
+      "blocks": [
+        "B0001"
+      ],
+      "analysis": "摘要以复杂机制和未知参数的张力引出AI/ML的候选用途。"
+    },
+    {
+      "blocks": [
+        "B0003"
+      ],
+      "analysis": "定义PBPK的输入、器官分室与时间浓度输出，再说明连接PD所需的额外知识。"
+    },
+    {
+      "blocks": [
+        "B0004"
+      ],
+      "analysis": "扩展药物类型和人群，强调不同运输限制带来不同模型要求。"
+    },
+    {
+      "blocks": [
+        "B0005"
+      ],
+      "analysis": "将减少实验与早期筛选需求接入，作者对PBPK的领先定位属于判断。"
+    },
+    {
+      "blocks": [
+        "B0006"
+      ],
+      "analysis": "更多生理细节带来更大参数空间，为下章困难作总起。"
+    },
+    {
+      "blocks": [
+        "B0008"
+      ],
+      "analysis": "困难章导航句，信息少，可在精简版与下一段合并。"
+    },
+    {
+      "blocks": [
+        "B0010"
+      ],
+      "analysis": "参数不可直接测、跨种属不稳与QSAR资料依赖构成第一类限制。"
+    },
+    {
+      "blocks": [
+        "B0012"
+      ],
+      "analysis": "用IgG单器官内过程展示未知参数怎样累积，再扩到全身分室。"
+    },
+    {
+      "blocks": [
+        "B0014"
+      ],
+      "analysis": "纳米载体增加摄取、释放及游离药跟踪，说明不能直接换药名复用模型。"
+    },
+    {
+      "blocks": [
+        "B0015"
+      ],
+      "analysis": "联合用药增加药物特异参数及相互作用，扩大复杂性。"
+    },
+    {
+      "blocks": [
+        "B0017"
+      ],
+      "analysis": "组织时间浓度的采样、成本和跨实验室差异限制建模及验证。"
+    },
+    {
+      "blocks": [
+        "B0018"
+      ],
+      "analysis": "特殊人群及替代给药途径提出外推缺口，模型潜力与可验证性同时存在。"
+    },
+    {
+      "blocks": [
+        "B0020"
+      ],
+      "analysis": "由参数缺失转到候选结构与参数联合比较，形成方法章的任务。"
+    },
+    {
+      "blocks": [
+        "B0022"
+      ],
+      "analysis": "方法章过渡句，不承担独立科学结论。"
+    },
+    {
+      "blocks": [
+        "B0024"
+      ],
+      "analysis": "用两个参数区间解释LHS采样，教学例子清楚，但采样与优化目标应区分。"
+    },
+    {
+      "blocks": [
+        "B0025"
+      ],
+      "analysis": "将采样接到敏感度和迭代搜索，回答怎样缩小未知范围。"
+    },
+    {
+      "blocks": [
+        "B0027"
+      ],
+      "analysis": "区分MC、MCMC及其他采样用途，注意参数分布与个体变异各有含义。"
+    },
+    {
+      "blocks": [
+        "B0028"
+      ],
+      "analysis": "解释从参数采样转向模型结构学习，不能由最佳拟合直接断定真实机制。"
+    },
+    {
+      "blocks": [
+        "B0029"
+      ],
+      "analysis": "候选模型差别可提出下一轮采样任务，形成模型—实验反馈。"
+    },
+    {
+      "blocks": [
+        "B0031"
+      ],
+      "analysis": "集成以预测为目标处理多个候选，不需要各单模型都是真实机制。"
+    },
+    {
+      "blocks": [
+        "B0032"
+      ],
+      "analysis": "用不同领域和药物案例支持集成潜力，最强预测及高确定性的概括偏宽。"
+    },
+    {
+      "blocks": [
+        "B0034"
+      ],
+      "analysis": "列迭代算法与过拟合处理，并首次明确独立数据验证；算法并非同一种流程。"
+    },
+    {
+      "blocks": [
+        "B0035"
+      ],
+      "analysis": "最小PBPK对应更窄的输出目标，说明简化应服从任务。"
+    },
+    {
+      "blocks": [
+        "B0036"
+      ],
+      "analysis": "区分预测用途和机制启发，但“验证难获数据”的措辞可能造成循环确认印象。"
+    },
+    {
+      "blocks": [
+        "B0038"
+      ],
+      "analysis": "神经网络教学介绍及稀疏时间曲线应用，类脑比喻较多。"
+    },
+    {
+      "blocks": [
+        "B0039"
+      ],
+      "analysis": "LLM转入文本整理与候选机制，任务已不同于直接预测药物浓度。"
+    },
+    {
+      "blocks": [
+        "B0041"
+      ],
+      "analysis": "混合模型组合已知机制与待学习过程，给后面实例以位置。"
+    },
+    {
+      "blocks": [
+        "B0042"
+      ],
+      "analysis": "引入应用章，内容与前章衔接明确但略重复。"
+    },
+    {
+      "blocks": [
+        "B0044"
+      ],
+      "analysis": "回到IgG及人群变异，展示参数学习怎样改变机制关注点。"
+    },
+    {
+      "blocks": [
+        "B0045"
+      ],
+      "analysis": "抗PEG抗体与组织滞留模型相接，细胞来源解释被明确称为最可行解释而非直接观察。"
+    },
+    {
+      "blocks": [
+        "B0046"
+      ],
+      "analysis": "40种药物的AUC比较给出改善幅度，同时暴露剩余误差与资料依赖。"
+    },
+    {
+      "blocks": [
+        "B0047"
+      ],
+      "analysis": "组织分配和人体Vss预测接到适用范围，大分子效果较差提供具体边界。"
+    },
+    {
+      "blocks": [
+        "B0048"
+      ],
+      "analysis": "清除路径变化和训练资料覆盖解释预测差别，再扩展到其他工具。"
+    },
+    {
+      "blocks": [
+        "B0049"
+      ],
+      "analysis": "ML模仿PBPK后两者仍可同时偏离实验，直接区分模型一致性与真实准确性。"
+    },
+    {
+      "blocks": [
+        "B0050"
+      ],
+      "analysis": "NLP与人工整理比较，说明文本获取在建模链中的用途。"
+    },
+    {
+      "blocks": [
+        "B0051"
+      ],
+      "analysis": "纳米药数据库提供预测入口，制造和稳定性缺乏记录会限制迁移。"
+    },
+    {
+      "blocks": [
+        "B0052"
+      ],
+      "analysis": "多类案例显示应用范围，但不同数据、指标和验证方式难以直接并列排名。"
+    },
+    {
+      "blocks": [
+        "B0054"
+      ],
+      "analysis": "回到早期候选选择及资源节约，结尾的必然趋势语气强于所列应用证据。"
+    },
+    {
+      "blocks": [
+        "B0055"
+      ],
+      "analysis": "汇总参数估计、模型学习及资料获取三个方向，并提出迭代模型替代部分实验的愿景。"
+    },
+    {
+      "blocks": [
+        "B0056"
+      ],
+      "analysis": "将用途扩到早期设计、取样和PD，监管应用仍保留准确性条件。"
+    }
+  ],
+  "paragraph_coverage": "40/40",
+  "main_text_direct_reread": true,
+  "available_figure_caption_text_read": true,
+  "visual_figures_reviewed": false,
+  "table_scope": "无主文表",
+  "supplementary_files_read": [],
+  "note": "Coverage is a record consistency check, not an independent quality score.",
+  "visual_media_counts": {
+    "main_figures": 0,
+    "graphical_abstracts": 0,
+    "image_tables": 0
+  },
+  "supplementary_scope": "未逐一独立审查附件；不作附件全部已读声明"
+}

@@ -1,0 +1,347 @@
+{
+  "source": {
+    "study_id": "N015",
+    "title": "Mitochondrial membrane lipids in the regulation of bioenergetic flux.",
+    "journal": "Cell Metabolism",
+    "doi": "10.1016/j.cmet.2024.07.024",
+    "pmcid": "PMC11374467",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11374467/",
+    "source_version": "PMC作者稿（可能与期刊最终排版有差异）",
+    "source_xml": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\fulltext\\N015.xml",
+    "source_sha256": "6f7c429f41547fddb58d69357d9fb49d4d5f13fa6fae1e01bb1694519605de9b",
+    "blocks_path": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\reading\\N015.blocks.json",
+    "block_count": 76,
+    "paragraph_ids": [
+      "B0002",
+      "B0004",
+      "B0005",
+      "B0007",
+      "B0009",
+      "B0011",
+      "B0013",
+      "B0014",
+      "B0016",
+      "B0018",
+      "B0020",
+      "B0022",
+      "B0023",
+      "B0024",
+      "B0026",
+      "B0027",
+      "B0028",
+      "B0030",
+      "B0032",
+      "B0034",
+      "B0036",
+      "B0037",
+      "B0038",
+      "B0040",
+      "B0042",
+      "B0044",
+      "B0046",
+      "B0048",
+      "B0050",
+      "B0052",
+      "B0054",
+      "B0055",
+      "B0057",
+      "B0058",
+      "B0060",
+      "B0061",
+      "B0062",
+      "B0064",
+      "B0065",
+      "B0066",
+      "B0067",
+      "B0069",
+      "B0070"
+    ],
+    "status": "main_text_directly_reread_and_analysed",
+    "read_ranges": [
+      "B0001-B0076"
+    ],
+    "in_active_40": true,
+    "completed_utc": "2026-11-10T10:34:53.890925+00:00"
+  },
+  "paragraph_rows": [
+    {
+      "blocks": [
+        "B0002"
+      ],
+      "analysis": "摘要提出膜脂通过蛋白相互作用、膜性质和嵴结构调节OXPHOS。"
+    },
+    {
+      "blocks": [
+        "B0004"
+      ],
+      "analysis": "交代供需平衡和基本能量转换，给后面的输入、输出和泄漏作背景。"
+    },
+    {
+      "blocks": [
+        "B0005"
+      ],
+      "analysis": "将范围限定在内膜脂质与OXPHOS，其他膜依赖功能只作边界提示。"
+    },
+    {
+      "blocks": [
+        "B0007"
+      ],
+      "analysis": "区分内外膜组成、空间和蛋白定位，建立全文位置坐标。"
+    },
+    {
+      "blocks": [
+        "B0009"
+      ],
+      "analysis": "PC的圆柱形结构连接双层形成及蛋白组装，而非只报含量。"
+    },
+    {
+      "blocks": [
+        "B0011"
+      ],
+      "analysis": "PE较小头基形成锥形，提出曲率与复合体结合两个后续作用入口。"
+    },
+    {
+      "blocks": [
+        "B0013"
+      ],
+      "analysis": "CL位置、四脂肪链和主要分子种类为重塑与疾病章作准备。"
+    },
+    {
+      "blocks": [
+        "B0014"
+      ],
+      "analysis": "CL的曲率、蛋白和超复合体关系预告后面的功能讨论。"
+    },
+    {
+      "blocks": [
+        "B0016"
+      ],
+      "analysis": "PI虽含量小，却可能影响形态与清除，避免丰度直接等于重要性。"
+    },
+    {
+      "blocks": [
+        "B0018"
+      ],
+      "analysis": "小量脂质中的PS作为PE前体，把组成章自然接到合成章。"
+    },
+    {
+      "blocks": [
+        "B0020"
+      ],
+      "analysis": "区分线粒体内合成与从ER输入，说明组成并非被动复制其他膜。"
+    },
+    {
+      "blocks": [
+        "B0022"
+      ],
+      "analysis": "PC几条生成路线后都面对线粒体输入任务。"
+    },
+    {
+      "blocks": [
+        "B0023"
+      ],
+      "analysis": "ER来源PE不能直接补足，转由PS输入及PSD转换，敲除结果提供功能支持。"
+    },
+    {
+      "blocks": [
+        "B0024"
+      ],
+      "analysis": "CL合成与重塑串联，人鼠缺陷连接疾病表现，并保留代谢方向不同的例子。"
+    },
+    {
+      "blocks": [
+        "B0026"
+      ],
+      "analysis": "ER接触位点和转运蛋白解释脂质如何到达外膜。"
+    },
+    {
+      "blocks": [
+        "B0027"
+      ],
+      "analysis": "再问如何到达内膜，介绍MICOS和StarD7；膜间隙障碍用语须谨慎。"
+    },
+    {
+      "blocks": [
+        "B0028"
+      ],
+      "analysis": "PA、PS的选择性运输接回CL、PE合成，并补充CL反向运输。"
+    },
+    {
+      "blocks": [
+        "B0030"
+      ],
+      "analysis": "遗传条件总览，提醒后面的疾病与具体酶相关。"
+    },
+    {
+      "blocks": [
+        "B0032"
+      ],
+      "analysis": "Barth综合征的分子种类变化、结构和表型连接，治疗例子仍是动物探索。"
+    },
+    {
+      "blocks": [
+        "B0034"
+      ],
+      "analysis": "PISD患者细胞将低PE与呼吸、复合体和膜电位实测相接。"
+    },
+    {
+      "blocks": [
+        "B0036"
+      ],
+      "analysis": "STARD7突变虽关联疾病，但表达未改变，膜脂解释仍为推测。"
+    },
+    {
+      "blocks": [
+        "B0037"
+      ],
+      "analysis": "AGK全缺失与催化位点突变结果不同，提出非脂质催化作用的替代解释。"
+    },
+    {
+      "blocks": [
+        "B0038"
+      ],
+      "analysis": "PSS1功能增强与PS合成增多相接，同时说明多效性限制线粒体唯一归因。"
+    },
+    {
+      "blocks": [
+        "B0040"
+      ],
+      "analysis": "转入后天及生理情景；把运动与疾病同放此章，分类名称略显宽泛。"
+    },
+    {
+      "blocks": [
+        "B0042"
+      ],
+      "analysis": "运动/去负荷、PE和PSD变化与肌肉功能相接，提供可逆需求改变的例子。"
+    },
+    {
+      "blocks": [
+        "B0044"
+      ],
+      "analysis": "比较病程、肝特异与全身操作及氧化状态，解释MASLD结果不能只按CL升降汇总。"
+    },
+    {
+      "blocks": [
+        "B0046"
+      ],
+      "analysis": "全身操作影响离体胰岛素分泌，提出需用组织特异操作识别β细胞作用。"
+    },
+    {
+      "blocks": [
+        "B0048"
+      ],
+      "analysis": "突触与非突触线粒体、tau与αS相互作用细化神经退行性疾病中的位置条件。"
+    },
+    {
+      "blocks": [
+        "B0050"
+      ],
+      "analysis": "同一生物不同组织的CL种类与比例引出组织需求，而不是统一丰度规则。"
+    },
+    {
+      "blocks": [
+        "B0052"
+      ],
+      "analysis": "将前面的疾病现象转成三个机制层：直接结合、膜性质、嵴结构。"
+    },
+    {
+      "blocks": [
+        "B0054"
+      ],
+      "analysis": "解释OCR为何近似能量输入却不是ATP输出，建立后续研究比较的测量基础。"
+    },
+    {
+      "blocks": [
+        "B0055"
+      ],
+      "analysis": "比较肌肉、肝和棕色脂肪中的不同ATP结果，用组织任务提出解释。"
+    },
+    {
+      "blocks": [
+        "B0057"
+      ],
+      "analysis": "UCP1把能量用于热而非ATP，承接上一段的组织差别。"
+    },
+    {
+      "blocks": [
+        "B0058"
+      ],
+      "analysis": "CL缺失的产热和UCP1依赖呼吸分离，再对照PE，明确未闭合的机制环节。"
+    },
+    {
+      "blocks": [
+        "B0060"
+      ],
+      "analysis": "电子泄漏增加氧耗而不等价增加ATP，补充另一种读出分离。"
+    },
+    {
+      "blocks": [
+        "B0061"
+      ],
+      "analysis": "比较TAFAZZIN不同结果、过氧化氢清除未救援及组织差别，保留负结果。"
+    },
+    {
+      "blocks": [
+        "B0062"
+      ],
+      "analysis": "超复合体与电子效率的因果方向尚争论，再列CL和PE相关组装改变。"
+    },
+    {
+      "blocks": [
+        "B0064"
+      ],
+      "analysis": "从膜脂形状进入嵴空间分隔的可能作用。"
+    },
+    {
+      "blocks": [
+        "B0065"
+      ],
+      "analysis": "用嵴体积与局部状态建立空间模型，并将形态观察作为一致性支持。"
+    },
+    {
+      "blocks": [
+        "B0066"
+      ],
+      "analysis": "提出膜弹性—容积—电位反馈的风笛假说，作者模型身份必须保留。"
+    },
+    {
+      "blocks": [
+        "B0067"
+      ],
+      "analysis": "推演该模型对能量转换和泄漏的预期，指出需要实时成像检验。"
+    },
+    {
+      "blocks": [
+        "B0069"
+      ],
+      "analysis": "回收三类机制与组织差异，明确同样的脂质变化没有统一ATP表型。"
+    },
+    {
+      "blocks": [
+        "B0070"
+      ],
+      "analysis": "从尚缺的蛋白结合和亚细胞定位提出两项研究方向，方法服务具体问题。"
+    }
+  ],
+  "paragraph_coverage": "43/43",
+  "main_text_direct_reread": true,
+  "available_figure_caption_text_read": true,
+  "visual_figures_reviewed": true,
+  "table_scope": "1张表文字已读",
+  "supplementary_files_read": [],
+  "note": "Coverage is a record consistency check, not an independent quality score.",
+  "visual_figure_ids": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5"
+  ],
+  "visual_media_record": "records/N015_public_media.json",
+  "visual_media_counts": {
+    "main_figures": 5,
+    "graphical_abstracts": 0,
+    "image_tables": 0
+  },
+  "supplementary_scope": "未逐一独立审查附件；不作附件全部已读声明"
+}

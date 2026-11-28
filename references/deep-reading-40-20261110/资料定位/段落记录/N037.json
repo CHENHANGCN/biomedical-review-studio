@@ -1,0 +1,213 @@
+{
+  "source": {
+    "study_id": "N037",
+    "title": "Innate immune cells link dietary cues to normal and abnormal metabolic regulation.",
+    "journal": "Nature Immunology",
+    "doi": "10.1038/s41590-024-02037-y",
+    "pmcid": "PMC12040443",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12040443/",
+    "source_version": "PMC作者稿（可能与期刊最终排版有差异）",
+    "source_xml": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\fulltext\\N037.xml",
+    "source_sha256": "05e0dac9db7049db552be1ab7e55597f5e45d50c5870f526366bb41315a42320",
+    "blocks_path": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\reading\\N037.blocks.json",
+    "block_count": 34,
+    "paragraph_ids": [
+      "B0001",
+      "B0002",
+      "B0004",
+      "B0005",
+      "B0006",
+      "B0007",
+      "B0008",
+      "B0009",
+      "B0010",
+      "B0012",
+      "B0013",
+      "B0015",
+      "B0016",
+      "B0017",
+      "B0018",
+      "B0019",
+      "B0020",
+      "B0022",
+      "B0023",
+      "B0025",
+      "B0026",
+      "B0028",
+      "B0029",
+      "B0030",
+      "B0031"
+    ],
+    "status": "main_text_directly_reread_and_analysed",
+    "read_ranges": [
+      "B0001-B0034"
+    ],
+    "in_active_40": true,
+    "completed_utc": "2026-11-10T10:48:38.004725+00:00"
+  },
+  "paragraph_rows": [
+    {
+      "blocks": [
+        "B0001"
+      ],
+      "analysis": "摘要将免疫感知与跨器官代谢调节相接，提出细胞交叉作用的承诺。"
+    },
+    {
+      "blocks": [
+        "B0002"
+      ],
+      "analysis": "引言交代多器官背景、饮食模型及选择细胞类型的理由，信息负担较重。"
+    },
+    {
+      "blocks": [
+        "B0004"
+      ],
+      "analysis": "巨噬细胞来源和研究史铺垫，M1/M2语言之后将被新亚群修正。"
+    },
+    {
+      "blocks": [
+        "B0005"
+      ],
+      "analysis": "微生物代谢物、β葡聚糖、短期HFD和果糖展示不同饮食入口及不同终点。"
+    },
+    {
+      "blocks": [
+        "B0006"
+      ],
+      "analysis": "LAM的标记、位置、可能来源和减重后持续现象挑战简单数量—体重关系。"
+    },
+    {
+      "blocks": [
+        "B0007"
+      ],
+      "analysis": "遗传模型与禁食结果使脂肪LAM既可能保护也参与炎症和清除。"
+    },
+    {
+      "blocks": [
+        "B0008"
+      ],
+      "analysis": "肝LAM、Kupffer细胞更替与HSC网络突出促纤维化，段末作较强整体判断。"
+    },
+    {
+      "blocks": [
+        "B0009"
+      ],
+      "analysis": "受体完整/可溶形式、清除和干预资料又支持保护，未充分整合上一段的相反结论。"
+    },
+    {
+      "blocks": [
+        "B0010"
+      ],
+      "analysis": "扩展动脉、心脏和脑中的LAM样状态，覆盖面增加而主线稍分散。"
+    },
+    {
+      "blocks": [
+        "B0012"
+      ],
+      "analysis": "中性粒营养需求、激活和脂肪浸润说明饮食既维持细胞也能诱发炎症。"
+    },
+    {
+      "blocks": [
+        "B0013"
+      ],
+      "analysis": "MASH中的NET、去除实验与疾病阶段相接，晚期作用仍缺资料。"
+    },
+    {
+      "blocks": [
+        "B0015"
+      ],
+      "analysis": "先天及先天样淋巴细胞分类总览，作为后续分节入口。"
+    },
+    {
+      "blocks": [
+        "B0016"
+      ],
+      "analysis": "NK/ILC1在肝、脂肪和肠道的作用并不一致，同一炎症方向不能预测统一代谢结局。"
+    },
+    {
+      "blocks": [
+        "B0017"
+      ],
+      "analysis": "ILC2的IL-13既影响糖异生也影响纤维化，饮食、组织和感染情景多重交织。"
+    },
+    {
+      "blocks": [
+        "B0018"
+      ],
+      "analysis": "肝与肠ILC3可能作用相反，整体敲除难定位到具体器官。"
+    },
+    {
+      "blocks": [
+        "B0019"
+      ],
+      "analysis": "进食神经、禁食、HFD和IL-22受体作用位置提供肠屏障—代谢联系，同时列出未解释差异。"
+    },
+    {
+      "blocks": [
+        "B0020"
+      ],
+      "analysis": "ILC3在炎症中可能不利，维生素和SCFA依赖随受体、部位和菌群改变。"
+    },
+    {
+      "blocks": [
+        "B0022"
+      ],
+      "analysis": "NKT在酒精和不同代谢饮食模型中呈不同作用，数量、活化与结局混列。"
+    },
+    {
+      "blocks": [
+        "B0023"
+      ],
+      "analysis": "进一步列干预，再明确饮食、缺失细胞范围和病程阶段三条比较轴。"
+    },
+    {
+      "blocks": [
+        "B0025"
+      ],
+      "analysis": "MAIT数量与功能、循环与组织、性别及模型差别决定对炎症和纤维化的解释。"
+    },
+    {
+      "blocks": [
+        "B0026"
+      ],
+      "analysis": "γδ细胞在不同饮食与持续时间中作用不同，但末句仍笼统归因饮食和饲养条件。"
+    },
+    {
+      "blocks": [
+        "B0028"
+      ],
+      "analysis": "结论提出免疫营养感知的整合观点，进化用途仍是作者假说。"
+    },
+    {
+      "blocks": [
+        "B0029"
+      ],
+      "analysis": "集中回收髓系和淋巴细胞之间的双向调节，为分散细胞章建立联系。"
+    },
+    {
+      "blocks": [
+        "B0030"
+      ],
+      "analysis": "把LAM来源/状态、标记功能和中性粒阶段缺口转为未来问题。"
+    },
+    {
+      "blocks": [
+        "B0031"
+      ],
+      "analysis": "肠道ILC3、神经、耐受与可塑性组成跨细胞研究方向，并提出人体检验需要。"
+    }
+  ],
+  "paragraph_coverage": "25/25",
+  "main_text_direct_reread": true,
+  "available_figure_caption_text_read": true,
+  "visual_figures_reviewed": false,
+  "table_scope": "1张表文字已读",
+  "supplementary_files_read": [],
+  "note": "Coverage is a record consistency check, not an independent quality score.",
+  "visual_media_counts": {
+    "main_figures": 0,
+    "graphical_abstracts": 0,
+    "image_tables": 0
+  },
+  "supplementary_scope": "未逐一独立审查附件；不作附件全部已读声明"
+}

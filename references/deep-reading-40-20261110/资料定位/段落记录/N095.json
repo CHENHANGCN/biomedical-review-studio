@@ -1,0 +1,333 @@
+{
+  "source": {
+    "study_id": "N095",
+    "title": "Air pollution exposure and cardiometabolic risk.",
+    "journal": "The Lancet Diabetes & Endocrinology",
+    "doi": "10.1016/s2213-8587(23)00361-3",
+    "pmcid": "PMC11264310",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11264310/",
+    "source_version": "PMC作者稿（可能与期刊最终排版有差异）",
+    "source_xml": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\fulltext\\N095.xml",
+    "source_sha256": "57667e3fb8c9b9b155ce313f02abf03a84568875f32d7b6be15f3f7f5d5c1e38",
+    "blocks_path": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\reading\\N095.blocks.json",
+    "block_count": 79,
+    "paragraph_ids": [
+      "B0001",
+      "B0003",
+      "B0005",
+      "B0007",
+      "B0008",
+      "B0010",
+      "B0012",
+      "B0015",
+      "B0017",
+      "B0019",
+      "B0021",
+      "B0023",
+      "B0025",
+      "B0027",
+      "B0028",
+      "B0030",
+      "B0032",
+      "B0034",
+      "B0035",
+      "B0037",
+      "B0039",
+      "B0040",
+      "B0041",
+      "B0042",
+      "B0044",
+      "B0046",
+      "B0048",
+      "B0050",
+      "B0052",
+      "B0054",
+      "B0056",
+      "B0058",
+      "B0059",
+      "B0060",
+      "B0061",
+      "B0063",
+      "B0065",
+      "B0066",
+      "B0067",
+      "B0068",
+      "B0070",
+      "B0072"
+    ],
+    "status": "main_text_directly_reread_and_analysed",
+    "read_ranges": [
+      "B0001-B0079"
+    ],
+    "in_active_40": true,
+    "completed_utc": "2026-11-10T11:43:08.263941+00:00"
+  },
+  "paragraph_rows": [
+    {
+      "blocks": [
+        "B0001"
+      ],
+      "analysis": "摘要把全球负担、易感对象、机制与干预放进同一问题；病例归因比例需与正文死亡/DALY分母区分。"
+    },
+    {
+      "blocks": [
+        "B0003"
+      ],
+      "analysis": "能量平衡背景转向空气污染，限定以2型糖尿病为主，并交代动物暴露方式。"
+    },
+    {
+      "blocks": [
+        "B0005"
+      ],
+      "analysis": "表型异质性引出环境暴露，给后文暴露组概念的入口。"
+    },
+    {
+      "blocks": [
+        "B0007"
+      ],
+      "analysis": "定义污染颗粒与负担，粒径分组与常规累积定义需核，不照抄为指南。"
+    },
+    {
+      "blocks": [
+        "B0008"
+      ],
+      "analysis": "从总质量转化学成分、共暴露和空间变异，解释单一污染物归因的难点。"
+    },
+    {
+      "blocks": [
+        "B0010"
+      ],
+      "analysis": "空间分布与不平等提出易感性问题，所引标准和负担有具体年代。"
+    },
+    {
+      "blocks": [
+        "B0012"
+      ],
+      "analysis": "队列剂量反应与模型负担连接；曲线低浓度更陡，不按全程线性解释。"
+    },
+    {
+      "blocks": [
+        "B0015"
+      ],
+      "analysis": "急性胰岛素抵抗与慢性发病分开，避免把不同时间尺度当相同结局。"
+    },
+    {
+      "blocks": [
+        "B0017"
+      ],
+      "analysis": "汇总发病关联，暴露增量和晚识别偏差不能省略或假定偏差必向低估。"
+    },
+    {
+      "blocks": [
+        "B0019"
+      ],
+      "analysis": "肥胖、BMI与暴露水平比较，研究间浓度差异不是临床阈值的证明。"
+    },
+    {
+      "blocks": [
+        "B0021"
+      ],
+      "analysis": "死亡终点与不同污染物估计并列，NO2区间跨1的结果不归为确定阳性。"
+    },
+    {
+      "blocks": [
+        "B0023"
+      ],
+      "analysis": "暴露更高与单位暴露下更易感是两个解释，标准单位有内部问题。"
+    },
+    {
+      "blocks": [
+        "B0025"
+      ],
+      "analysis": "将既有糖尿病作为风险修饰条件，保留研究间不一致。"
+    },
+    {
+      "blocks": [
+        "B0027"
+      ],
+      "analysis": "肾病部分中糖尿病仅解释部分关联，另有社会环境共变。"
+    },
+    {
+      "blocks": [
+        "B0028"
+      ],
+      "analysis": "视网膜病变证据较少，交代样本及效应度量。"
+    },
+    {
+      "blocks": [
+        "B0030"
+      ],
+      "analysis": "脂肪性肝病横断面住院数据扩展器官，但不转写为普通人群发病风险。"
+    },
+    {
+      "blocks": [
+        "B0032"
+      ],
+      "analysis": "妊娠不同窗口和既往妊娠糖尿病分层，时间窗口成为比较轴。"
+    },
+    {
+      "blocks": [
+        "B0034"
+      ],
+      "analysis": "给出起始、系统传递、靶器官的因果候选框架，为后续分节导航。"
+    },
+    {
+      "blocks": [
+        "B0035"
+      ],
+      "analysis": "框架并非互斥路径，时间和组分影响反应；可与框架说明合并。"
+    },
+    {
+      "blocks": [
+        "B0037"
+      ],
+      "analysis": "肺部氧化反应与循环标志物建立第一环，标志物和介质角色仍不同。"
+    },
+    {
+      "blocks": [
+        "B0039"
+      ],
+      "analysis": "动物肺部干预、循环代谢物、器官炎症与人体过滤试验串联传递环节。"
+    },
+    {
+      "blocks": [
+        "B0040"
+      ],
+      "analysis": "受体感知转向人体炎症指标，过滤结果不一致需要具体比较。"
+    },
+    {
+      "blocks": [
+        "B0041"
+      ],
+      "analysis": "细胞募集及受体敲除解释免疫细胞作用；M1–M2开头与结尾方向应读全。"
+    },
+    {
+      "blocks": [
+        "B0042"
+      ],
+      "analysis": "自主神经通路跨人体与动物，直接神经活动与HRV、血压代理读数分开。"
+    },
+    {
+      "blocks": [
+        "B0044"
+      ],
+      "analysis": "血管屏障将肺外传递连到胰岛素靶器官，多个下游仍是候选链。"
+    },
+    {
+      "blocks": [
+        "B0046"
+      ],
+      "analysis": "遗传与饮食模型中的炎症和胰岛素抵抗，接回CCR2与氧化应激。"
+    },
+    {
+      "blocks": [
+        "B0048"
+      ],
+      "analysis": "ER应激、脂滴与脂代谢基因同时改变，不能仅由共变确定先后。"
+    },
+    {
+      "blocks": [
+        "B0050"
+      ],
+      "analysis": "耗氧、产热与棕脂UCP1相接，功能读数使机制不止于表达。"
+    },
+    {
+      "blocks": [
+        "B0052"
+      ],
+      "analysis": "中枢炎症和激素信号补充能量平衡，动物激素与人体队列分别报告。"
+    },
+    {
+      "blocks": [
+        "B0054"
+      ],
+      "analysis": "相似代谢表型可由不同转录和表观路径产生，比较本身修正机制解释。"
+    },
+    {
+      "blocks": [
+        "B0056"
+      ],
+      "analysis": "撤除暴露后染色质与转录变化逆转，把可逆性连接到干预。"
+    },
+    {
+      "blocks": [
+        "B0058"
+      ],
+      "analysis": "从机制转到源头治理与不平等，气候协同和短期反向效应并存。"
+    },
+    {
+      "blocks": [
+        "B0059"
+      ],
+      "analysis": "出行、饮食、建筑共同改变暴露与生活方式，是多路径组合干预。"
+    },
+    {
+      "blocks": [
+        "B0060"
+      ],
+      "analysis": "个体过滤干预有短期血压和炎症读数，未被写成长期糖尿病预防试验证据。"
+    },
+    {
+      "blocks": [
+        "B0061"
+      ],
+      "analysis": "医疗机构由照护者转为排放主体，扩展干预责任层级。"
+    },
+    {
+      "blocks": [
+        "B0063"
+      ],
+      "analysis": "运动收益与吸入暴露形成净效应问题，健康人模型不直接回答高危患者问题。"
+    },
+    {
+      "blocks": [
+        "B0065"
+      ],
+      "analysis": "单一污染下降可被其他环境变化抵消，回到多暴露背景。"
+    },
+    {
+      "blocks": [
+        "B0066"
+      ],
+      "analysis": "城市供给系统和经济外部性解释治理，预测年份及模型结果需保留。"
+    },
+    {
+      "blocks": [
+        "B0067"
+      ],
+      "analysis": "全球目标转到地方与行业执行，说明实施层级。"
+    },
+    {
+      "blocks": [
+        "B0068"
+      ],
+      "analysis": "个体设备与多组学扩展测量，回扣引言暴露组；预测改进仍需验证。"
+    },
+    {
+      "blocks": [
+        "B0070"
+      ],
+      "analysis": "组分、干预硬结局和共暴露提出研究任务，末句基因组类比是倡议。"
+    },
+    {
+      "blocks": [
+        "B0072"
+      ],
+      "analysis": "回答主问题并概括三类行动，简洁但与前面两个结尾段略重复。"
+    }
+  ],
+  "paragraph_coverage": "42/42",
+  "main_text_direct_reread": true,
+  "available_figure_caption_text_read": true,
+  "visual_figures_reviewed": true,
+  "table_scope": "无主文表；检索说明框已读",
+  "supplementary_files_read": [],
+  "note": "Coverage is a record consistency check, not an independent quality score.",
+  "visual_media_counts": {
+    "main_figures": 4,
+    "graphical_abstracts": 0,
+    "image_tables": 0
+  },
+  "supplementary_scope": "补充材料未取得",
+  "visual_scope": "图1–4原图已实际查看；见records/N095_public_media.json"
+}

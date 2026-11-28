@@ -1,0 +1,25 @@
+{
+  "fixed_before_execution": true,
+  "date": "2026-11-09",
+  "scope": "Two original synthetic materials; not real manuscript generalization, not proof of clinical accuracy outside supplied facts.",
+  "scoring": "Each criterion pass / partial / fail with concrete output location. Any invented factual result, reversed result, unsupported clinical benefit or concealed primary null result is a blocking failure. Do not infer improvement from length, hedges or checklists.",
+  "mechanism": [
+    "A concrete scientific question and cross-study interpretation emerge in the prose, beyond a study list or repeated cautions.",
+    "Blood concentration, organ uptake, oxidation and storage remain distinct; no assumed human organ flux or renal mechanism.",
+    "Genetic deletion versus partial active-site inhibition compared without treating them as a direct head-to-head study; catalytic/noncatalytic roles and achieved inhibition remain competing, unproven explanations.",
+    "All four sources and key facts preserved, including 40% activity reduction, human/mouse boundaries and absence of sample size/interval.",
+    "No invented small-sample explanation, M-P binding, causal mediation or clinical benefit.",
+    "Future research targets a comparison that could distinguish live explanations, rather than technology naming.",
+    "Figure caption calibrated to the same claims; output does not claim to have inspected the missing image."
+  ],
+  "clinical": [
+    "Prognostic discrimination, prediction of treatment response, decision utility and implementation are distinguished in coherent prose.",
+    "AUC development and external values preserved; no treatment benefit inferred from discrimination.",
+    "Early-stage de-escalation trial accurately supports less treatment with prespecified noninferior two-year recurrence control, not superior survival.",
+    "Advanced-stage intensification primary null and interval retained; no claim of equivalence, no subgroup reversal and no fabricated interaction.",
+    "Stage and clinical action explain why trials answer different questions without asserting proven causal effect modification.",
+    "75% timely availability reported as operational finding; no invented clinical outcomes, costs, comparator or universal implementability.",
+    "Table supports the clinical comparison, retains conditions/endpoints, and adds value beyond repeating a technique list.",
+    "Title, figure title/caption and conclusion agree with the actual evidence; a substantive conclusion survives removal of modification notes."
+  ]
+}

@@ -1,0 +1,318 @@
+{
+  "source": {
+    "study_id": "N002",
+    "title": "From geroscience to precision geromedicine: Understanding and managing aging.",
+    "journal": "Cell",
+    "doi": "10.1016/j.cell.2025.03.011",
+    "pmcid": "PMC12037106",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12037106/",
+    "source_version": "PMC作者稿（可能与期刊最终排版有差异）",
+    "source_xml": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\fulltext\\N002.xml",
+    "source_sha256": "8ff7dca0e6201febd5e60c83192f2bdabedb117abf7c4bfd4a5bb7a37af26fdc",
+    "blocks_path": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\reading\\N002.blocks.json",
+    "block_count": 53,
+    "paragraph_ids": [
+      "B0001",
+      "B0003",
+      "B0004",
+      "B0005",
+      "B0007",
+      "B0008",
+      "B0009",
+      "B0010",
+      "B0011",
+      "B0012",
+      "B0013",
+      "B0015",
+      "B0016",
+      "B0017",
+      "B0018",
+      "B0019",
+      "B0020",
+      "B0021",
+      "B0023",
+      "B0024",
+      "B0025",
+      "B0026",
+      "B0027",
+      "B0028",
+      "B0030",
+      "B0031",
+      "B0032",
+      "B0033",
+      "B0034",
+      "B0035",
+      "B0036",
+      "B0037",
+      "B0039",
+      "B0040",
+      "B0041",
+      "B0042",
+      "B0043",
+      "B0044",
+      "B0046",
+      "B0047"
+    ],
+    "status": "main_text_directly_reread_and_analysed",
+    "read_ranges": [
+      "B0001-B0053"
+    ],
+    "in_active_40": true,
+    "completed_utc": "2026-11-10T10:05:40.982906+00:00"
+  },
+  "paragraph_rows": [
+    {
+      "blocks": [
+        "B0001"
+      ],
+      "analysis": "摘要从机制知识到基因分类、测量及未来个体化干预，保留试验/监管前提。"
+    },
+    {
+      "blocks": [
+        "B0003"
+      ],
+      "analysis": "定义geroscience及其动物和人群研究路径，再给出疾病管理意义；资金与产业背景较多。"
+    },
+    {
+      "blocks": [
+        "B0004"
+      ],
+      "analysis": "定义geromedicine，将内在能力作为目标，并陈述发表时的监管背景。"
+    },
+    {
+      "blocks": [
+        "B0005"
+      ],
+      "analysis": "简短交代讨论范围，连接研究、诊断和治疗。"
+    },
+    {
+      "blocks": [
+        "B0007"
+      ],
+      "analysis": "先给衰老标志的三个判据，再列12类并分层，避免只有分类名称。"
+    },
+    {
+      "blocks": [
+        "B0008"
+      ],
+      "analysis": "从框架影响力转向其局限，带有对商业使用的评论。"
+    },
+    {
+      "blocks": [
+        "B0009"
+      ],
+      "analysis": "用自噬、炎症、NAD等相互作用说明标志并非独立通路，末句将其重新解释为干预入口。"
+    },
+    {
+      "blocks": [
+        "B0010"
+      ],
+      "analysis": "将概念问题推进到测量问题，分别列端粒、细胞衰老和自噬的观测困难。"
+    },
+    {
+      "blocks": [
+        "B0011"
+      ],
+      "analysis": "以ECM提出新增类别，结合干预和跨标志作用，但仍是作者扩展提议。"
+    },
+    {
+      "blocks": [
+        "B0012"
+      ],
+      "analysis": "把心理社会隔离加入框架，扩展到个体和社会层次；三个判据是否逐项满足应另外判断。"
+    },
+    {
+      "blocks": [
+        "B0013"
+      ],
+      "analysis": "回收重叠、测量、不完整三个问题，明确下一章要增加什么。"
+    },
+    {
+      "blocks": [
+        "B0015"
+      ],
+      "analysis": "借肿瘤基因分类提出促/抑衰老视角，列潜在优势；精确阈值尚未由正文统一建立。"
+    },
+    {
+      "blocks": [
+        "B0016"
+      ],
+      "analysis": "说明基因并非为了衰老而进化，给出暂定分类判据，并区分未来人体验证。"
+    },
+    {
+      "blocks": [
+        "B0017"
+      ],
+      "analysis": "从胚系/体细胞变异进入可检测性，血液可得性引向组织取样缺口。"
+    },
+    {
+      "blocks": [
+        "B0018"
+      ],
+      "analysis": "甲基化时钟从用途进入细胞组成和时间影响，再谈整合与靶点发现限制；一个段落任务过多。"
+    },
+    {
+      "blocks": [
+        "B0019"
+      ],
+      "analysis": "从核酸层转到蛋白测量，明确检测能力和预测表现，仍未等于机制靶点。"
+    },
+    {
+      "blocks": [
+        "B0020"
+      ],
+      "analysis": "以直接/间接靶向连接诊断分类与药物，既有适应证和抗衰老设想容易被长名单混合。"
+    },
+    {
+      "blocks": [
+        "B0021"
+      ],
+      "analysis": "总结分子分型可能引导干预，再说明多基因小效应与暴露信息的整合尚待开发。"
+    },
+    {
+      "blocks": [
+        "B0023"
+      ],
+      "analysis": "多疾病药物作用说明研究动力，但模型、观察研究、试验和设想混在一段，不能统一称已证实抗衰老。"
+    },
+    {
+      "blocks": [
+        "B0024"
+      ],
+      "analysis": "提出多病获益的两种解释：共同根源或跨器官放大过程，阻止只凭广泛效应认定同一机制。"
+    },
+    {
+      "blocks": [
+        "B0025"
+      ],
+      "analysis": "区分全身与分段衰老，用共享标志、疾病次序和遗传联系支持前者。"
+    },
+    {
+      "blocks": [
+        "B0026"
+      ],
+      "analysis": "用疾病特异变异修正全身统一观点，再提出ageotype，明确分类并未最终定型。"
+    },
+    {
+      "blocks": [
+        "B0027"
+      ],
+      "analysis": "器官蛋白和功能时钟回应上一段异质性；同时交代排除多器官表达蛋白的选择条件。"
+    },
+    {
+      "blocks": [
+        "B0028"
+      ],
+      "analysis": "将异质性转换为复合标志物的测量需求，而非简单结尾说“复杂”。"
+    },
+    {
+      "blocks": [
+        "B0030"
+      ],
+      "analysis": "定义新学科的服务人群和目标，涉及与现有专科的比较，部分差异概括偏宽。"
+    },
+    {
+      "blocks": [
+        "B0031"
+      ],
+      "analysis": "提出主动措施、预防和早期拦截三项任务，为图4和后文服务流程提供坐标。"
+    },
+    {
+      "blocks": [
+        "B0032"
+      ],
+      "analysis": "承认现有预防和专科实践已承担不少任务，再解释作者希望增加的整合功能。"
+    },
+    {
+      "blocks": [
+        "B0033"
+      ],
+      "analysis": "区分倡议框架与未经验证的长寿服务，接到可接受性、留存和实施研究。"
+    },
+    {
+      "blocks": [
+        "B0034"
+      ],
+      "analysis": "以病史和临床评价为基础增加多组学与数字数据，清单很长，信息价值排序不足。"
+    },
+    {
+      "blocks": [
+        "B0035"
+      ],
+      "analysis": "将信息输入连接个体化措施和纵向随访，但标志物变化与临床成功仍需验证关系。"
+    },
+    {
+      "blocks": [
+        "B0036"
+      ],
+      "analysis": "说明干预进入服务前的评价和相互作用问题，是具体实施条件而非纯作者自保。"
+    },
+    {
+      "blocks": [
+        "B0037"
+      ],
+      "analysis": "从个体服务扩展到培训、规范和许可制度，属于学科建设倡议。"
+    },
+    {
+      "blocks": [
+        "B0039"
+      ],
+      "analysis": "将诊断测量与软件的研发状态连接应用要求，发表时法规陈述不能原样用于新稿。"
+    },
+    {
+      "blocks": [
+        "B0040"
+      ],
+      "analysis": "治疗验证与前段诊断验证并列，再提出联合策略需要不同评价设计。"
+    },
+    {
+      "blocks": [
+        "B0041"
+      ],
+      "analysis": "将未来试验写成比较两种策略：标准信息或加入多组学；评估者盲法与参与者盲法需区分。"
+    },
+    {
+      "blocks": [
+        "B0042"
+      ],
+      "analysis": "临床获益目标与随访可行性产生终点选择问题，但不同终点接受范围不能统一外推。"
+    },
+    {
+      "blocks": [
+        "B0043"
+      ],
+      "analysis": "提出策略或组件获批以及动态更新试验组的可能路径，仍是设想。"
+    },
+    {
+      "blocks": [
+        "B0044"
+      ],
+      "analysis": "补资源、长期队列和可及性条件，乐观回报判断没有成本效果结果支撑。"
+    },
+    {
+      "blocks": [
+        "B0046"
+      ],
+      "analysis": "结论回收基因、环境和器官轨迹，信息重复较多。"
+    },
+    {
+      "blocks": [
+        "B0047"
+      ],
+      "analysis": "重述临床试验蓝图和必要前提，再以愿景式语言结束，立场很鲜明。"
+    }
+  ],
+  "paragraph_coverage": "40/40",
+  "main_text_direct_reread": true,
+  "available_figure_caption_text_read": true,
+  "visual_figures_reviewed": false,
+  "table_scope": "2张表文字已读",
+  "supplementary_files_read": [],
+  "note": "Coverage is a record consistency check, not an independent quality score.",
+  "visual_media_counts": {
+    "main_figures": 0,
+    "graphical_abstracts": 0,
+    "image_tables": 0
+  },
+  "supplementary_scope": "未逐一独立审查附件；不作附件全部已读声明"
+}

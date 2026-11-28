@@ -1,0 +1,564 @@
+{
+  "source": {
+    "study_id": "N086",
+    "title": "Controversies regarding albumin therapy in cirrhosis.",
+    "journal": "Hepatology",
+    "doi": "10.1097/hep.0000000000000521",
+    "pmcid": "PMC11643133",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11643133/",
+    "source_version": "PMC收录正文版本",
+    "source_xml": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\fulltext\\N086.xml",
+    "source_sha256": "0f3850e5bbceb6f384420157cf6167d67b61ebb230d2a936c430af97f76a1970",
+    "blocks_path": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\reading\\N086.blocks.json",
+    "block_count": 96,
+    "paragraph_ids": [
+      "B0001",
+      "B0003",
+      "B0004",
+      "B0005",
+      "B0006",
+      "B0007",
+      "B0008",
+      "B0009",
+      "B0010",
+      "B0011",
+      "B0012",
+      "B0015",
+      "B0018",
+      "B0019",
+      "B0022",
+      "B0024",
+      "B0026",
+      "B0028",
+      "B0030",
+      "B0031",
+      "B0032",
+      "B0033",
+      "B0034",
+      "B0035",
+      "B0036",
+      "B0037",
+      "B0038",
+      "B0039",
+      "B0041",
+      "B0042",
+      "B0043",
+      "B0044",
+      "B0045",
+      "B0046",
+      "B0047",
+      "B0049",
+      "B0050",
+      "B0051",
+      "B0052",
+      "B0053",
+      "B0054",
+      "B0056",
+      "B0058",
+      "B0059",
+      "B0060",
+      "B0061",
+      "B0062",
+      "B0063",
+      "B0065",
+      "B0066",
+      "B0067",
+      "B0069",
+      "B0070",
+      "B0071",
+      "B0072",
+      "B0073",
+      "B0074",
+      "B0076",
+      "B0077",
+      "B0078",
+      "B0079",
+      "B0081",
+      "B0082",
+      "B0084",
+      "B0085",
+      "B0086",
+      "B0088",
+      "B0089",
+      "B0090",
+      "B0091",
+      "B0092",
+      "B0093",
+      "B0094",
+      "B0095",
+      "B0096"
+    ],
+    "status": "main_text_directly_reread_and_analysed",
+    "read_ranges": [
+      "B0001-B0096"
+    ],
+    "in_active_40": true,
+    "completed_utc": "2026-11-10T11:33:46.127971+00:00"
+  },
+  "paragraph_rows": [
+    {
+      "blocks": [
+        "B0001"
+      ],
+      "analysis": "摘要提出具体决策变量和应用争议。"
+    },
+    {
+      "blocks": [
+        "B0003"
+      ],
+      "analysis": "词源与基础背景，非主线必需内容。"
+    },
+    {
+      "blocks": [
+        "B0004"
+      ],
+      "analysis": "肝合成和病期对应血清水平。"
+    },
+    {
+      "blocks": [
+        "B0005"
+      ],
+      "analysis": "门脉压力与白蛋白提供不同预后信息。"
+    },
+    {
+      "blocks": [
+        "B0006"
+      ],
+      "analysis": "外源补充改变预后指标含义，是后文核心前提。"
+    },
+    {
+      "blocks": [
+        "B0007"
+      ],
+      "analysis": "从代偿到进一步失代偿，炎症改变数量、质量与分布。"
+    },
+    {
+      "blocks": [
+        "B0008"
+      ],
+      "analysis": "列出发表时推荐情境，建立比较基线。"
+    },
+    {
+      "blocks": [
+        "B0009"
+      ],
+      "analysis": "实践调查显示使用范围差异，评价医生的语气偏重。"
+    },
+    {
+      "blocks": [
+        "B0010"
+      ],
+      "analysis": "扩容与非扩容作用分歧，给争议的机制来源。"
+    },
+    {
+      "blocks": [
+        "B0011"
+      ],
+      "analysis": "标签宽泛、成本和风险解释实践变异，勿作为当前监管说明。"
+    },
+    {
+      "blocks": [
+        "B0012"
+      ],
+      "analysis": "按有共识与有争议用途安排文章。"
+    },
+    {
+      "blocks": [
+        "B0015"
+      ],
+      "analysis": "多种功能总览，数量更新与细胞摄取分开。"
+    },
+    {
+      "blocks": [
+        "B0018"
+      ],
+      "analysis": "胶体渗透作用解释扩容，“pH”表述需核。"
+    },
+    {
+      "blocks": [
+        "B0019"
+      ],
+      "analysis": "扩容连接有效动脉血容量和肾灌注。"
+    },
+    {
+      "blocks": [
+        "B0022"
+      ],
+      "analysis": "氧化环境改变分子质量，浓度并非唯一变量。"
+    },
+    {
+      "blocks": [
+        "B0024"
+      ],
+      "analysis": "内皮与凝血机制，跨疾病推断应保留来源。"
+    },
+    {
+      "blocks": [
+        "B0026"
+      ],
+      "analysis": "抗炎实验建立合理性，明确恢复平衡尚未被证明。"
+    },
+    {
+      "blocks": [
+        "B0028"
+      ],
+      "analysis": "临床部分过渡，后续试验检验前述合理性。"
+    },
+    {
+      "blocks": [
+        "B0030"
+      ],
+      "analysis": "LVP—有效容量—肾灌注形成可检验链。"
+    },
+    {
+      "blocks": [
+        "B0031"
+      ],
+      "analysis": "早期安全研究的放液量、次数和漏测指标解释差异。"
+    },
+    {
+      "blocks": [
+        "B0032"
+      ],
+      "analysis": "随机试验与PCD定义，实验读数和临床后果相接。"
+    },
+    {
+      "blocks": [
+        "B0033"
+      ],
+      "analysis": "放液量改变比较；不同综述把白蛋白与其他扩容剂分组方式不同。"
+    },
+    {
+      "blocks": [
+        "B0034"
+      ],
+      "analysis": "小放液量的决策陈述，应与后段不同基线条件同时读。"
+    },
+    {
+      "blocks": [
+        "B0035"
+      ],
+      "analysis": "已有用途不等于最佳剂量已知。"
+    },
+    {
+      "blocks": [
+        "B0036"
+      ],
+      "analysis": "单次与反复、小容量与ACLF分开；从APASL病例扩到任何定义偏强。"
+    },
+    {
+      "blocks": [
+        "B0037"
+      ],
+      "analysis": "个体化目标对应剂量决策，但需要具体监测指标。"
+    },
+    {
+      "blocks": [
+        "B0038"
+      ],
+      "analysis": "血管收缩作为另一机制方案，阴性小试验不等于等效。"
+    },
+    {
+      "blocks": [
+        "B0039"
+      ],
+      "analysis": "回到发表时指南与经验剂量，区分建议和证据来源。"
+    },
+    {
+      "blocks": [
+        "B0041"
+      ],
+      "analysis": "SBP以炎症性低灌注解释AKI风险。"
+    },
+    {
+      "blocks": [
+        "B0042"
+      ],
+      "analysis": "感染清除仍可进展为AKI，说明抗感染和容量干预不同任务。"
+    },
+    {
+      "blocks": [
+        "B0043"
+      ],
+      "analysis": "随机比较及高风险基线，保留未盲设计。"
+    },
+    {
+      "blocks": [
+        "B0044"
+      ],
+      "analysis": "汇总不同对照和剂量，含mg/g内部单位不一致。"
+    },
+    {
+      "blocks": [
+        "B0045"
+      ],
+      "analysis": "提出剂量与容量风险，体重例子的乘算有误。"
+    },
+    {
+      "blocks": [
+        "B0046"
+      ],
+      "analysis": "替代扩容剂小研究提供血流动力学结果。"
+    },
+    {
+      "blocks": [
+        "B0047"
+      ],
+      "analysis": "指南剂量与B0044单位冲突可直接互查。"
+    },
+    {
+      "blocks": [
+        "B0049"
+      ],
+      "analysis": "AKI不同病因决定治疗问题。"
+    },
+    {
+      "blocks": [
+        "B0050"
+      ],
+      "analysis": "定义、诊断试验和容量状态，时效及临床场景不可省略。"
+    },
+    {
+      "blocks": [
+        "B0051"
+      ],
+      "analysis": "HRS标准由绝对阈值转动态变化，研究人群随定义改变。"
+    },
+    {
+      "blocks": [
+        "B0052"
+      ],
+      "analysis": "收缩血管和增加容量的联合机制。"
+    },
+    {
+      "blocks": [
+        "B0053"
+      ],
+      "analysis": "加用白蛋白的直接证据少，复合方案试验不能单独分离其效应。"
+    },
+    {
+      "blocks": [
+        "B0054"
+      ],
+      "analysis": "旧试验入组与新定义不同，早期患者效果尚需验证。"
+    },
+    {
+      "blocks": [
+        "B0056"
+      ],
+      "analysis": "非推荐应用过渡，golden bullet修辞可删。"
+    },
+    {
+      "blocks": [
+        "B0058"
+      ],
+      "analysis": "SBP必有腹水，其他感染不必有，血流状态成为比较轴。"
+    },
+    {
+      "blocks": [
+        "B0059"
+      ],
+      "analysis": "主要结局阴性与事后调整阳性分别报告。"
+    },
+    {
+      "blocks": [
+        "B0060"
+      ],
+      "analysis": "更重人群仍未获益并有肺水肿，不能只报替代指标。"
+    },
+    {
+      "blocks": [
+        "B0061"
+      ],
+      "analysis": "提前停止与次要机制信号并列，保持主要结论。"
+    },
+    {
+      "blocks": [
+        "B0062"
+      ],
+      "analysis": "剂量问题由安全信号提出，但“显然过高”超出直接剂量随机比较。"
+    },
+    {
+      "blocks": [
+        "B0063"
+      ],
+      "analysis": "三项阴性结果限定特定用途，并提出另有AKI的亚组问题。"
+    },
+    {
+      "blocks": [
+        "B0065"
+      ],
+      "analysis": "低钠机制合理性。"
+    },
+    {
+      "blocks": [
+        "B0066"
+      ],
+      "analysis": "病例与队列显示血钠变化，临床结局尚未同等证明。"
+    },
+    {
+      "blocks": [
+        "B0067"
+      ],
+      "analysis": "缺少以低钠为主要终点的完整试验，指明下一步任务。"
+    },
+    {
+      "blocks": [
+        "B0069"
+      ],
+      "analysis": "HE的循环、炎症和氨多个机制不能互相替代。"
+    },
+    {
+      "blocks": [
+        "B0070"
+      ],
+      "analysis": "小研究氨同降而症状不同，氧化指标提出候选解释。"
+    },
+    {
+      "blocks": [
+        "B0071"
+      ],
+      "analysis": "早期次要存活信号被下一试验作为主要终点检验，结果阴性。"
+    },
+    {
+      "blocks": [
+        "B0072"
+      ],
+      "analysis": "TIPS后预防研究使用历史对照且无获益。"
+    },
+    {
+      "blocks": [
+        "B0073"
+      ],
+      "analysis": "隐匿HE认知改善与急性显性HE治疗不同。"
+    },
+    {
+      "blocks": [
+        "B0074"
+      ],
+      "analysis": "限定结论并提出具体难治对象。"
+    },
+    {
+      "blocks": [
+        "B0076"
+      ],
+      "analysis": "休克早期血压恢复、浓度与比较策略，肝硬化代表性不足。"
+    },
+    {
+      "blocks": [
+        "B0077"
+      ],
+      "analysis": "ACLF按器官衰竭拆开，不当作单一均质人群。"
+    },
+    {
+      "blocks": [
+        "B0078"
+      ],
+      "analysis": "同有AKI但多器官衰竭改变容量风险。"
+    },
+    {
+      "blocks": [
+        "B0079"
+      ],
+      "analysis": "体外净化尝试使用非扩容功能，明确仍需较大试验。"
+    },
+    {
+      "blocks": [
+        "B0081"
+      ],
+      "analysis": "ATTIRE检验住院达标策略，标准治疗组仍可按用途用药。"
+    },
+    {
+      "blocks": [
+        "B0082"
+      ],
+      "analysis": "监测从浓度转容量提出后续验证问题。"
+    },
+    {
+      "blocks": [
+        "B0084"
+      ],
+      "analysis": "ANSWER长期门诊阳性，未盲照护强度、剂量和达标亚组影响解释。"
+    },
+    {
+      "blocks": [
+        "B0085"
+      ],
+      "analysis": "MATCH患者更重、联合药不同，血流改善未转主要结局。"
+    },
+    {
+      "blocks": [
+        "B0086"
+      ],
+      "analysis": "目标人群、成本和输注物流需要一起验证。"
+    },
+    {
+      "blocks": [
+        "B0088"
+      ],
+      "analysis": "回扣用途、剂量与监测，避免泛化为万能治疗。"
+    },
+    {
+      "blocks": [
+        "B0089"
+      ],
+      "analysis": "一般异质性陈述，可由前文具体变量替代。"
+    },
+    {
+      "blocks": [
+        "B0090"
+      ],
+      "analysis": "扩容和改变炎症触发两任务归纳。"
+    },
+    {
+      "blocks": [
+        "B0091"
+      ],
+      "analysis": "数量、质量和浓度对应不同任务，体外策略仍为候选。"
+    },
+    {
+      "blocks": [
+        "B0092"
+      ],
+      "analysis": "用途及多中心/机制研究建议，现状有日期。"
+    },
+    {
+      "blocks": [
+        "B0093"
+      ],
+      "analysis": "预后指标不自动成为补充疗效指标，回扣B0006。"
+    },
+    {
+      "blocks": [
+        "B0094"
+      ],
+      "analysis": "长期实施与成本，不只生物学有效性。"
+    },
+    {
+      "blocks": [
+        "B0095"
+      ],
+      "analysis": "药物递送扩展前景，与主体治疗问题距离较远。"
+    },
+    {
+      "blocks": [
+        "B0096"
+      ],
+      "analysis": "希望式结束不如明确尚需哪种结果有信息。"
+    }
+  ],
+  "paragraph_coverage": "75/75",
+  "main_text_direct_reread": true,
+  "available_figure_caption_text_read": true,
+  "visual_figures_reviewed": true,
+  "table_scope": "图像型表1已实际查看",
+  "supplementary_files_read": [],
+  "note": "Coverage is a record consistency check, not an independent quality score.",
+  "visual_scope": "Figures 1–2 original images viewed; image-only Table 1 also viewed. Three media files are two figures plus one table.",
+  "visual_media_counts": {
+    "main_figures": 2,
+    "graphical_abstracts": 0,
+    "image_tables": 1
+  },
+  "supplementary_scope": "未逐一独立审查附件；不作附件全部已读声明"
+}

@@ -1,0 +1,275 @@
+{
+  "source": {
+    "study_id": "N053",
+    "title": "Pyroptosis: molecular mechanisms and roles in disease.",
+    "journal": "Cell Research",
+    "doi": "10.1038/s41422-025-01107-6",
+    "pmcid": "PMC12012027",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12012027/",
+    "source_version": "PMC收录正文版本",
+    "source_xml": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\fulltext\\N053.xml",
+    "source_sha256": "55664773349c89f1f11bdc530be57ff1e5c1b356b6109a0ee4a5ea683a3c2316",
+    "blocks_path": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\reading\\N053.blocks.json",
+    "block_count": 47,
+    "paragraph_ids": [
+      "B0001",
+      "B0003",
+      "B0004",
+      "B0006",
+      "B0007",
+      "B0008",
+      "B0009",
+      "B0010",
+      "B0012",
+      "B0013",
+      "B0014",
+      "B0016",
+      "B0017",
+      "B0018",
+      "B0020",
+      "B0021",
+      "B0022",
+      "B0024",
+      "B0026",
+      "B0028",
+      "B0030",
+      "B0031",
+      "B0033",
+      "B0035",
+      "B0036",
+      "B0037",
+      "B0039",
+      "B0041",
+      "B0042",
+      "B0043",
+      "B0044",
+      "B0046",
+      "B0047"
+    ],
+    "status": "main_text_directly_reread_and_analysed",
+    "read_ranges": [
+      "B0001-B0047"
+    ],
+    "in_active_40": true,
+    "completed_utc": "2026-11-10T11:00:37.382005+00:00"
+  },
+  "paragraph_rows": [
+    {
+      "blocks": [
+        "B0001"
+      ],
+      "analysis": "摘要概括从感知到成孔、破膜及炎症的过程和讨论范围。"
+    },
+    {
+      "blocks": [
+        "B0003"
+      ],
+      "analysis": "凋亡/坏死旧分类提供定义变化的起点。"
+    },
+    {
+      "blocks": [
+        "B0004"
+      ],
+      "analysis": "程序性坏死和非炎症小体激活使旧分类需要扩展。"
+    },
+    {
+      "blocks": [
+        "B0006"
+      ],
+      "analysis": "形态、DNA变化和caspase依赖依次修正最初凋亡解释。"
+    },
+    {
+      "blocks": [
+        "B0007"
+      ],
+      "analysis": "炎症小体解释上游，蛋白酶底物未知成为执行者发现的悬念。"
+    },
+    {
+      "blocks": [
+        "B0008"
+      ],
+      "analysis": "缺失、切割和分段表达结合，建立GSDMD必要性和N端活性。"
+    },
+    {
+      "blocks": [
+        "B0009"
+      ],
+      "analysis": "结构及其他成员的N端效应把单蛋白发现扩展为家族。"
+    },
+    {
+      "blocks": [
+        "B0010"
+      ],
+      "analysis": "家族的非炎症性激活迫使定义从上游转向执行者。"
+    },
+    {
+      "blocks": [
+        "B0012"
+      ],
+      "analysis": "膜结合、通透和孔结构逐级解释细胞毒性。"
+    },
+    {
+      "blocks": [
+        "B0013"
+      ],
+      "analysis": "自抑制及外位点识别解释切割选择性，并提出可干预步骤。"
+    },
+    {
+      "blocks": [
+        "B0014"
+      ],
+      "analysis": "孔亚基、尺寸和构象转换把成孔落实到结构层面。"
+    },
+    {
+      "blocks": [
+        "B0016"
+      ],
+      "analysis": "NINJ1缺失分开小孔、细胞死亡与完全裂解及大分子释放。"
+    },
+    {
+      "blocks": [
+        "B0017"
+      ],
+      "analysis": "多种坏死均可激活NINJ1，提出共同膜变化信号的假说。"
+    },
+    {
+      "blocks": [
+        "B0018"
+      ],
+      "analysis": "比较稳定边缘、双丝打开和膜片脱离模型，明确需细胞内验证。"
+    },
+    {
+      "blocks": [
+        "B0020"
+      ],
+      "analysis": "按时间排列形态和读数，说明PI与LDH检测的是不同事件。"
+    },
+    {
+      "blocks": [
+        "B0021"
+      ],
+      "analysis": "因子成熟、分泌和死亡进一步解耦，引入存活细胞高激活。"
+    },
+    {
+      "blocks": [
+        "B0022"
+      ],
+      "analysis": "将巨噬细胞经验放回细胞类型及死亡方式的鉴别问题。"
+    },
+    {
+      "blocks": [
+        "B0024"
+      ],
+      "analysis": "全长表达不等于激活，为三类解除抑制机制铺垫。"
+    },
+    {
+      "blocks": [
+        "B0026"
+      ],
+      "analysis": "逐类蛋白酶比较成员、物种和表达背景，解释凋亡向裂解转向。"
+    },
+    {
+      "blocks": [
+        "B0028"
+      ],
+      "analysis": "功能获得突变提供不依赖常规切割的活化方式。"
+    },
+    {
+      "blocks": [
+        "B0030"
+      ],
+      "analysis": "新PTM结果与既有不可切割对照并置，区分启动与放大。"
+    },
+    {
+      "blocks": [
+        "B0031"
+      ],
+      "analysis": "其他生物的机制提供扩展线索，没有直接等同于哺乳动物。"
+    },
+    {
+      "blocks": [
+        "B0033"
+      ],
+      "analysis": "缩小疾病范围到感染及自身炎症，癌症交给其他综述。"
+    },
+    {
+      "blocks": [
+        "B0035"
+      ],
+      "analysis": "清除复制场所、排出感染上皮、尸体捕菌是不同抗菌路线。"
+    },
+    {
+      "blocks": [
+        "B0036"
+      ],
+      "analysis": "病原和细胞差异、备份死亡及细胞因子效应解释缺失表型不一。"
+    },
+    {
+      "blocks": [
+        "B0037"
+      ],
+      "analysis": "GSDME保护与全身炎症损害并存，机制有益不等于净临床获益。"
+    },
+    {
+      "blocks": [
+        "B0039"
+      ],
+      "analysis": "遗传疾病和干预反应再次区分孔相关因子释放与死亡本身。"
+    },
+    {
+      "blocks": [
+        "B0041"
+      ],
+      "analysis": "既有抗IL-1与上游抑制引出治疗选择，但需精确说明疾病亚型。"
+    },
+    {
+      "blocks": [
+        "B0042"
+      ],
+      "analysis": "候选药物共同作用残基，把药理连接到此前PTM机制。"
+    },
+    {
+      "blocks": [
+        "B0043"
+      ],
+      "analysis": "非特异小分子与经孔进入的纳米抗体比较，后者仍为细胞证据。"
+    },
+    {
+      "blocks": [
+        "B0044"
+      ],
+      "analysis": "NINJ1抑制在肝损伤有作用而LPS休克未显示，回收终点分离。"
+    },
+    {
+      "blocks": [
+        "B0046"
+      ],
+      "analysis": "回顾执行者发现怎样使疾病遗传研究成为可能。"
+    },
+    {
+      "blocks": [
+        "B0047"
+      ],
+      "analysis": "后续问题回到活化、膜相互作用和特定疾病模型，末句较泛。"
+    }
+  ],
+  "paragraph_coverage": "33/33",
+  "main_text_direct_reread": true,
+  "available_figure_caption_text_read": true,
+  "visual_figures_reviewed": true,
+  "table_scope": "无主文表",
+  "supplementary_files_read": [],
+  "note": "Coverage is a record consistency check, not an independent quality score.",
+  "visual_scope": [
+    "Fig1",
+    "Fig2",
+    "Fig3",
+    "Fig4"
+  ],
+  "visual_media_counts": {
+    "main_figures": 4,
+    "graphical_abstracts": 0,
+    "image_tables": 0
+  },
+  "supplementary_scope": "未逐一独立审查附件；不作附件全部已读声明"
+}

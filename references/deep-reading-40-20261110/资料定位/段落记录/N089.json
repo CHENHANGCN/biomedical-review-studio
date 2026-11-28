@@ -1,0 +1,585 @@
+{
+  "source": {
+    "study_id": "N089",
+    "title": "Intensity, Duration, and Context Dependency of the Responses to Nutrient Surplus and Deprivation Signaling in the Heart: Insights Into the Complexities of Cardioprotection.",
+    "journal": "Circulation",
+    "doi": "10.1161/circulationaha.125.075568",
+    "pmcid": "PMC12435276",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12435276/",
+    "source_version": "PMC收录正文版本",
+    "source_xml": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\fulltext\\N089.xml",
+    "source_sha256": "43284ea08af2b204b05a8fe14d0aeefc4420a9ba3e7b6b5f58bd969d57f03a2a",
+    "blocks_path": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\reading\\N089.blocks.json",
+    "block_count": 114,
+    "paragraph_ids": [
+      "B0001",
+      "B0002",
+      "B0003",
+      "B0005",
+      "B0007",
+      "B0009",
+      "B0010",
+      "B0012",
+      "B0014",
+      "B0017",
+      "B0018",
+      "B0019",
+      "B0021",
+      "B0022",
+      "B0024",
+      "B0025",
+      "B0026",
+      "B0027",
+      "B0029",
+      "B0030",
+      "B0032",
+      "B0033",
+      "B0034",
+      "B0035",
+      "B0036",
+      "B0039",
+      "B0041",
+      "B0042",
+      "B0043",
+      "B0045",
+      "B0046",
+      "B0047",
+      "B0050",
+      "B0052",
+      "B0053",
+      "B0055",
+      "B0056",
+      "B0058",
+      "B0059",
+      "B0061",
+      "B0062",
+      "B0064",
+      "B0065",
+      "B0066",
+      "B0067",
+      "B0068",
+      "B0070",
+      "B0072",
+      "B0073",
+      "B0074",
+      "B0076",
+      "B0077",
+      "B0078",
+      "B0080",
+      "B0082",
+      "B0084",
+      "B0085",
+      "B0087",
+      "B0088",
+      "B0089",
+      "B0091",
+      "B0092",
+      "B0093",
+      "B0095",
+      "B0097",
+      "B0098",
+      "B0099",
+      "B0100",
+      "B0101",
+      "B0102",
+      "B0103",
+      "B0105",
+      "B0106",
+      "B0107",
+      "B0108",
+      "B0109",
+      "B0112",
+      "B0114"
+    ],
+    "status": "main_text_directly_reread_and_analysed",
+    "read_ranges": [
+      "B0001-B0114"
+    ],
+    "in_active_40": true,
+    "completed_utc": "2026-11-10T11:36:44.351863+00:00"
+  },
+  "paragraph_rows": [
+    {
+      "blocks": [
+        "B0001"
+      ],
+      "analysis": "摘要将三解释变量贯穿分子、模型和临床，但全称结论偏强。"
+    },
+    {
+      "blocks": [
+        "B0002"
+      ],
+      "analysis": "熟悉的神经体液短长时效应引出一般问题。"
+    },
+    {
+      "blocks": [
+        "B0003"
+      ],
+      "analysis": "将类比转入营养信号，短桥有明确任务。"
+    },
+    {
+      "blocks": [
+        "B0005"
+      ],
+      "analysis": "营养充足与缺乏的细胞任务建立对照。"
+    },
+    {
+      "blocks": [
+        "B0007"
+      ],
+      "analysis": "PI3K/Akt/mTOR上游，PI3K底物定义需核原始来源。"
+    },
+    {
+      "blocks": [
+        "B0009"
+      ],
+      "analysis": "营养直接作用和修饰，给后文同蛋白不同输出的基础。"
+    },
+    {
+      "blocks": [
+        "B0010"
+      ],
+      "analysis": "mTOR整合合成、细胞增长与衰老，后者定义应细分。"
+    },
+    {
+      "blocks": [
+        "B0012"
+      ],
+      "analysis": "负反馈与新稳态让持续给药不等于持续同效。"
+    },
+    {
+      "blocks": [
+        "B0014"
+      ],
+      "analysis": "引出两类匮乏感受器。"
+    },
+    {
+      "blocks": [
+        "B0017"
+      ],
+      "analysis": "AMPK能量反馈和持续过强反例，幅度与时程都在变化。"
+    },
+    {
+      "blocks": [
+        "B0018"
+      ],
+      "analysis": "NAD相关代谢解释SIRT1输入，代谢状态概括较简化。"
+    },
+    {
+      "blocks": [
+        "B0019"
+      ],
+      "analysis": "去乙酰化作用和过表达伤害，直接迁移须保留模型。"
+    },
+    {
+      "blocks": [
+        "B0021"
+      ],
+      "analysis": "AMPK/SIRT1相互促进及共同输出。"
+    },
+    {
+      "blocks": [
+        "B0022"
+      ],
+      "analysis": "两大通路互相制约，铺垫运动中同时激活的难题。"
+    },
+    {
+      "blocks": [
+        "B0024"
+      ],
+      "analysis": "自噬作为两通路交点。"
+    },
+    {
+      "blocks": [
+        "B0025"
+      ],
+      "analysis": "非选择性回收支持饥饿下ATP。"
+    },
+    {
+      "blocks": [
+        "B0026"
+      ],
+      "analysis": "选择性质量控制与一般回收不同任务。"
+    },
+    {
+      "blocks": [
+        "B0027"
+      ],
+      "analysis": "适度通量维持生存，并连接卸负荷后肥大回退。"
+    },
+    {
+      "blocks": [
+        "B0029"
+      ],
+      "analysis": "急性过强自噬与autosis提供相反情境，积聚并不独自代表通量。"
+    },
+    {
+      "blocks": [
+        "B0030"
+      ],
+      "analysis": "总结振荡模型，必然最优的措辞需更具体。"
+    },
+    {
+      "blocks": [
+        "B0032"
+      ],
+      "analysis": "充足与缺乏都需线粒体生成，打破简单正反配对。"
+    },
+    {
+      "blocks": [
+        "B0033"
+      ],
+      "analysis": "两路汇聚PGC-1α，说明共同输出。"
+    },
+    {
+      "blocks": [
+        "B0034"
+      ],
+      "analysis": "生成必须与清除配合，质量而非只看总量。"
+    },
+    {
+      "blocks": [
+        "B0035"
+      ],
+      "analysis": "两路在清除上相反，解释相同生成为何可能不同结局。"
+    },
+    {
+      "blocks": [
+        "B0036"
+      ],
+      "analysis": "PGC-1α过量和缺失都损害，提示剂量窗但不独自证明最佳脉冲参数。"
+    },
+    {
+      "blocks": [
+        "B0039"
+      ],
+      "analysis": "PPAR方向选择接入代谢任务，辅因子与异二聚体描述需核。"
+    },
+    {
+      "blocks": [
+        "B0041"
+      ],
+      "analysis": "剪接、共抑制和修饰作为方向改变的候选机制。"
+    },
+    {
+      "blocks": [
+        "B0042"
+      ],
+      "analysis": "PPARγ瞬时与持续、乙酰化与去乙酰化比较。"
+    },
+    {
+      "blocks": [
+        "B0043"
+      ],
+      "analysis": "PPARα药理与遗传过表达不同，不能把差异全归强度。"
+    },
+    {
+      "blocks": [
+        "B0045"
+      ],
+      "analysis": "FoxO1将营养信号接到细胞生长和生存。"
+    },
+    {
+      "blocks": [
+        "B0046"
+      ],
+      "analysis": "去乙酰化与负反馈解释适度作用。"
+    },
+    {
+      "blocks": [
+        "B0047"
+      ],
+      "analysis": "核定位时间及持续激活改变细胞命运。"
+    },
+    {
+      "blocks": [
+        "B0050"
+      ],
+      "analysis": "NRF2把线粒体生成与抗氧化连接。"
+    },
+    {
+      "blocks": [
+        "B0052"
+      ],
+      "analysis": "NRF2同时促进合成，不能只贴抗氧化标签。"
+    },
+    {
+      "blocks": [
+        "B0053"
+      ],
+      "analysis": "短半衰期、负反馈和长期失衡说明背景通量的重要性。"
+    },
+    {
+      "blocks": [
+        "B0055"
+      ],
+      "analysis": "HIF-1α受氧、营养和线粒体消耗共同影响。"
+    },
+    {
+      "blocks": [
+        "B0056"
+      ],
+      "analysis": "胚胎低负荷与成年高负荷同时变化，时间并非唯一因素。"
+    },
+    {
+      "blocks": [
+        "B0058"
+      ],
+      "analysis": "HO-1代谢输出与NRF2/HIF部分相反，血红素产物表述待核。"
+    },
+    {
+      "blocks": [
+        "B0059"
+      ],
+      "analysis": "脂肪局部和心脏持续过表达分开，铁负荷解释反向效应。"
+    },
+    {
+      "blocks": [
+        "B0061"
+      ],
+      "analysis": "Calcineurin对生长和自噬放大，增加网络调节层。"
+    },
+    {
+      "blocks": [
+        "B0062"
+      ],
+      "analysis": "RCAN1负反馈与高持续表达的不同效应。"
+    },
+    {
+      "blocks": [
+        "B0064"
+      ],
+      "analysis": "将各例归纳为信号应随任务终止。"
+    },
+    {
+      "blocks": [
+        "B0065"
+      ],
+      "analysis": "脉冲频率、靶点补充和区室化提供框架解释。"
+    },
+    {
+      "blocks": [
+        "B0066"
+      ],
+      "analysis": "汇总持续遗传操作与短时生理调控差别。"
+    },
+    {
+      "blocks": [
+        "B0067"
+      ],
+      "analysis": "临床药物结果作为框架例证，但不是信号中介的直接验证。"
+    },
+    {
+      "blocks": [
+        "B0068"
+      ],
+      "analysis": "临床长期有益的反例推动引入基线背景。"
+    },
+    {
+      "blocks": [
+        "B0070"
+      ],
+      "analysis": "正式用应激、肥胖和年龄改变通路响应，章节桥自然。"
+    },
+    {
+      "blocks": [
+        "B0072"
+      ],
+      "analysis": "生理与病理肥大用结构、功能和细胞损伤共同定义。"
+    },
+    {
+      "blocks": [
+        "B0073"
+      ],
+      "analysis": "运动PI3K与生长、血管配套。"
+    },
+    {
+      "blocks": [
+        "B0074"
+      ],
+      "analysis": "运动同时激活匮乏轴，说明两路不是简单开关二选一。"
+    },
+    {
+      "blocks": [
+        "B0076"
+      ],
+      "analysis": "Akt非依赖与修饰差别解决同时激活的表面矛盾。"
+    },
+    {
+      "blocks": [
+        "B0077"
+      ],
+      "analysis": "NRF2核进出频率与总量不同，测量时间分辨率影响解释。"
+    },
+    {
+      "blocks": [
+        "B0078"
+      ],
+      "analysis": "运动整合后加过量训练反例，保持剂量条件。"
+    },
+    {
+      "blocks": [
+        "B0080"
+      ],
+      "analysis": "急性自噬体积聚可由通量过强或融合失败两路造成。"
+    },
+    {
+      "blocks": [
+        "B0082"
+      ],
+      "analysis": "急性条件下抑制形成可保护，多种应激仍不能完全等同。"
+    },
+    {
+      "blocks": [
+        "B0084"
+      ],
+      "analysis": "长期负荷使质量控制下降，营养摄入与利用失配。"
+    },
+    {
+      "blocks": [
+        "B0085"
+      ],
+      "analysis": "用正反馈组织多个分子变化，线性方向概括较强。"
+    },
+    {
+      "blocks": [
+        "B0087"
+      ],
+      "analysis": "增强和抑制实验支持慢性情境，药名并列标点易误读。"
+    },
+    {
+      "blocks": [
+        "B0088"
+      ],
+      "analysis": "Calcineurin放大与RCAN1反调节回扣前文。"
+    },
+    {
+      "blocks": [
+        "B0089"
+      ],
+      "analysis": "急慢性反差归纳，并把转换机制保持为可能。"
+    },
+    {
+      "blocks": [
+        "B0091"
+      ],
+      "analysis": "脂肪内分泌给心外输入，健康与肥胖不能仅用善恶因子列表概括。"
+    },
+    {
+      "blocks": [
+        "B0092"
+      ],
+      "analysis": "肥胖改变分泌、胰岛素和修饰，形成共同变化背景。"
+    },
+    {
+      "blocks": [
+        "B0093"
+      ],
+      "analysis": "肥胖下乙酰化FoxO1与平常去乙酰化作用不同。"
+    },
+    {
+      "blocks": [
+        "B0095"
+      ],
+      "analysis": "减重和药物结果验证可逆性，但不能单独确定所有分子中介。"
+    },
+    {
+      "blocks": [
+        "B0097"
+      ],
+      "analysis": "衰老表型与通路失衡连接。"
+    },
+    {
+      "blocks": [
+        "B0098"
+      ],
+      "analysis": "适度与强过表达差别延续强度原则。"
+    },
+    {
+      "blocks": [
+        "B0099"
+      ],
+      "analysis": "多个下游效应在老龄背景下分别比较。"
+    },
+    {
+      "blocks": [
+        "B0100"
+      ],
+      "analysis": "老龄持续生长信号和自噬受抑形成反馈。"
+    },
+    {
+      "blocks": [
+        "B0101"
+      ],
+      "analysis": "SASP、细胞周期停滞及GATA4表达不应全视同一过程。"
+    },
+    {
+      "blocks": [
+        "B0102"
+      ],
+      "analysis": "同IGF信号随年龄改变，IGFBP7延长刺激给候选解释。"
+    },
+    {
+      "blocks": [
+        "B0103"
+      ],
+      "analysis": "衰老与慢性负荷相似，归纳到共享机制假说。"
+    },
+    {
+      "blocks": [
+        "B0105"
+      ],
+      "analysis": "结论回收两轴和几个汇聚点。"
+    },
+    {
+      "blocks": [
+        "B0106"
+      ],
+      "analysis": "强度时程原则，需避免“所有持续激活均有害”的全称升级。"
+    },
+    {
+      "blocks": [
+        "B0107"
+      ],
+      "analysis": "背景变量归纳，但临床结果解释仍是推断。"
+    },
+    {
+      "blocks": [
+        "B0108"
+      ],
+      "analysis": "提醒单分子标签不足，应由具体条件支撑而非反复警告。"
+    },
+    {
+      "blocks": [
+        "B0109"
+      ],
+      "analysis": "回到时空调控，未给统一可直接应用的脉冲方案。"
+    },
+    {
+      "blocks": [
+        "B0112"
+      ],
+      "analysis": "无资助声明，属于阅读背景。"
+    },
+    {
+      "blocks": [
+        "B0114"
+      ],
+      "analysis": "多家公司咨询利益披露，已读，不据此判定结论真假。"
+    }
+  ],
+  "paragraph_coverage": "78/78",
+  "main_text_direct_reread": true,
+  "available_figure_caption_text_read": true,
+  "visual_figures_reviewed": true,
+  "table_scope": "2张图像型表已实际查看",
+  "supplementary_files_read": [],
+  "note": "Coverage is a record consistency check, not an independent quality score.",
+  "visual_scope": "Nine original figures (1–9) plus two image-only tables viewed. Media g001 and g003 are tables, not figures.",
+  "visual_media_counts": {
+    "main_figures": 9,
+    "graphical_abstracts": 0,
+    "image_tables": 2
+  },
+  "supplementary_scope": "未逐一独立审查附件；不作附件全部已读声明"
+}

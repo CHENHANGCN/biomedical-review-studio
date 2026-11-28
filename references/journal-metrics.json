@@ -1,0 +1,90 @@
+[
+  {
+    "journal": "Nature Reviews Cancer",
+    "jif": 60.7,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "content_records_2025": 115,
+    "review_articles_2025": 38,
+    "volume_source": "https://www.nature.com/nrc/articles?year=2025",
+    "checked": "2026-10-29",
+    "volume_scope": "Publisher browse index, all content types; not JCR citable items"
+  },
+  {
+    "journal": "Nature Reviews Immunology",
+    "jif": 62.2,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "content_records_2025": 132,
+    "review_articles_2025": 38,
+    "volume_source": "https://www.nature.com/nri/articles?year=2025",
+    "checked": "2026-10-29",
+    "volume_scope": "Publisher browse index, all content types; not JCR citable items"
+  },
+  {
+    "journal": "Nature Reviews Molecular Cell Biology",
+    "jif": 118.0,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "content_records_2025": 120,
+    "review_articles_2025": 41,
+    "volume_source": "https://www.nature.com/nrm/articles?year=2025",
+    "checked": "2026-10-29",
+    "volume_scope": "Publisher browse index, all content types; not JCR citable items"
+  },
+  {
+    "journal": "Nature Reviews Genetics",
+    "jif": 51.4,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "content_records_2025": 115,
+    "review_articles_2025": 43,
+    "volume_source": "https://www.nature.com/nrg/articles?year=2025",
+    "checked": "2026-10-29",
+    "volume_scope": "Publisher browse index, all content types; not JCR citable items"
+  },
+  {
+    "journal": "Nature Reviews Neuroscience",
+    "jif": 29.0,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "content_records_2025": 115,
+    "review_articles_2025": 38,
+    "volume_source": "https://www.nature.com/nrn/articles?year=2025",
+    "checked": "2026-10-29",
+    "volume_scope": "Publisher browse index, all content types; not JCR citable items"
+  },
+  {
+    "journal": "Nature Reviews Endocrinology",
+    "jif": 39.1,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "content_records_2025": 146,
+    "review_articles_2025": 43,
+    "volume_source": "https://www.nature.com/nrendo/articles?year=2025",
+    "checked": "2026-10-29",
+    "volume_scope": "Publisher browse index, all content types; not JCR citable items"
+  },
+  {
+    "journal": "Nature Reviews Gastroenterology & Hepatology",
+    "jif": 57.5,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "content_records_2025": 133,
+    "review_articles_2025": 35,
+    "volume_source": "https://www.nature.com/nrgastro/articles?year=2025",
+    "checked": "2026-10-29",
+    "volume_scope": "Publisher browse index, all content types; not JCR citable items"
+  },
+  {
+    "journal": "Nature Reviews Cardiology",
+    "jif": 50.2,
+    "jif_year": 2025,
+    "jif_source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "content_records_2025": 130,
+    "review_articles_2025": 42,
+    "volume_source": "https://www.nature.com/nrcardio/articles?year=2025",
+    "checked": "2026-10-29",
+    "volume_scope": "Publisher browse index, all content types; not JCR citable items"
+  }
+]

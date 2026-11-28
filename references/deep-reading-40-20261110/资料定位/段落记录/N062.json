@@ -1,0 +1,353 @@
+{
+  "source": {
+    "study_id": "N062",
+    "title": "Cross-regulation between the nervous system and type 2 immunity.",
+    "journal": "Science Immunology",
+    "doi": "10.1126/sciimmunol.adp6450",
+    "pmcid": "PMC12433686",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12433686/",
+    "source_version": "PMC作者稿（可能与期刊最终排版有差异）",
+    "source_xml": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\fulltext\\N062.xml",
+    "source_sha256": "742b671130495de3ac8c5ae282b6dff6bebe0a680018832908f36b115a716baa",
+    "blocks_path": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\reading\\N062.blocks.json",
+    "block_count": 60,
+    "paragraph_ids": [
+      "B0001",
+      "B0003",
+      "B0004",
+      "B0006",
+      "B0007",
+      "B0008",
+      "B0009",
+      "B0011",
+      "B0013",
+      "B0014",
+      "B0015",
+      "B0016",
+      "B0017",
+      "B0018",
+      "B0019",
+      "B0020",
+      "B0022",
+      "B0023",
+      "B0024",
+      "B0026",
+      "B0027",
+      "B0028",
+      "B0030",
+      "B0031",
+      "B0032",
+      "B0033",
+      "B0034",
+      "B0035",
+      "B0037",
+      "B0038",
+      "B0039",
+      "B0040",
+      "B0041",
+      "B0042",
+      "B0044",
+      "B0046",
+      "B0047",
+      "B0048",
+      "B0050",
+      "B0051",
+      "B0052",
+      "B0053",
+      "B0055",
+      "B0056",
+      "B0057"
+    ],
+    "status": "main_text_directly_reread_and_analysed",
+    "read_ranges": [
+      "B0001-B0060"
+    ],
+    "in_active_40": true,
+    "completed_utc": "2026-11-10T11:08:44.911461+00:00"
+  },
+  "paragraph_rows": [
+    {
+      "blocks": [
+        "B0001"
+      ],
+      "analysis": "摘要提出两方向及神经、过敏疾病的应用范围。"
+    },
+    {
+      "blocks": [
+        "B0003"
+      ],
+      "analysis": "两系统编码和传递信息的方式不同，为交互提出理由。"
+    },
+    {
+      "blocks": [
+        "B0004"
+      ],
+      "analysis": "复杂性促使限定2型免疫，并连接组织反应与行为适应。"
+    },
+    {
+      "blocks": [
+        "B0006"
+      ],
+      "analysis": "警报素的来源、释放和受体提供上游定位。"
+    },
+    {
+      "blocks": [
+        "B0007"
+      ],
+      "analysis": "效应因子、ILC2、T细胞及肥大细胞为后文指定通信主体。"
+    },
+    {
+      "blocks": [
+        "B0008"
+      ],
+      "analysis": "神经递质、神经肽和调节型神经元给必要语言。"
+    },
+    {
+      "blocks": [
+        "B0009"
+      ],
+      "analysis": "传入、自主和肠神经系统区分信息方向。"
+    },
+    {
+      "blocks": [
+        "B0011"
+      ],
+      "analysis": "受体表达将免疫信号连接到直接和间接神经作用。"
+    },
+    {
+      "blocks": [
+        "B0013"
+      ],
+      "analysis": "IL-33经髓系细胞与IL-4/13直达神经元先建立比较轴。"
+    },
+    {
+      "blocks": [
+        "B0014"
+      ],
+      "analysis": "发育期IL-33缺失增加兴奋突触，接到癫痫阈值。"
+    },
+    {
+      "blocks": [
+        "B0015"
+      ],
+      "analysis": "成人海马相反结果引入年龄和基质重塑，并限定2型标签。"
+    },
+    {
+      "blocks": [
+        "B0016"
+      ],
+      "analysis": "全身缺失与转移可见表型，却还不能定位真正响应细胞。"
+    },
+    {
+      "blocks": [
+        "B0017"
+      ],
+      "analysis": "细胞限定删除及电生理逐步定位抑制性神经元作用。"
+    },
+    {
+      "blocks": [
+        "B0018"
+      ],
+      "analysis": "早期ILC2来源和神经元受体缺失连接长期行为与短期突触变化。"
+    },
+    {
+      "blocks": [
+        "B0019"
+      ],
+      "analysis": "来源、屏障、突触前后受体差异决定直接信号模型是否完整。"
+    },
+    {
+      "blocks": [
+        "B0020"
+      ],
+      "analysis": "行为差别与小脑例外拓展条件，转向损伤/过敏环境。"
+    },
+    {
+      "blocks": [
+        "B0022"
+      ],
+      "analysis": "IL-33损伤保护不自动等同经典2型免疫机制。"
+    },
+    {
+      "blocks": [
+        "B0023"
+      ],
+      "analysis": "转移、缺失和外源因子操作比较ILC2、Treg及髓系作用。"
+    },
+    {
+      "blocks": [
+        "B0024"
+      ],
+      "analysis": "IL-4/13对损伤的保护与具体细胞中介尚待区分。"
+    },
+    {
+      "blocks": [
+        "B0026"
+      ],
+      "analysis": "AD病理与小鼠淀粉样模型范围先说明。"
+    },
+    {
+      "blocks": [
+        "B0027"
+      ],
+      "analysis": "衰老和AD中细胞数量及功能变化，与增加因子的实验效果并列。"
+    },
+    {
+      "blocks": [
+        "B0028"
+      ],
+      "analysis": "IL-33—sST2—吞噬路线补充人体遗传联系。"
+    },
+    {
+      "blocks": [
+        "B0030"
+      ],
+      "analysis": "IL-31引起痒又可能限制炎症，症状和免疫量不能合并。"
+    },
+    {
+      "blocks": [
+        "B0031"
+      ],
+      "analysis": "眼部及神经节例子区分通过免疫细胞与直接神经作用。"
+    },
+    {
+      "blocks": [
+        "B0032"
+      ],
+      "analysis": "皮肤和迷走感觉神经的受体/信号证据，人体遗传不专属神经。"
+    },
+    {
+      "blocks": [
+        "B0033"
+      ],
+      "analysis": "肠道巨噬细胞中介的神经保护与直接神经信号分开。"
+    },
+    {
+      "blocks": [
+        "B0034"
+      ],
+      "analysis": "肺中JAK1与IL-4R操作不同，提示上游可能不同但模型也不同。"
+    },
+    {
+      "blocks": [
+        "B0035"
+      ],
+      "analysis": "局部通信不足解释行为，提出到脑的传递问题。"
+    },
+    {
+      "blocks": [
+        "B0037"
+      ],
+      "analysis": "内感受与免疫感受定义下一章任务。"
+    },
+    {
+      "blocks": [
+        "B0038"
+      ],
+      "analysis": "非2型模型提供回路工具和可行机制，并明确范围外案例身份。"
+    },
+    {
+      "blocks": [
+        "B0039"
+      ],
+      "analysis": "过敏回避依赖肥大细胞/IgE，但具体神经通路仍未确定。"
+    },
+    {
+      "blocks": [
+        "B0040"
+      ],
+      "analysis": "呼吸过敏中传入及脑干到副交感节的路径更具体。"
+    },
+    {
+      "blocks": [
+        "B0041"
+      ],
+      "analysis": "低体温路径将免疫刺激接到产热改变。"
+    },
+    {
+      "blocks": [
+        "B0042"
+      ],
+      "analysis": "行为输出不一要求识别不同因子与回路组合。"
+    },
+    {
+      "blocks": [
+        "B0044"
+      ],
+      "analysis": "转向神经分泌物对免疫的反向调节，提出神经肽组合假说。"
+    },
+    {
+      "blocks": [
+        "B0046"
+      ],
+      "analysis": "交感与副交感概括为抑制/促进，后文需保留例外。"
+    },
+    {
+      "blocks": [
+        "B0047"
+      ],
+      "analysis": "直接ILC2和经间质细胞的路径方向不同，段末总括略过度。"
+    },
+    {
+      "blocks": [
+        "B0048"
+      ],
+      "analysis": "免疫细胞也能产生乙酰胆碱，来源不能只按递质名称判断。"
+    },
+    {
+      "blocks": [
+        "B0050"
+      ],
+      "analysis": "CGRP来源、位置及共信号解释相反结果，不能固定成抑制肽。"
+    },
+    {
+      "blocks": [
+        "B0051"
+      ],
+      "analysis": "NMU与NMB作用不同，配体家族名不能决定功能。"
+    },
+    {
+      "blocks": [
+        "B0052"
+      ],
+      "analysis": "VIP等的输出取决于局部细胞因子，提出组合调控。"
+    },
+    {
+      "blocks": [
+        "B0053"
+      ],
+      "analysis": "来源、时空、共表达及释放选择构成待解决的具体问题。"
+    },
+    {
+      "blocks": [
+        "B0055"
+      ],
+      "analysis": "临床抑制策略回收外周机制，但疗效不能证明只经神经介导。"
+    },
+    {
+      "blocks": [
+        "B0056"
+      ],
+      "analysis": "CNS动物保护提示增强策略，与外周抑制的情景分开。"
+    },
+    {
+      "blocks": [
+        "B0057"
+      ],
+      "analysis": "发育期暴露、屏障通路及受体地图回收前文主要缺口。"
+    }
+  ],
+  "paragraph_coverage": "45/45",
+  "main_text_direct_reread": true,
+  "available_figure_caption_text_read": true,
+  "visual_figures_reviewed": false,
+  "table_scope": "无主文表",
+  "supplementary_files_read": [],
+  "note": "Coverage is a record consistency check, not an independent quality score.",
+  "visual_media_counts": {
+    "main_figures": 0,
+    "graphical_abstracts": 0,
+    "image_tables": 0
+  },
+  "supplementary_scope": "未逐一独立审查附件；不作附件全部已读声明"
+}

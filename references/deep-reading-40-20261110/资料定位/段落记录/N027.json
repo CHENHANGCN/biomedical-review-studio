@@ -1,0 +1,283 @@
+{
+  "source": {
+    "study_id": "N027",
+    "title": "Validation of biomarkers of aging.",
+    "journal": "Nature Medicine",
+    "doi": "10.1038/s41591-023-02784-9",
+    "pmcid": "PMC11090477",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090477/",
+    "source_version": "PMC作者稿（可能与期刊最终排版有差异）",
+    "source_xml": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\fulltext\\N027.xml",
+    "source_sha256": "dd8de21fc0e9936d9663b2ab683c1e6f64bb35b7bfa03fc381b716ccb4f258bc",
+    "blocks_path": "D:\\codex\\2026-11-09\\new-chat\\work\\review-learning-100\\phase2_sources\\reading\\N027.blocks.json",
+    "block_count": 61,
+    "paragraph_ids": [
+      "B0001",
+      "B0003",
+      "B0004",
+      "B0005",
+      "B0006",
+      "B0008",
+      "B0009",
+      "B0011",
+      "B0012",
+      "B0013",
+      "B0014",
+      "B0016",
+      "B0017",
+      "B0018",
+      "B0020",
+      "B0022",
+      "B0024",
+      "B0025",
+      "B0027",
+      "B0029",
+      "B0031",
+      "B0033",
+      "B0034",
+      "B0035",
+      "B0037",
+      "B0038",
+      "B0040",
+      "B0041",
+      "B0042",
+      "B0043",
+      "B0045",
+      "B0046",
+      "B0047",
+      "B0048",
+      "B0050"
+    ],
+    "status": "main_text_directly_reread_and_analysed",
+    "read_ranges": [
+      "B0001-B0061"
+    ],
+    "in_active_40": true,
+    "completed_utc": "2026-11-10T10:41:59.475553+00:00"
+  },
+  "paragraph_rows": [
+    {
+      "blocks": [
+        "B0001"
+      ],
+      "analysis": "摘要提出临床愿景与验证缺少共识的缺口，承诺分析比较和推广困难。"
+    },
+    {
+      "blocks": [
+        "B0003"
+      ],
+      "analysis": "以老龄化和geroscience假说说明为何需要能反映生物年龄的指标。"
+    },
+    {
+      "blocks": [
+        "B0004"
+      ],
+      "analysis": "区分预测日历年龄、年龄偏差和结局的构建目标，并提出认可与规范缺口。"
+    },
+    {
+      "blocks": [
+        "B0005"
+      ],
+      "analysis": "定义验证为多阶段过程，说明所需知识为何跨学科。"
+    },
+    {
+      "blocks": [
+        "B0006"
+      ],
+      "analysis": "在既有分类框架后集中到验证，逐项解释血液、复合和组学范围。"
+    },
+    {
+      "blocks": [
+        "B0008"
+      ],
+      "analysis": "先给技术变异与可靠性要求，术语细节移入Box1。"
+    },
+    {
+      "blocks": [
+        "B0009"
+      ],
+      "analysis": "将重点限定为跨人群的预测验证，避免把一种验证等同于整个转化过程。"
+    },
+    {
+      "blocks": [
+        "B0011"
+      ],
+      "analysis": "横断面适合年龄关联，却缺少个体变化及未来结局信息。"
+    },
+    {
+      "blocks": [
+        "B0012"
+      ],
+      "analysis": "纵向设计增加时序和结局，并讨论遗传信息及候选因果解释。"
+    },
+    {
+      "blocks": [
+        "B0013"
+      ],
+      "analysis": "从一次基线预测推进到重复测量轨迹，指出死亡以外的功能结局。"
+    },
+    {
+      "blocks": [
+        "B0014"
+      ],
+      "analysis": "生物样本库可保存样本供新技术分析，资源说明服务验证可行性。"
+    },
+    {
+      "blocks": [
+        "B0016"
+      ],
+      "analysis": "现有跨人群工作仍有限，死亡因定义清楚而常用。"
+    },
+    {
+      "blocks": [
+        "B0017"
+      ],
+      "analysis": "区分一指标跨队列与同队列比多指标，并明确是代表性举例而非系统综述。"
+    },
+    {
+      "blocks": [
+        "B0018"
+      ],
+      "analysis": "不同HR单位和调整使数字难比较，提出多指标跨多队列的下一步。"
+    },
+    {
+      "blocks": [
+        "B0020"
+      ],
+      "analysis": "将异质性分成四类来源，为后续逐项讨论建立导航。"
+    },
+    {
+      "blocks": [
+        "B0022"
+      ],
+      "analysis": "人群构成与暴露改变预测关系，多样性影响可推广范围。"
+    },
+    {
+      "blocks": [
+        "B0024"
+      ],
+      "analysis": "样本、平台和命名差异说明同一分子标签也可能对应不同数据。"
+    },
+    {
+      "blocks": [
+        "B0025"
+      ],
+      "analysis": "死亡与功能/健康结局各有用途，随后转到数据获取困难。"
+    },
+    {
+      "blocks": [
+        "B0027"
+      ],
+      "analysis": "非线性、预处理、细胞比例、缺失和重复测量使算法形成不同。"
+    },
+    {
+      "blocks": [
+        "B0029"
+      ],
+      "analysis": "随访、事件数、调整和计量单位解释为何相似HR不能直接排高低。"
+    },
+    {
+      "blocks": [
+        "B0031"
+      ],
+      "analysis": "将前面的困难转换为按责任主体组织的建议。"
+    },
+    {
+      "blocks": [
+        "B0033"
+      ],
+      "analysis": "开发者应检查模型假设与年龄变化形式是否匹配。"
+    },
+    {
+      "blocks": [
+        "B0034"
+      ],
+      "analysis": "公开完整计算过程并可独立实施，降低验证依赖开发团队的障碍。"
+    },
+    {
+      "blocks": [
+        "B0035"
+      ],
+      "analysis": "建议改善稳健性、可解释性及纵向/多组学覆盖，扩展未来能力。"
+    },
+    {
+      "blocks": [
+        "B0037"
+      ],
+      "analysis": "数据维护者可通过访问透明、计算环境及联邦分析提供可用资源。"
+    },
+    {
+      "blocks": [
+        "B0038"
+      ],
+      "analysis": "从事后协调推进到建库时规范元数据，说明后续成本的来源。"
+    },
+    {
+      "blocks": [
+        "B0040"
+      ],
+      "analysis": "多样人群中的风险关系不同，说明欧洲来源模型需跨群体验证。"
+    },
+    {
+      "blocks": [
+        "B0041"
+      ],
+      "analysis": "将多样性扩展到地区、环境和疾病条件，并提供可用资源入口。"
+    },
+    {
+      "blocks": [
+        "B0042"
+      ],
+      "analysis": "固定模型公式、分层报告调整和统一单位，回应前面的可比性问题。"
+    },
+    {
+      "blocks": [
+        "B0043"
+      ],
+      "analysis": "报告人群、结局和分层结果，使其他研究能比较与合并。"
+    },
+    {
+      "blocks": [
+        "B0045"
+      ],
+      "analysis": "回收多指标、多队列比较与责任协作，而非宣布已有最佳时钟。"
+    },
+    {
+      "blocks": [
+        "B0046"
+      ],
+      "analysis": "功能结局和个体纵向变化补足死亡预测的用途。"
+    },
+    {
+      "blocks": [
+        "B0047"
+      ],
+      "analysis": "提出理想指标的作者标准，仍需进一步验证为筛查或替代终点。"
+    },
+    {
+      "blocks": [
+        "B0048"
+      ],
+      "analysis": "回到单一指标是否足够、如何进入医疗及真实患者获益三个未解问题。"
+    },
+    {
+      "blocks": [
+        "B0050"
+      ],
+      "analysis": "结论强调转化前提和建议目的，未给出已经验证成功的临床产品。"
+    }
+  ],
+  "paragraph_coverage": "35/35",
+  "main_text_direct_reread": true,
+  "available_figure_caption_text_read": true,
+  "visual_figures_reviewed": false,
+  "table_scope": "3张主表、3张扩展表及2个框文字已读",
+  "supplementary_files_read": [],
+  "note": "Coverage is a record consistency check, not an independent quality score.",
+  "visual_media_counts": {
+    "main_figures": 0,
+    "graphical_abstracts": 0,
+    "image_tables": 0
+  },
+  "supplementary_scope": "未逐一独立审查附件；不作附件全部已读声明"
+}

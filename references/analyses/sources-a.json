@@ -1,0 +1,106 @@
+{
+  "checked_on": "2026-10-29",
+  "journal_metrics": {
+    "url": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics",
+    "label": "2025 Journal Metrics",
+    "Nature Reviews Cancer": 60.7,
+    "Nature Reviews Immunology": 62.2,
+    "provenance": "Official Nature Portfolio table retrieved using web search; secondary values with year conflicts not adopted"
+  },
+  "annual_volume_proxy": [
+    {
+      "journal": "Nat Rev Cancer",
+      "query": "JOURNAL:\"Nat Rev Cancer\" AND FIRST_PDATE:[2025-01-01 TO 2025-12-31]",
+      "count": 114,
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=JOURNAL%3A%22Nat+Rev+Cancer%22+AND+FIRST_PDATE%3A%5B2025-01-01+TO+2025-12-31%5D&format=json&pageSize=1",
+      "basis": "Europe PMC FIRST_PDATE 2025 indexed record count; not exact publisher volume"
+    },
+    {
+      "journal": "Nat Rev Immunol",
+      "query": "JOURNAL:\"Nat Rev Immunol\" AND FIRST_PDATE:[2025-01-01 TO 2025-12-31]",
+      "count": 134,
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=JOURNAL%3A%22Nat+Rev+Immunol%22+AND+FIRST_PDATE%3A%5B2025-01-01+TO+2025-12-31%5D&format=json&pageSize=1",
+      "basis": "Europe PMC FIRST_PDATE 2025 indexed record count; not exact publisher volume"
+    }
+  ],
+  "searches": [
+    {
+      "query": "JOURNAL:\"Nat Rev Cancer\" AND FIRST_PDATE:[2019-01-01 TO 2025-12-31] AND OPEN_ACCESS:Y AND PUB_TYPE:review",
+      "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search"
+    },
+    {
+      "query": "JOURNAL:\"Nat Rev Immunol\" AND FIRST_PDATE:[2019-01-01 TO 2025-12-31] AND OPEN_ACCESS:Y AND PUB_TYPE:review",
+      "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search"
+    }
+  ],
+  "articles": [
+    {
+      "id": "A01",
+      "doi": "10.1038/s41568-023-00557-7",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10041518/",
+      "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10041518/fullTextXML"
+    },
+    {
+      "id": "A02",
+      "doi": "10.1038/s41568-022-00536-4",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9734934/",
+      "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9734934/fullTextXML"
+    },
+    {
+      "id": "A03",
+      "doi": "10.1038/s41568-022-00502-0",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9443637/",
+      "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9443637/fullTextXML"
+    },
+    {
+      "id": "A04",
+      "doi": "10.1038/s41568-021-00347-z",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8034277/",
+      "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8034277/fullTextXML"
+    },
+    {
+      "id": "A05",
+      "doi": "10.1038/s41568-021-00363-z",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8173513/",
+      "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8173513/fullTextXML"
+    },
+    {
+      "id": "A06",
+      "doi": "10.1038/s41577-022-00816-y",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9838307/",
+      "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9838307/fullTextXML"
+    },
+    {
+      "id": "A07",
+      "doi": "10.1038/s41577-023-00871-z",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10123589/",
+      "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10123589/fullTextXML"
+    },
+    {
+      "id": "A08",
+      "doi": "10.1038/s41577-023-00856-y",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10108826/",
+      "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10108826/fullTextXML"
+    },
+    {
+      "id": "A09",
+      "doi": "10.1038/s41577-023-00837-1",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9904274/",
+      "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9904274/fullTextXML"
+    },
+    {
+      "id": "A10",
+      "doi": "10.1038/s41577-023-00848-y",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10017071/",
+      "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10017071/fullTextXML"
+    }
+  ],
+  "excluded": [
+    {
+      "pmcid": "PMC7046529",
+      "doi": "10.1038/s41568-019-0238-1",
+      "reason": "Body explicitly identifies Consensus Statement despite XML review-article"
+    }
+  ],
+  "scope_note": "Nonexhaustive purposive writing corpus, selected for thematic and argument diversity and lawful full-text access; not systematic review."
+}

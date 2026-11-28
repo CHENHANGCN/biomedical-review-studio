@@ -1,0 +1,305 @@
+{
+  "selected_count": 40,
+  "journals": 30,
+  "completed_maintexts": 40,
+  "total_locating_blocks": 3180,
+  "block_types": {
+    "title": 793,
+    "p": 1996,
+    "fig": 153,
+    "table-wrap": 48,
+    "boxed-text": 28,
+    "list-item": 3,
+    "label": 158,
+    "object-id": 1
+  },
+  "visually_read_papers": 16,
+  "visually_read_media": {
+    "main_figures": 71,
+    "graphical_abstracts": 1,
+    "image_tables": 3
+  },
+  "coverage": [
+    {
+      "study_id": "N001",
+      "blocks": 136,
+      "p_blocks": 98,
+      "covered_p_blocks": 98,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N002",
+      "blocks": 53,
+      "p_blocks": 40,
+      "covered_p_blocks": 40,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N003",
+      "blocks": 54,
+      "p_blocks": 40,
+      "covered_p_blocks": 40,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N006",
+      "blocks": 68,
+      "p_blocks": 49,
+      "covered_p_blocks": 49,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N008",
+      "blocks": 73,
+      "p_blocks": 58,
+      "covered_p_blocks": 58,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N010",
+      "blocks": 83,
+      "p_blocks": 54,
+      "covered_p_blocks": 54,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N011",
+      "blocks": 53,
+      "p_blocks": 35,
+      "covered_p_blocks": 35,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N012",
+      "blocks": 52,
+      "p_blocks": 35,
+      "covered_p_blocks": 35,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N013",
+      "blocks": 104,
+      "p_blocks": 59,
+      "covered_p_blocks": 59,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N015",
+      "blocks": 76,
+      "p_blocks": 43,
+      "covered_p_blocks": 43,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N017",
+      "blocks": 67,
+      "p_blocks": 44,
+      "covered_p_blocks": 44,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N018",
+      "blocks": 70,
+      "p_blocks": 54,
+      "covered_p_blocks": 54,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N024",
+      "blocks": 62,
+      "p_blocks": 40,
+      "covered_p_blocks": 40,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N026",
+      "blocks": 71,
+      "p_blocks": 47,
+      "covered_p_blocks": 47,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N027",
+      "blocks": 61,
+      "p_blocks": 35,
+      "covered_p_blocks": 35,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N030",
+      "blocks": 57,
+      "p_blocks": 39,
+      "covered_p_blocks": 39,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N034",
+      "blocks": 70,
+      "p_blocks": 48,
+      "covered_p_blocks": 48,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N037",
+      "blocks": 34,
+      "p_blocks": 25,
+      "covered_p_blocks": 25,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N041",
+      "blocks": 46,
+      "p_blocks": 28,
+      "covered_p_blocks": 28,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N042",
+      "blocks": 51,
+      "p_blocks": 30,
+      "covered_p_blocks": 30,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N045",
+      "blocks": 65,
+      "p_blocks": 49,
+      "covered_p_blocks": 49,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N049",
+      "blocks": 44,
+      "p_blocks": 30,
+      "covered_p_blocks": 30,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N053",
+      "blocks": 47,
+      "p_blocks": 33,
+      "covered_p_blocks": 33,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N055",
+      "blocks": 145,
+      "p_blocks": 106,
+      "covered_p_blocks": 106,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N059",
+      "blocks": 86,
+      "p_blocks": 52,
+      "covered_p_blocks": 52,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N062",
+      "blocks": 60,
+      "p_blocks": 45,
+      "covered_p_blocks": 45,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N065",
+      "blocks": 94,
+      "p_blocks": 38,
+      "covered_p_blocks": 38,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N067",
+      "blocks": 238,
+      "p_blocks": 97,
+      "covered_p_blocks": 97,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N074",
+      "blocks": 143,
+      "p_blocks": 75,
+      "covered_p_blocks": 75,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N076",
+      "blocks": 74,
+      "p_blocks": 48,
+      "covered_p_blocks": 48,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N078",
+      "blocks": 69,
+      "p_blocks": 46,
+      "covered_p_blocks": 46,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N079",
+      "blocks": 91,
+      "p_blocks": 55,
+      "covered_p_blocks": 55,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N080",
+      "blocks": 84,
+      "p_blocks": 60,
+      "covered_p_blocks": 60,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N083",
+      "blocks": 68,
+      "p_blocks": 38,
+      "covered_p_blocks": 38,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N086",
+      "blocks": 96,
+      "p_blocks": 75,
+      "covered_p_blocks": 75,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N089",
+      "blocks": 114,
+      "p_blocks": 78,
+      "covered_p_blocks": 78,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N094",
+      "blocks": 79,
+      "p_blocks": 47,
+      "covered_p_blocks": 47,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N095",
+      "blocks": 79,
+      "p_blocks": 42,
+      "covered_p_blocks": 42,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N102",
+      "blocks": 94,
+      "p_blocks": 40,
+      "covered_p_blocks": 40,
+      "source_hash_matches": true
+    },
+    {
+      "study_id": "N105",
+      "blocks": 69,
+      "p_blocks": 41,
+      "covered_p_blocks": 41,
+      "source_hash_matches": true
+    }
+  ],
+  "what_this_checks": "Records and source hashes only; not independent reading-quality or scientific-correctness verification."
+}
