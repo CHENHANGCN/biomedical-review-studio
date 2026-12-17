@@ -1,0 +1,141 @@
+id	tags	action	keywords_en	card	deep
+A01	选题|失败归因|竞争解释|联合治疗	从旧疗法的不同失败原因切入，按各原因所需的验证证据比较组合策略	topic failure attribution alternative explanations combination therapy	analyses/group-a.md	
+A02	标志物|液体活检|临床决策|患者获益	依次核对检测、预后关联、决策改变和患者获益各有何种证据	biomarker liquid biopsy prognosis prediction clinical decision utility patient benefit	analyses/group-a.md	
+A03	技术比较|外部验证|队列|实施条件|图表分工	将资源清单移入表中，正文比较外部数据、使用场景与误判代价	technology comparison external validation cohort ai implementation tables	analyses/group-a.md	
+A04	跨尺度|相反结果|时间窗|局部与全身	从局部解释遗漏的反馈切入，核对矛盾结果的组织位置与观察阶段	scale systemic local feedback conflicting results timing	analyses/group-a.md	
+A05	家族综述|联合治疗|风险获益|证据分层	先按生物过程组织成员，再按治疗目标重排，纳入组合试验的终止原因	family combination therapy risks benefits trial termination	analyses/group-a.md	
+A06	分类框架|误分类|比较维度|指南边界	用旧分类的误判引出新维度，逐类比较交叉情形并交代建议的性质	classification misclassification overlap comparison guidelines	analyses/group-a.md	
+A07	双向作用|竞争解释|因果推断|比较表	固定分子性质，列表区分支持某一机制与多种机制均可解释的观察	bidirectional effects competing explanations causality comparison table	analyses/group-a.md	
+A08	靶点选择|机制转化|历史回顾|患者获益	仅保留改变靶点选择的历史转折，分别评价选择性与临床效果	target selectivity translation history clinical benefit	analyses/group-a.md	
+A09	家族综述|证据分层|机制图|跨疾病	用家族共性组织篇章，在图中标注物种和细胞例外，按证据多少分配篇幅	family evidence levels mechanism diagram exceptions cross disease	analyses/group-a.md	
+A10	单细胞|空间组学|细胞分类|功能验证|跨器官	由各器官的细胞状态提取共同维度，核对独立命名所需的功能证据	single cell spatial omics cell state classification functional validation tissue	analyses/group-a.md	
+B01	单细胞|多组学|技术比较|推断边界	以共同测量对象对齐方法，逐项说明新增信息来自直接观测还是推断	single cell multiomics multi omics technology comparison inference	analyses/group-b.md	
+B02	双向作用|阶段差异|代理指标|干预特异性	按病程阶段检查方向变化，再核实代理指标与干预能否指向同一过程	opposite effects disease stage proxy intervention specificity	analyses/group-b.md	
+B03	选题|分类框架|反例|预测验证	用旧概念解释不了的观察引出新分类，写清改名后哪些预测会改变	topic concept classification counterexample prediction	analyses/group-b.md	
+B04	状态转换|机制组织|测量局限|章节衔接	沿状态转换安排机制段，将测量限制放回争议处，以本节判断推进下节	state transition mechanism measurement limitations section transition	analyses/group-b.md	
+B05	模型比较|比较维度|证据分层|适用范围	按同一研究问题比较模型能回答的部分，注明初步验证与实际应用的距离	model comparison scope validation maturity organoids	analyses/group-b.md	
+B06	选题|技术比较|性能指标|证据可比性	找出单一指标漏掉的用途，核对平台数字是否来自相同测试条件	topic platform benchmark comparability performance technology	analyses/group-b.md	
+B07	跨学科|模型比较|证据互补|外推边界	让不同方法分别填补同一推理中的缺口，标明各模型能验证到哪一步	interdisciplinary complementary evidence model validation extrapolation	analyses/group-b.md	
+B08	机制转化|关联与因果|预测验证|临床决策	沿发现、功能、预测与决策逐段指出尚缺的证据，避免把关联写成获益	translation genetic association causality prediction clinical decision	analyses/group-b.md	
+B09	细胞通讯|空间组学|推断边界|功能验证	分列表达观察、通讯评分、空间共定位与功能验证，交代每次推断的假设	cell communication ligand receptor spatial omics colocalization inference functional validation	analyses/group-b.md	
+B10	跨学科|跨尺度|竞争解释|外推边界	先辨清群体和个体尺度，再用替代解释检验事后提出的理论	interdisciplinary population individual scale alternative explanation extrapolation	analyses/group-b.md	
+C01	跨疾病|单细胞|竞争解释|展望	用同一组问题逐病检验框架，结尾点明区分相似表型来源所需的信息	cross disease single cell competing explanations future directions	analyses/group-c.md	
+C02	相反结果|暴露定义|时间窗|竞争解释	先对齐暴露时长、环境与结局，再提出能区分相反结果的机制预测	conflicting results exposure duration timing mechanism hypotheses	analyses/group-c.md	
+C03	细胞分类|证据归属|比较表|测量局限	按位置、标记和测量方法重排证据，在表中保留其他可能的细胞来源	cell identity attribution measurement comparison table lineage	analyses/group-c.md	
+C04	发育过程|功能验证|证据分层|外推边界	按发育任务组织材料，分清表达、必要性、连接及行为结局的证据	development functional tasks necessity evidence levels extrapolation	analyses/group-c.md	
+C05	跨疾病|概念界定|测量局限|中介机制	对齐不同诊断下的构念和测量，再指出中介解释尚缺的干预证据	cross diagnostic construct measurement mediation intervention	analyses/group-c.md	
+C06	竞争解释|机制转化|暴露定义|时间窗	按暴露、部位与时程检查候选机制，写清新结果如何缩小旧假说的范围	competing mechanisms translation exposure timing repurposing	analyses/group-c.md	
+C07	相反结果|暴露定义|反向因果|比较表	列表对齐两类暴露、控制条件与测量时段，再单独讨论因果方向	conflicting studies exposure confounding reverse causality comparison table	analyses/group-c.md	
+C08	跨疾病|反例|机制图|推断边界	用一个反例检验共同模型的适用范围，图中区分推定顺序与已证实顺序	cross disease counterexample mechanism diagram inference sequence	analyses/group-c.md	
+C09	相反结果|人体证据|研究设计|时间窗|探索性分析	比较终生暴露、短期干预与病后测量的不同问题，限定探索性信号	human evidence study design conflicting results time horizon exploratory analysis	analyses/group-c.md	
+C10	风险获益|主次终点|阴性结果|临床决策	按患者目标取舍安排疗法比较，先交代主要终点，再解释次要信号	tradeoffs clinical decision primary secondary endpoint negative trial	analyses/group-c.md	
+D01	跨尺度|局部与全身|单细胞|推断边界	以全身风险和局部现象的差异提出问题，区分推算轨迹与实测谱系	systemic local scale single cell trajectory lineage inference	analyses/group-d.md	
+D02	机制特异性|竞争解释|跨疾病|证据分层	逐病检查标志与干预反应还支持哪些解释，让缺少特异证据之处可见	specificity competing explanations cross disease evidence levels	analyses/group-d.md	
+D03	预测模型|时间窗|临床决策|患者获益	先核对模型标签的时间窗，再把预测值、后续检查和结局分开评价	prediction model ai time window clinical decision utility outcomes	analyses/group-d.md	
+D04	技术比较|实施条件|依从性|患者获益	对照监测试验的随访与依从性，说明告警由谁处理及其对结果的影响	monitoring implementation adherence workflow patient benefit	analyses/group-d.md	
+D05	阈值|纵向轨迹|分类框架|图表注释	先交代阈值附近的测量误差，再用纵向轨迹区分同一时点的相似状态	threshold measurement error longitudinal trajectory classification figure legend	analyses/group-d.md	
+D06	共病|多学科|风险获益|指南边界	围绕相互冲突的患者需求对齐各学科意见，注明哪些建议尚缺直接比较	comorbidity multidisciplinary tradeoff expert opinion guideline	analyses/group-d.md	
+D07	流行病学|分母|证据可比性|趋势预测	对齐地域、观察期与分母，分开呈现实测、估算和有条件的预测	epidemiology denominator comparability trends forecast	analyses/group-d.md	
+D08	筛查|技术比较|实施条件|依从性|患者获益	把新检测放回既有筛查流程，比较增减步骤、后续处置与实际结局	screening technology comparison implementation adherence clinical benefit	analyses/group-d.md	
+D09	生命历程|横断面|纵向轨迹|分类框架	检查同一标签下的状态差异，辨明横断面年龄组对照能否支持个体轨迹	life course lifespan cross sectional longitudinal ageing trajectory classification	analyses/group-d.md	
+D10	反例|阶段差异|双向作用|比较表	把反例列入细胞状态、病程与结局的对照表，检验新增机制的解释力	counterexample disease stage opposite effects comparison matrix	analyses/group-d.md	
+N001	历史回顾|干预特异性|相反结果|章节衔接	用去除整个蛋白与抑制单项功能的结果差异解释旧模型为何需要修订	history intervention specificity conflicting results protein loss catalytic inhibition	learning-100/cards/N001.md	deep-reading-40-20261110/逐篇分析/N001.md
+N002	分类框架|标志物|测量混杂|展望	用器官特异和全身指标的取舍检验框架，把测量混杂写入验证计划	framework aging biomarker measurement confounding future validation	learning-100/cards/N002.md	deep-reading-40-20261110/逐篇分析/N002.md
+N003	跨尺度|贯穿案例|章节衔接|图表分工	以同一现象串联不同层次，交代每一层新增的解释，把基础概念放入图框	multiscale running example section transition figure box	learning-100/cards/N003.md	deep-reading-40-20261110/逐篇分析/N003.md
+N004	标志物|阈值|临床决策|筛查|患者获益	比较筛查、分型和监测的检测限，分别说明阳性与阴性结果能支持哪些决策	biomarker detection limit threshold clinical decision screening monitoring patient benefit	learning-100/cards/N004.md	
+N005	细胞分类|竞争解释|对照缺失|必要性与充分性	分开讨论标记、来源与功能，检查现有对照能否区分功能冗余与缺失	cell identity alternative explanations controls necessity sufficiency redundancy	learning-100/cards/N005.md	
+N006	双向作用|终点选择|时间窗|章节衔接	先说明局部与整体反应各测什么，再用剩余矛盾引出时间和位置差异	opposite effects feedback endpoints timing transition	learning-100/cards/N006.md	deep-reading-40-20261110/逐篇分析/N006.md
+N008	相反结果|对照缺失|终点选择|失败归因	逐项对齐样本构成和最终结局，写明缺少哪组对照使归因仍不确定	conflicting results missing control endpoint attribution	learning-100/cards/N008.md	deep-reading-40-20261110/逐篇分析/N008.md
+N009	标志物|预测验证|临床决策|主次终点	区分关联、预测与临床效用，主要终点未达时限定其他信号的含义	biomarker prediction clinical decision utility primary secondary endpoint	learning-100/cards/N009.md	
+N010	空间组学|推断边界|细胞通讯|标志物|临床决策	限定邻近和共表达能支持的通讯推断，再写空间发现简化为临床检测所需的验证	spatial omics inference cell communication proximity coexpression biomarker clinical decision	learning-100/cards/N010.md	deep-reading-40-20261110/逐篇分析/N010.md
+N011	细胞分类|功能验证|模型比较|时间顺序	按功能状态重排细胞分类，对照模型与时序，辨明标记和功能证据的差别	cell classification functional state model comparison temporal sequence	learning-100/cards/N011.md	deep-reading-40-20261110/逐篇分析/N011.md
+N012	暴露定义|亚组分析|阴性结果|图表注释	追踪来源和实际暴露，图题同时保留总体结果与亚组差异	exposure subgroup analysis null result figure caption	learning-100/cards/N012.md	deep-reading-40-20261110/逐篇分析/N012.md
+N013	读数解释|局部与全身|证据可比性|机制推断|队列	先交代读数代表的过程与受测人群，再判断不同研究能否支持同一机制	measurement interpretation flux systemic cohort comparability mechanism inference	learning-100/cards/N013.md	deep-reading-40-20261110/逐篇分析/N013.md
+N014	竞争解释|干预特异性|机制推断|测量局限	比较能分离结构缺失、催化失活和产物改变的证据，点明尚未测到的环节	alternative mechanisms intervention specificity causal inference measurement	learning-100/cards/N014.md	
+N015	终点选择|跨器官|竞争解释|反例	按组织功能选择终点，用未能逆转表型的结果检验其他解释	functional endpoint tissue alternative explanation failed rescue counterexample	learning-100/cards/N015.md	deep-reading-40-20261110/逐篇分析/N015.md
+N016	比较维度|外推边界|双向作用|证据分层	按共同条件比较不同对象，标明哪些情境未覆盖及模型证据与人体证据的距离	comparison context extrapolation opposing effects models human evidence	learning-100/cards/N016.md	
+N017	必要性与充分性|阴性结果|选择偏倚|章节衔接	检查仅纳入成功病例的偏倚，用同步未改善的终点引出另一解释	necessity sufficiency negative results selection bias discordant endpoints transition	learning-100/cards/N017.md	deep-reading-40-20261110/逐篇分析/N017.md
+N018	机制组织|比较维度|条件依赖|证据缺口	按参与者之间的关系组织机制，逐项标出直接观察和仍缺证据的环节	mechanism organization relationship comparison context evidence gap	learning-100/cards/N018.md	deep-reading-40-20261110/逐篇分析/N018.md
+N019	读数解释|竞争解释|测量混杂|证据互补	比较不同读数能区分的机制，并在解释结果时交代制样可能带来的偏差	readout competing mechanisms measurement confounding artifact complementary evidence	learning-100/cards/N019.md	
+N020	概念界定|相反结果|分类框架|机制组织	用同一改变在局部和整体中的反向结果检验分类，再讨论两类机制如何共存	definition opposite effects classification synthesis mechanism	learning-100/cards/N020.md	
+N022	对照缺失|模型比较|证据分层|失败归因	核对比较材料与模型是否一致，分别评价递送信号、功能作用和整体结局	missing control model comparison evidence levels delivery attribution	learning-100/cards/N022.md	
+N023	时间窗|证据可比性|分类框架|推断边界	分开同名不同剂型，按用药目的重排时点资料，区分记录与推测理由	timing formulation comparability classification inference chronotherapy	learning-100/cards/N023.md	
+N024	预测模型|外部验证|贯穿案例|失败归因	用同一案例展示两个模型为何可能同时偏离实测值，说明适用范围	prediction model ai external validation running example shared bias	learning-100/cards/N024.md	deep-reading-40-20261110/逐篇分析/N024.md
+N025	暴露定义|竞争解释|因果推断|风险获益	沿暴露来源分清检测与关联，保留多种解释并检查替代方案转移的风险	exposure competing explanations causality attribution tradeoffs	learning-100/cards/N025.md	
+N026	标志物|液体活检|临床决策|患者获益|阴性结果	围绕同一治疗决策比较分期不同的试验，区分风险预测、非劣效与实际获益	biomarker liquid biopsy clinical decision utility prediction noninferiority patient benefit trial	learning-100/cards/N026.md	deep-reading-40-20261110/逐篇分析/N026.md
+N027	标志物|队列|横断面|纵向轨迹|外部验证|证据可比性	核对横断面与纵向设计的差异、队列构成和效应单位，再比较指标的预测表现	biomarker cohort longitudinal cross sectional validation comparability effect size	learning-100/cards/N027.md	deep-reading-40-20261110/逐篇分析/N027.md
+N028	阴性结果|反例|预测验证|章节衔接	用后续阴性试验修订原解释，专门讨论中心框架无法涵盖的有效干预	negative trial counterexample prediction revision transition	learning-100/cards/N028.md	
+N029	预测模型|性能指标|技术比较|适用范围	在成功案例中同时保留输入要求、评价成本和功能代价，核对指标与任务是否一致	prediction model evaluation benchmark performance tradeoffs generalization	learning-100/cards/N029.md	
+N030	空间组学|空间转录组|推断边界|细胞通讯|技术比较|分辨率	对照标称与实际分辨率，分开写空间邻近、动态推断和功能验证	spatial omics transcriptomics resolution inference proximity cell communication validation	learning-100/cards/N030.md	deep-reading-40-20261110/逐篇分析/N030.md
+N031	技术比较|证据互补|读数解释|测量局限	按数据缺陷解释方法互补性，标明比较数字来自原始读数还是校正结果	technology comparison complementary methods raw corrected data measurement	learning-100/cards/N031.md	
+N033	技术比较|成像|分辨率|展望	从目标读数说明简单成像何时足够，将速度、深度和分辨率的取舍带入展望	imaging technology comparison resolution tradeoffs future directions	learning-100/cards/N033.md	
+N034	技术比较|测量混杂|因果推断|读数解释	先界定同单位下各自测到的量，再交代随干预同时变化的其他因素	measurement comparison confounding causal inference physical quantity	learning-100/cards/N034.md	deep-reading-40-20261110/逐篇分析/N034.md
+N035	性能指标|技术比较|相反结果|测量局限	用不同样本下的排名反转检查基准，在每步同时交代信息增益与损失	performance benchmark technology comparison rank reversal information loss	learning-100/cards/N035.md	
+N036	双向作用|条件依赖|章节衔接|机制转化	串联同一因素在不同背景下的相反作用，用段末小结引出待验的干预假设	opposite effects context dependency transition translation intervention hypothesis	learning-100/cards/N036.md	
+N037	相反结果|暴露定义|时间窗|证据缺口	逐项核对组织、暴露时长与模型差异，把仍无法解释的结果单列	conflicting results exposure duration model heterogeneity unresolved evidence gap	learning-100/cards/N037.md	deep-reading-40-20261110/逐篇分析/N037.md
+N038	历史回顾|状态转换|归因混杂|反例	用细胞状态和观察时点重审旧概念，保留同时影响其他对象的干预混杂	concept history cell state transition intervention confounding counterexample	learning-100/cards/N038.md	
+N039	跨器官|概念界定|状态转换|测量混杂	先界定状态，再跨组织比较共性和例外，讨论取样过程能否改变状态	tissue comparison operational definition state sampling bias	learning-100/cards/N039.md	
+N040	机制组织|竞争解释|双向作用|证据缺口	沿物质去向组织章节，对方向未定的环节并列解释和判别依据	mechanism organization competing explanations bidirectional flux evidence gap	learning-100/cards/N040.md	
+N041	跨器官|比较维度|反例|因果推断	让不同组织回答同一个功能问题，用答案间的差异界定因果解释的缺口	cross tissue comparison functional question counterexample causal inference	learning-100/cards/N041.md	deep-reading-40-20261110/逐篇分析/N041.md
+N042	选题|靶点选择|机制转化|失败归因|风险获益	从研究热度与实际进展的差距立题，分辨靶点依赖、组织暴露和耐受性问题	topic target dependency translation exposure failure attribution toxicity	learning-100/cards/N042.md	deep-reading-40-20261110/逐篇分析/N042.md
+N043	多靶点|联合治疗|归因混杂|竞争解释|临床决策|组合比较	比较多靶点策略时先说明联合方案中各成分的作用能否分辨，再讨论换药决策	multi target multitarget combination therapy comparison attribution confounding clinical decision	learning-100/cards/N043.md	
+N044	检测偏倚|时间顺序|竞争解释|非线性	分开事件发生、累积和被检出的时间，用非线性结果检验单向趋势解释	detection bias timing alternative explanations nonlinear trend	learning-100/cards/N044.md	
+N045	双向作用|模型比较|章节衔接|外推边界	用上一节未解的问题引出下一环节，注明效应转向时模型背景如何改变	opposite effects models section transition context extrapolation	learning-100/cards/N045.md	deep-reading-40-20261110/逐篇分析/N045.md
+N046	模型比较|测量混杂|功能验证|外推边界	按保留、丢失和额外引入的特征比较模型，再以功能证据限定解释	model comparison confounding functional validation extrapolation ageing	learning-100/cards/N046.md	
+N047	标志物|阈值|测量误差|临床决策|纵向轨迹|代理指标	按用途比较效应量和测量误差，把灰区、预设界值与前瞻验证联系起来	biomarker threshold measurement error clinical decision longitudinal validation	learning-100/cards/N047.md	
+N048	阶段差异|终点选择|代理指标|随访	按阶段比较报告者与随访长度，区分代理指标变化和主要临床结局	disease stage endpoint surrogate follow up reporter	learning-100/cards/N048.md	
+N049	局部与全身|暴露定义|竞争解释|功能验证	对照不同部位的实测暴露，检查数量变化和间接作用能否解释功能结果	local systemic exposure alternative explanations function validation	learning-100/cards/N049.md	deep-reading-40-20261110/逐篇分析/N049.md
+N050	相反结果|反例|跨物种|比较表	将同一对象的反例放在支持证据之后，跨物种表中留出未知项	opposite effects counterexample species comparison table unknowns	learning-100/cards/N050.md	
+N051	相反结果|模型比较|终点选择|机制图	在机制图旁列明模型和观察终点的差别，标出仍无法统一的结论	conflicting results model comparison endpoint mechanism diagram	learning-100/cards/N051.md	
+N052	跨疾病|状态转换|时间窗|失败归因|机制图	核对初始状态与干预时机，区分预防和逆转的证据，在图中保留未定路径	cross disease state transition timing prevention reversal attribution mechanism diagram	learning-100/cards/N052.md	
+N053	概念界定|读数解释|阴性结果|机制组织	从可分离的表型重划过程边界，将阳性与阴性读数各自放回对应环节	definition readout negative results mechanism organization phenotype	learning-100/cards/N053.md	deep-reading-40-20261110/逐篇分析/N053.md
+N054	阴性结果|失败归因|对照选择|历史回顾	以开放研究和盲法对照的差异发问，用同一问题回查新旧方案的条件	negative trial failure attribution open label blinded control history	learning-100/cards/N054.md	
+N055	跨器官|终点选择|失败归因|阴性结果	以共同问题比较各器官终点，分清试验因安全、招募还是疗效问题受限	cross organ endpoints negative trial failure recruitment safety efficacy	learning-100/cards/N055.md	deep-reading-40-20261110/逐篇分析/N055.md
+N056	竞争解释|模型比较|时间顺序|机制转化	按证据出现顺序重述机制演变，核对竞争解释是否来自不同模型前提	competing explanations model comparison chronology translation	learning-100/cards/N056.md	
+N057	双向作用|靶点选择|主次终点|阴性结果	用相反作用解释应用场景的选择，单列终止项目并保留未达标的主要终点	opposite effects target selection primary secondary endpoint trial termination	learning-100/cards/N057.md	
+N058	跨疾病|标志物|贯穿案例|外部验证|患者获益	从主案例提炼验证要求，再用迁移失败和指标改善却未获益的案例限定范围	cross disease biomarker running example external validation patient benefit	learning-100/cards/N058.md	
+N059	模型比较|时间窗|机制转化|实施条件	并列响应与未响应模型，把组织暴露和作用时程带入实际应用讨论	model comparison time window exposure translation implementation	learning-100/cards/N059.md	deep-reading-40-20261110/逐篇分析/N059.md
+N060	机制组织|局部与全身|读数解释|证据分层	按作用过程安排章节，分别追踪原物质与产物在不同部位的测量和推断	mechanism local systemic exposure measurement evidence levels inference	learning-100/cards/N060.md	
+N061	相反结果|阶段差异|机制组织|首尾呼应	把同一信号的反向结果分配到不同阶段，在应用段回到起初的机制问题	conflicting results stage mechanism organization conclusion	learning-100/cards/N061.md	
+N062	双向作用|直接与间接|终点选择|章节衔接	用症状和生物读数的分离引出反馈方向，分别说明直接作用与间接作用	bidirectional feedback direct indirect effects endpoints transition	learning-100/cards/N062.md	deep-reading-40-20261110/逐篇分析/N062.md
+N063	细胞分类|功能验证|推断边界|终点选择	用功能证据约束细胞命名，比较短期反应和持续性之间的取舍	cell classification lineage inference functional validation persistence tradeoff	learning-100/cards/N063.md	
+N064	选题|竞争解释|条件依赖|首尾呼应	从机制悖论切入，对齐来源和反应阶段，再让应用案例检验开篇假设	topic paradox alternative explanations context conclusion	learning-100/cards/N064.md	
+N065	必要性与充分性|反例|竞争解释|章节衔接	由去除某个环节后仍有反应的反例，引出并行解释并限定必要性判断	necessity sufficiency counterexample alternative pathway transition	learning-100/cards/N065.md	deep-reading-40-20261110/逐篇分析/N065.md
+N066	生命历程|队列|纵向轨迹|测量混杂|外部验证	沿生命历程梳理人群差异，跨队列比较时核对采样间隔、组织来源和测量方法	life course lifecourse lifespan cohort longitudinal age sampling confounding external validation	learning-100/cards/N066.md	
+N067	标志物|代理指标|功能验证|分母|首尾呼应	从实际功能倒推候选指标，核对归一化分母，并在结尾回应早先的验证缺口	biomarker surrogate endpoint function validation denominator normalization conclusion	learning-100/cards/N067.md	deep-reading-40-20261110/逐篇分析/N067.md
+N068	阶段差异|终点选择|阴性结果|人体证据	按基础状态和时序比较干预，把未改善的患者结局放在相应指标变化旁	stage timing endpoint negative results human evidence	learning-100/cards/N068.md	
+N069	竞争解释|分辨率|家族综述|功能验证	由反常观察引出新测量，说明其能分辨的对象层次，再回到功能检验	competing hypotheses resolution family functional validation measurement	learning-100/cards/N069.md	
+N070	概念界定|归因混杂|反例|阴性结果	用反例划定操作性定义，把难以分开的干预成分与阴性临床结局一并讨论	definition attribution confounding counterexample negative clinical results	learning-100/cards/N070.md	
+N071	联合治疗|单药对照|协同判断|模型比较|时间窗|组合比较	依据目标终点和观察窗口比较模型，指出缺少单药对照如何限制联合用药的协同判断	combination therapy monotherapy comparator synergy model comparison time window	learning-100/cards/N071.md	
+N072	多靶点|靶点选择|反例|外推边界	用反例核对双靶点命名与体内作用证据是否相符，交代物种、暴露和终点	multi target multitarget dual target counterexample mechanism extrapolation	learning-100/cards/N072.md	
+N073	多靶点|联合治疗|单药对照|协同判断|依从性|组合比较	区分单药多靶点与多药联合，逐一比较组合和各成分，审查协同依据与多臂试验代价	multi target multitarget combination therapy comparison component monotherapy control synergy adherence	learning-100/cards/N073.md	
+N074	复合终点|证据分层|机制图|外推边界	对照具体药物、人群与复合终点成分，分别讨论安全性、优效性和类别外推	composite endpoint safety superiority class effect mechanism diagram	learning-100/cards/N074.md	deep-reading-40-20261110/逐篇分析/N074.md
+N075	多组学|预测模型|外部验证|队列|增量价值	以单一数据来源为基准说明整合后的增益，交代对照构成和验证样本来源	multiomics machine learning ai prediction model external validation cohort incremental value	learning-100/cards/N075.md	
+N076	反例|机制推断|证据分层|外推边界	在分子变化与行为结局之间放入反例，再核对干预研究人群是否适用	counterexample mechanism inference behavioral outcome evidence extrapolation	learning-100/cards/N076.md	deep-reading-40-20261110/逐篇分析/N076.md
+N078	双向作用|竞争解释|间接比较|外推边界	用同一结构性质组织反向结果，在疗效比较前交代设计与比较对象的差别	opposite effects competing explanations indirect comparison extrapolation	learning-100/cards/N078.md	deep-reading-40-20261110/逐篇分析/N078.md
+N079	跨物种|时间窗|必要性与充分性|阴性结果	先对齐不同物种的时间坐标，用阴性结果区分诱发作用与背景依赖	species timing necessity sufficiency negative results circadian	learning-100/cards/N079.md	deep-reading-40-20261110/逐篇分析/N079.md
+N080	证据归属|风险获益|阴性结果|机制转化	追溯不同细胞来源的证据，讨论干预获益时同时审查对修复的代价	cell origin attribution benefit risk negative trial translation	learning-100/cards/N080.md	deep-reading-40-20261110/逐篇分析/N080.md
+N081	对照选择|临床决策|实施条件|外推边界	检查新策略的对照是否仍有代表性，保留地区差别与成本估算前提	comparator clinical decision implementation regional extrapolation cost	learning-100/cards/N081.md	
+N082	证据归属|阶段差异|反向因果|竞争解释	把细胞来源、阶段和位置写在推断处，列出其他来源与反向因果解释	source attribution stage location reverse causality alternative explanation	learning-100/cards/N082.md	
+N083	标志物|液体活检|临床决策|技术比较|外部验证	先界定检测要支持的决策，再按病因、病例阶段和对照组成拆解总体性能	biomarker liquid biopsy clinical decision technology comparison validation accuracy	learning-100/cards/N083.md	deep-reading-40-20261110/逐篇分析/N083.md
+N084	标志物|筛查|队列|纵向轨迹|依从性|临床决策	追踪同一检测从病例对照到纵向验证的表现，并把依从性纳入筛查方案比较	biomarker screening cohort longitudinal case control validation clinical decision adherence	learning-100/cards/N084.md	
+N085	模型比较|预测验证|测量混杂|外推边界	对齐组成、维持时间和批间差异，分别评价表型再现和人体疗效预测	model comparison validation batch variation phenotype prediction extrapolation	learning-100/cards/N085.md	
+N086	相反结果|主次终点|阴性结果|实施条件|首尾呼应	对齐冲突试验的盲法、人群和主要终点，让后续试验检验早期次要信号	conflicting trials primary secondary endpoints negative results implementation conclusion	learning-100/cards/N086.md	deep-reading-40-20261110/逐篇分析/N086.md
+N087	概念界定|技术比较|读数解释|阴性结果	用小型数值例子区分未检出与低于定量限，按完整检测流程比较结果	definition assay comparison measurement detection quantification negative results	learning-100/cards/N087.md	
+N088	标志物|联合治疗|协同判断|亚组分析|交互作用|患者获益	用标志物变化与患者获益不一致的反例检验推论，分别核对亚组交互和联合治疗的协同证据	biomarker combination therapy synergy subgroup interaction patient benefit	learning-100/cards/N088.md	
+N089	双向作用|时间窗|条件依赖|章节衔接	先按强度和时程解释方向差异，再用仍未解释的反例引入背景因素	opposite effects intensity duration context transition counterexample	learning-100/cards/N089.md	deep-reading-40-20261110/逐篇分析/N089.md
+N090	阴性结果|失败归因|竞争解释|人体证据	用人体测量重审选靶前提，阴性试验后并列靶点判断和递送环节的解释	negative trial failure attribution competing explanations human evidence	learning-100/cards/N090.md	
+N091	预测模型|临床决策|患者获益|外部验证	将模型表现接到具体行动，检查外部人群中的误判及实施后的患者结局	prediction model clinical decision utility outcomes external validation	learning-100/cards/N091.md	
+N092	预测模型|实施条件|反例|技术比较	比较模型单独表现与实际人机协作结果，交代数据质量和使用流程的影响	ai model human collaboration implementation workflow counterexample outcomes	learning-100/cards/N092.md	
+N093	共病|阶段差异|复合终点|亚组分析|证据分层	拆开复合终点指出主要贡献来自哪一项，区分专门试验、事后亚组和登记资料	comorbidity stage composite endpoint component post hoc subgroup registry	learning-100/cards/N093.md	
+N094	时间窗|相反结果|跨物种|证据可比性	分开发病、测量和干预时间，核对各研究和物种使用的时间坐标	timing conflicting results species comparability onset measurement intervention	learning-100/cards/N094.md	deep-reading-40-20261110/逐篇分析/N094.md
+N095	暴露定义|机制组织|代理指标|患者获益	沿起点、传递和效应串联机制，分层报告暴露下降、代理指标与长期结局	exposure mechanism organization surrogate endpoint long term outcomes	learning-100/cards/N095.md	deep-reading-40-20261110/逐篇分析/N095.md
+N096	流行病学|亚组分析|实施条件|证据缺口	将群体均值拆到来源地与亚群，明确资料空缺并为实施建议指定可测结局	epidemiology population subgroup implementation outcomes data gap	learning-100/cards/N096.md	
+N097	儿科|发育过程|终点选择|组间比较|外推边界	按年龄和家庭条件限定结局，区分干预组前后变化与组间差异	pediatric paediatric development endpoint between group comparison extrapolation	learning-100/cards/N097.md	
+N098	反例|临床决策|联合治疗|归因混杂	用反例校正诊断分类，并在各项建议旁交代合并治疗与缺少对照造成的归因限制	counterexample diagnosis clinical decision combination therapy attribution confounding	learning-100/cards/N098.md	
+N100	儿科|阈值|外推边界|代理指标|比较表	逐项解释成人阈值移用于儿童的校准需求，在表中并列生理效应与患者结局	pediatric paediatric threshold calibration extrapolation surrogate endpoint comparison table	learning-100/cards/N100.md	
+N101	队列|选择偏倚|检测偏倚|证据可比性	核对转诊队列与目标人群的差别，比较前交代研究年代、分层和方案构成	referral cohort selection bias detection bias generalizability comparability	learning-100/cards/N101.md	
+N102	读数解释|技术比较|分辨率|机制推断	分清相对富集、绝对数量与干预效应，先交代定量前提再比较分辨率	readout measurement technology comparison resolution relative absolute inference	learning-100/cards/N102.md	deep-reading-40-20261110/逐篇分析/N102.md
+N103	技术比较|成像|证据互补|读数解释	用同一过程串联成像案例，逐项解释不同读数能定位哪个环节	technology comparison imaging complementary evidence readout	learning-100/cards/N103.md	
+N104	跨疾病|相反结果|干预特异性|时间窗	沿同一机制在两病中的相反结局展开，在关键证据旁标明细胞与时间限制	cross disease opposite effects intervention specificity timing	learning-100/cards/N104.md	
+N105	预测模型|临床决策|亚组分析|患者获益|贯穿案例	用同一案例区分基线风险、治疗效应估计与决策收益，限定事后亚组的解释	prediction risk model individual treatment effect clinical decision utility subgroup patient benefit running example	learning-100/cards/N105.md	deep-reading-40-20261110/逐篇分析/N105.md

@@ -20,6 +20,8 @@ Start with the materials you have. Specify the target section, output language, 
 
 ## Install in Codex
 
+[Download the v6.1 skill package](https://github.com/CHENHANGCN/biomedical-review-studio/releases/tag/v6.1). Select `biomedical-review-studio_20261217_v6.1.zip` under Assets, extract it, and place the entire `biomedical-review-studio` folder in your skills directory.
+
 Use a Codex environment with local skill support and access to your manuscript files. Literature searches require the host's search tools and access to the relevant sources. Isolated reviewer contexts require multi-agent support.
 
 ### Ask the skill installer
@@ -30,7 +32,7 @@ Paste this request into Codex where `$skill-installer` is available.
 $skill-installer Install the skill from
 https://github.com/CHENHANGCN/biomedical-review-studio
 The skill is at the repository root. Use biomedical-review-studio
-as the installed folder name and include its references, assets, and agents folders.
+as the installed folder name and include its references, scripts, assets, agents, and corpus folders.
 For the installer script, pass --path . --name biomedical-review-studio.
 ```
 
@@ -52,7 +54,7 @@ mkdir -p "$HOME/.agents/skills"
 git clone https://github.com/CHENHANGCN/biomedical-review-studio.git "$HOME/.agents/skills/biomedical-review-studio"
 ```
 
-Keep `SKILL.md`, `references/`, `assets/`, and `agents/` together. If the skill is already installed, update that installation in its existing location. For an installation created with `git clone`, run `git pull --ff-only` inside its folder after reviewing any local edits.
+Keep `SKILL.md`, `references/`, `scripts/`, `assets/`, `agents/`, and `corpus/` together. If the skill is already installed, update that installation in its existing location. For an installation created with `git clone`, run `git pull --ff-only` inside its folder after reviewing any local edits.
 
 Invoke `$biomedical-review-studio` in Codex, or select the skill through your client's skill selector. If a newly installed skill does not appear, restart the client. [Codex skill documentation](https://learn.chatgpt.com/docs/build-skills)
 
@@ -129,7 +131,11 @@ biomedical-review-studio/
 ├── agents/
 │   └── openai.yaml
 ├── assets/
+│   ├── claims.tsv
+│   ├── sources.tsv
 │   └── workbench.md
+├── corpus/
+├── scripts/
 └── references/
     ├── topic-architect.md
     ├── scientific-editor.md
@@ -140,7 +146,7 @@ biomedical-review-studio/
     ├── study-selection-example.md
     ├── synthesis-check.md
     ├── skill-evaluation.md
-    └── … reading records and additional guidance
+    └── … additional writing and verification guides
 ```
 
 | Read this | For |
@@ -154,7 +160,7 @@ biomedical-review-studio/
 | [Skill evaluation](references/skill-evaluation.md) | Comparing actual writing outcomes under defined conditions |
 | [Workbench](assets/workbench.md) | Optional working templates |
 
-The reading records cover an initial 40-review collection, an additional 100 reviews across 30 journals, and three focused readings recorded on December 1, 2026. The later close reading of 40 papers uses a subset of the 100-review collection. These resources provide writing examples and method analyses. Their source coverage and limitations are documented in the corpus guide. [Learning corpus](references/learning-corpus.md)
+Drafting starts with a scientific question. Findings guide the next search, the outline, and the order of paragraphs. The optional `corpus/` folder contains reading notes on 140 reviews and additional focused readings. See the [corpus guide](references/learning-corpus.md) for coverage and limitations.
 
 ## Scope and scientific responsibility
 

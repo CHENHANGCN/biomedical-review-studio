@@ -20,6 +20,8 @@
 
 ## 在 Codex 中安装
 
+[下载 v6.1 技能包](https://github.com/CHENHANGCN/biomedical-review-studio/releases/tag/v6.1)。在发布页的 Assets 下选择 `biomedical-review-studio_20261217_v6.1.zip`，解压后将整个 `biomedical-review-studio` 文件夹放入技能目录。
+
 使用支持本地技能的 Codex 环境，并允许其读取本次需要处理的稿件。文献检索依赖宿主提供的搜索工具及原始来源访问条件，隔离审稿依赖多代理能力。
 
 ### 通过技能安装器安装
@@ -30,7 +32,7 @@
 $skill-installer 请从以下仓库安装技能
 https://github.com/CHENHANGCN/biomedical-review-studio
 技能位于仓库根目录，安装目录名使用 biomedical-review-studio，
-完整保留 references、assets 和 agents 文件夹。
+完整保留 references、scripts、assets、agents 和 corpus 文件夹。
 调用安装脚本时传入 --path . --name biomedical-review-studio。
 ```
 
@@ -52,7 +54,7 @@ mkdir -p "$HOME/.agents/skills"
 git clone https://github.com/CHENHANGCN/biomedical-review-studio.git "$HOME/.agents/skills/biomedical-review-studio"
 ```
 
-保留 `SKILL.md`、`references/`、`assets/` 和 `agents/` 的相对位置。已经安装该技能时，在原安装位置更新。通过 `git clone` 安装的版本，可以先检查本地改动，再在该目录中执行 `git pull --ff-only`。
+保留 `SKILL.md`、`references/`、`scripts/`、`assets/`、`agents/` 和 `corpus/` 的相对位置。已经安装该技能时，在原安装位置更新。通过 `git clone` 安装的版本，可以先检查本地改动，再在该目录中执行 `git pull --ff-only`。
 
 在 Codex 中通过 `$biomedical-review-studio` 调用，或在所用客户端的技能选择器中选中它。新安装的技能若尚未出现，可重启客户端。 [Codex 技能文档](https://learn.chatgpt.com/docs/build-skills)
 
@@ -125,7 +127,11 @@ biomedical-review-studio/
 ├── agents/
 │   └── openai.yaml
 ├── assets/
+│   ├── claims.tsv
+│   ├── sources.tsv
 │   └── workbench.md
+├── corpus/
+├── scripts/
 └── references/
     ├── topic-architect.md
     ├── scientific-editor.md
@@ -136,7 +142,7 @@ biomedical-review-studio/
     ├── study-selection-example.md
     ├── synthesis-check.md
     ├── skill-evaluation.md
-    └── … 阅读记录及其他指导文件
+    └── … 其他写作与核查说明
 ```
 
 | 文件 | 阅读目的 |
@@ -150,7 +156,7 @@ biomedical-review-studio/
 | [技能效果对照](references/skill-evaluation.md) | 在明确条件下比较实际成文效果 |
 | [工作底稿](assets/workbench.md) | 按需使用内部工作模板 |
 
-学习记录包括原有 40 篇综述、跨 30 种期刊新增的 100 篇综述，以及 2026 年 12 月 1 日记录的 3 篇定向补读。后续 40 篇深读取自新增的 100 篇。资料用于写作方法分析与范例选择，实际访问范围和限制记录在对应入口中。 [学习资料入口](references/learning-corpus.md)
+起草时先确定科学问题，再用研究结果调整检索、提纲和段落。历史阅读记录单独保存在 `corpus/`，供按需查阅。两批学习资料共含 140 篇综述，另有定向补读。[学习资料入口](references/learning-corpus.md)记录了阅读范围和限制。
 
 ## 适用范围与学术责任
 

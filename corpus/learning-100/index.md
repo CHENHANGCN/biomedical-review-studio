@@ -4,7 +4,7 @@
 
 正文获取缺失：0篇。主样本覆盖388个阅读分块；另有3篇完整阅读的补充材料和2篇只作类型筛查，均不计入100篇。
 
-[方法与限制](method.md) · [期刊指标](journal-metrics.md) · [原文及局部读取限制](access-status.md) · [排除与替补](exclusions.json) · [跨期刊写作决策](../cross-journal-writing.md)
+[方法与限制](method.md) · [期刊指标](journal-metrics.md) · [原文及局部读取限制](access-status.md) · [排除与替补](exclusions.json) · [跨期刊写作决策](../../references/cross-journal-writing.md)
 
 | ID | 期刊 | 年份 | 文章及分析卡 | DOI |
 |---|---|---:|---|---|
