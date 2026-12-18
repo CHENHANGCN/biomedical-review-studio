@@ -50,4 +50,4 @@
 
 ## 语料目录说明
 
-技能根目录 `corpus/` 下的 `learning-100/`、`deep-reading-40-20261110/`、`deep-reading-20261110/`、`analyses/` 及 `corpus*.json` 是历史学习与审计记录，体量较大，学习和追溯时可按[任务索引](cards.md)取用个别文件。新增卡片同步维护 `corpus/task-index.tsv` 中唯一 ID、标签、具体写作动作和有效相对路径。查操作规范限定 `references/`，不用医学词全库匹配来代替事实检索。这些目录内部互相引用，移动或改名前须同步更新 writing-transfer、learning-corpus、cross-journal-writing、writing-principles 等文件中的链接。若计划对外分享本技能，先检查其中是否含有成段的原文摘录。
+技能根目录 `corpus/` 下的 `learning-100/`、`deep-reading-40-20261110/`、`deep-reading-20261110/`、`analyses/` 及 `corpus*.json` 是历史学习与审计记录，体量较大，学习和追溯时可按[任务索引](cards.md)取用个别文件。新增遮蔽练习按[练习与对照](skill-evaluation.md)保存，区分开发题与检验题。新增卡片同步维护 `corpus/task-index.tsv` 中唯一 ID、标签、具体写作动作和有效相对路径。查操作规范限定 `references/`，不用医学词全库匹配来代替事实检索。这些目录内部互相引用，移动或改名前须同步更新 writing-transfer、learning-corpus、cross-journal-writing、writing-principles 等文件中的链接。若计划对外分享本技能，先检查其中是否含有成段的原文摘录。

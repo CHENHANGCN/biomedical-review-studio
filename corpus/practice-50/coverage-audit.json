@@ -1,0 +1,27 @@
+{
+  "reviews": 50,
+  "journals": 16,
+  "by_journal": {
+    "Nature Reviews Cardiology": 2,
+    "Nature Reviews Nephrology": 1,
+    "Nature Reviews Endocrinology": 2,
+    "Nature Reviews Rheumatology": 3,
+    "Nature Reviews Clinical Oncology": 1,
+    "Nature Reviews Neuroscience": 2,
+    "Nature Reviews Immunology": 3,
+    "Nature Reviews Drug Discovery": 1,
+    "J Clin Invest": 8,
+    "Circulation": 2,
+    "Eur Heart J": 6,
+    "Annu Rev Med": 7,
+    "N Engl J Med": 2,
+    "Lancet": 1,
+    "JAMA": 7,
+    "Blood": 2
+  },
+  "draft_sources": 104,
+  "used_records": 111,
+  "blocks": 2436,
+  "stage_records": 150,
+  "old_matches": 0
+}

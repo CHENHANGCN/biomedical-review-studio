@@ -139,3 +139,53 @@ N102	读数解释|技术比较|分辨率|机制推断	分清相对富集、绝�
 N103	技术比较|成像|证据互补|读数解释	用同一过程串联成像案例，逐项解释不同读数能定位哪个环节	technology comparison imaging complementary evidence readout	learning-100/cards/N103.md	
 N104	跨疾病|相反结果|干预特异性|时间窗	沿同一机制在两病中的相反结局展开，在关键证据旁标明细胞与时间限制	cross disease opposite effects intervention specificity timing	learning-100/cards/N104.md	
 N105	预测模型|临床决策|亚组分析|患者获益|贯穿案例	用同一案例区分基线风险、治疗效应估计与决策收益，限定事后亚组的解释	prediction risk model individual treatment effect clinical decision utility subgroup patient benefit running example	learning-100/cards/N105.md	deep-reading-40-20261110/逐篇分析/N105.md
+X001	共同原因|模型比较|因果解释	用一个尚未排除的解释引出下一项研究，再指出该研究仍保留的混杂因素。	causality models interpretation	practice-50/X001.md	practice-50/X001.md
+X002	观察机会|多重分母|反例位置	依次写出谁被观察、谁知道结果、谁进入下一步。	denominator counterexample outcome	practice-50/X002.md	practice-50/X002.md
+X003	技术取舍|可用性|口径差异	追踪解决一个问题后新增的工作，再用实际使用记录检验收益。	selection	practice-50/X003.md	practice-50/X003.md
+X004	时序错位|双向调节|观察窗口	把自然起点、干预时点和取样窗口写在同一条时间线上。	time timing intervention regulation	practice-50/X004.md	practice-50/X004.md
+X005	竞争解释|分期变化|隐匿人群	引入不同取样来源说明可能被漏看的对象，并交代两种比例为何不能换算。	interpretation	practice-50/X005.md	practice-50/X005.md
+X006	标志与机制|干预对象|阴性结果	对照两次干预实际改变的对象，说明哪种解释仍然成立。	comparison mechanism marker intervention negative outcome interpretation	practice-50/X006.md	practice-50/X006.md
+X007	暴露时长|反向预测|选择偏倚	对照每个预测最早可被检验的时点与实际观察终点。	endpoint comparison timing prediction selection	practice-50/X007.md	practice-50/X007.md
+X008	部位差异|表面矛盾|功能推断	把增减各自对应的测量对象写全，再决定是否需要解释冲突。	measurement function interpretation	practice-50/X008.md	practice-50/X008.md
+X009	分母变化|随访起点|治疗归因	在每个比例旁写明哪些人从什么时候开始被观察。	denominator	practice-50/X009.md	practice-50/X009.md
+X010	结构与功能|替代路径|跨模型推理	将完整系统中的现象提前，注明分离后的观察只能解释哪一段。	function models interpretation	practice-50/X010.md	practice-50/X010.md
+X011	原因与后果|无症状对照|起始与维持	用具备前提却未发生结局的人群提出尚缺的解释。	comparison interpretation	practice-50/X011.md	practice-50/X011.md
+X012	时间窗口|预测外推|结局区分	把指标何时测得和结局何时发生写在一起，再判断是否足够提前。	time prediction	practice-50/X012.md	practice-50/X012.md
+X013	保留功能|状态误认|转述校核	用能完成的动作检验标签是否过强，再写还需比较什么。	function	practice-50/X013.md	practice-50/X013.md
+X014	机制断点|反例安排|跨模型推断	用效应消失又恢复的对照，定位信号从出现到生效之间缺少的条件。	comparison mechanism counterexample models	practice-50/X014.md	practice-50/X014.md
+X015	预测用途|指标方向|反例安排	写出一个预测完全正确却仍会选错对象的情形，再确定下一步验证什么。	counterexample prediction	practice-50/X015.md	practice-50/X015.md
+X016	反馈关系|表型拆分|反例安排	用部分特征缺席的实例限定前文机制能解释的范围。	mechanism counterexample interpretation	practice-50/X016.md	practice-50/X016.md
+X017	标志物特异性|因果归属|临床外推	先核实信号由谁产生，再查信号消失是否代表该对象消失。	marker causality	practice-50/X017.md	practice-50/X017.md
+X018	亚型分工|异常来源|疗效预测	将每个成员与实际改变的结局配对，核对临床研究检验了哪一对。	prediction	practice-50/X018.md	practice-50/X018.md
+X019	反例|跨物种|时间窗	先写病理与表现分离者，再选择能辨认保留功能的任务	time counterexample function selection	practice-50/X019.md	practice-50/X019.md
+X020	比值解释|群体异质性|尺度转换	分别写出比值的两项如何变化，再检验局部例子能否代表总体。	interpretation	practice-50/X020.md	practice-50/X020.md
+X021	幸存者选择|终点错位|代偿解释	交换观察起点与结局，检查两个问题是否仍由同一批资料回答。	endpoint selection interpretation	practice-50/X021.md	practice-50/X021.md
+X022	终点分离|机制整合|首尾呼应	在开头给出两项指标走势不一致的情形，逐段核对各自得到多少解释。	endpoint mechanism interpretation	practice-50/X022.md	practice-50/X022.md
+X023	机制转化|预测标志物|分层	验证患者分组能否重现模型里实际改变的状态	mechanism subgroup stratification marker prediction models	practice-50/X023.md	practice-50/X023.md
+X024	分类一致性|测量误差|代理指标	并列各法检出、至少一法检出与共同检出的人数。	measurement	practice-50/X024.md	practice-50/X024.md
+X025	动态平衡|机制归因|时间窗	用早期累计量和终末储量区分从未变化与重新达平衡	time mechanism	practice-50/X025.md	practice-50/X025.md
+X026	因果推断|方法教学|药物靶点	把假设放回依赖它的效应量，指出失效时要改变的解释	causality limits interpretation	practice-50/X026.md	practice-50/X026.md
+X027	等效比较|跨试验推断|替代终点	写清哪一项被保持相当，换到下一项研究时重新指出对照是谁。	endpoint comparison trial	practice-50/X027.md	practice-50/X027.md
+X028	复合终点|服务可及性|群体错配	拆开复合结果，写明究竟哪一项发生了差异。	endpoint outcome	practice-50/X028.md	practice-50/X028.md
+X029	连续治疗|条件入组|分母	找出下一次随机之前已经发生的选择，恢复未进入的人群	denominator selection	practice-50/X029.md	practice-50/X029.md
+X030	入组途径|累积风险|增量预测	让风险数字紧跟对应人群与估计年限，另列实际观察到的事件数。	prediction	practice-50/X030.md	practice-50/X030.md
+X031	净变化|机制归因|联合治疗	区分能观察到的总量与想解释的速率，指明还需保持哪项条件相同。	mechanism interpretation	practice-50/X031.md	practice-50/X031.md
+X032	指标互补|人群异质性|替代终点	先说明常用测量会漏掉什么，再用组内比较解释补充测量的价值和局限。	endpoint measurement interpretation	practice-50/X032.md	practice-50/X032.md
+X033	替代终点|监管决策|临床意义	复原作出决定时实际接受的终点，再问谁仍缺哪一种结果	endpoint decision outcome	practice-50/X033.md	practice-50/X033.md
+X034	阴性结果|方案选择|分母不同	先指出原报告缺什么，再说明各项比较统计的是发现次数还是受益人数。	denominator negative outcome selection	practice-50/X034.md	practice-50/X034.md
+X035	亚组|患者偏好|可改善空间	从入组时的症状负担追查总体平均值与亚组线索为何不同	synthesis	practice-50/X035.md	practice-50/X035.md
+X036	经典解释|功能分离|测量含义	找出传统指标未变而功能已变的例子，分别写出新指标测到了什么。	measurement function interpretation	practice-50/X036.md	practice-50/X036.md
+X037	条件概率|分母变化|群体与个体	先写谁手里已有哪些信息，再区分每次测量和每名受试者的风险。	denominator measurement	practice-50/X037.md	practice-50/X037.md
+X038	分母变动|治疗阶段|绝对表述	把后续比例改写为起初多少人、到时还剩多少人。	denominator stage	practice-50/X038.md	practice-50/X038.md
+X039	复合终点|时间窗口|比较对象	逐项写出两组保留的共同干预、改变的部分和开始计数的时间。	endpoint time intervention	practice-50/X039.md	practice-50/X039.md
+X040	功能判据|时间顺序|模型衔接	先指出两项观察之间还缺哪种能力的检验，再引出后一个模型。	time function models	practice-50/X040.md	practice-50/X040.md
+X041	复合结局|时间趋势|分母	分开组成项的变化速度，辨认哪些对象跨过分类界值	time denominator	practice-50/X041.md	practice-50/X041.md
+X042	决策门槛|交叉治疗|量表口径	将两组都得到的措施先写出来，再点明多加了什么。	decision	practice-50/X042.md	practice-50/X042.md
+X043	决策顺序|绝对风险|预测范围	给出同一时段的另一项结局，防止把一项低风险读成总体低风险。	decision prediction	practice-50/X043.md	practice-50/X043.md
+X044	多次随访|同类外推|间接比较	逐个标清估计值所属的分析时间与人群，避免把几次更新写成同一次观察。	time	practice-50/X044.md	practice-50/X044.md
+X045	个体重合|症状代偿|疗程校对	分开报告各自达标与同时达标的人数，保留测量时点。	timing measurement overlap	practice-50/X045.md	practice-50/X045.md
+X046	分母变化|趋势分歧|筛查与诊断	把两个时点的差值和全期估计并列核对，暂缓归因。	timing denominator	practice-50/X046.md	practice-50/X046.md
+X047	液体活检|临床决策|时间窗	按结果返回时仍可选择的行动区分研究问题	time decision outcome selection	practice-50/X047.md	practice-50/X047.md
+X048	监测|干预时机|随机分配	比较状态变化和反馈频率，核清同一试验究竟随机了哪一步	intervention trial	practice-50/X048.md	practice-50/X048.md
+X049	选择偏倚|小样本|跨人群借鉴	借邻近人群解释选择过程，保留原人群自己的分母和结局。	denominator selection interpretation	practice-50/X049.md	practice-50/X049.md
+X050	测量层|分层|机制解释	将能否检出和阳性对象内部的梯度分开解释	mechanism stratification measurement interpretation	practice-50/X050.md	practice-50/X050.md

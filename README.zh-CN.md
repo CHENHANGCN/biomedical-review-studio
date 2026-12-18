@@ -18,9 +18,13 @@
 
 可以从现有材料开始，说明需要处理的章节、输出语言和交付内容。若需要细查论断或图表，请提供相应全文与图像。
 
+## v7.1 更新
+
+拿到宽泛的主题后，先比较不同问题会引向哪些检索方向，再寻找能区分几种解释的研究。加入新证据时，先重写最影响结论的比较。复核者先对照来源阅读新稿，再查看旧稿，检查仍然成立的关键解释有没有丢失。[查看综合判断的核对方法](references/synthesis-check.md)
+
 ## 在 Codex 中安装
 
-[下载 v6.1 技能包](https://github.com/CHENHANGCN/biomedical-review-studio/releases/tag/v6.1)。在发布页的 Assets 下选择 `biomedical-review-studio_20261217_v6.1.zip`，解压后将整个 `biomedical-review-studio` 文件夹放入技能目录。
+[下载 v7.1 技能包](https://github.com/CHENHANGCN/biomedical-review-studio/releases/download/v7.1/biomedical-review-studio-v7.1.zip)。解压后，将整个 `biomedical-review-studio` 文件夹放入技能目录。校验值和升级说明见[发布页](https://github.com/CHENHANGCN/biomedical-review-studio/releases/tag/v7.1)。
 
 使用支持本地技能的 Codex 环境，并允许其读取本次需要处理的稿件。文献检索依赖宿主提供的搜索工具及原始来源访问条件，隔离审稿依赖多代理能力。
 
@@ -156,7 +160,7 @@ biomedical-review-studio/
 | [技能效果对照](references/skill-evaluation.md) | 在明确条件下比较实际成文效果 |
 | [工作底稿](assets/workbench.md) | 按需使用内部工作模板 |
 
-起草时先确定科学问题，再用研究结果调整检索、提纲和段落。历史阅读记录单独保存在 `corpus/`，供按需查阅。两批学习资料共含 140 篇综述，另有定向补读。[学习资料入口](references/learning-corpus.md)记录了阅读范围和限制。
+起草从当前问题和研究材料出发。供按需查阅的 `corpus/` 收录了原有 140 篇综述的阅读记录、定向补读和[新增的 50 篇写作练习](corpus/practice-50/index.md)。每份练习均保留独立试写、对读和重写过程。[学习资料入口](references/learning-corpus.md)记录了阅读范围与限制。
 
 ## 适用范围与学术责任
 

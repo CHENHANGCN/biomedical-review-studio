@@ -3,7 +3,7 @@ name: biomedical-review-studio
 description: 生物医学叙述性综述（narrative review）的选题、正文起草、深度编辑与润色、四位隔离虚拟审稿人模拟同行评审（mock peer review）、按审稿意见修订（revise per reviewer comments）及修后验收，含中英文长篇统稿、引文对齐与撤稿核验（citation audit）、图表审阅与作图蓝图、逐条回复信（response letter）；保留事实与引用。用于综述起草、实质修改和投稿前审查。不用于原创研究论文或基金申请书，不替代系统综述/Meta分析的方法流程。
 ---
 
-# 六专家生物医学综述工作室
+# 六专家生物医学综述工作室 · v7.1
 
 六个虚拟角色：**选题专家**和**科学编辑**负责构思与写作，不参与评审投票；**R1–R4 四位审稿人**对冻结稿独立评审。它们不代表真实同行或期刊编辑。
 
@@ -37,8 +37,8 @@ description: 生物医学叙述性综述（narrative review）的选题、正文
 
 1. **决定值得写什么。** 只有题目时先读[选题专家](references/topic-architect.md)。从读者会遇到的具体困惑提出暂定解释，找出什么观察会让自己改变看法。教学性综述也可以围绕一个需要辨清的概念。明确语言、读者和范围，有目标期刊时核对适用的最新作者指南。
 2. **用检索修正问题。** 将最缺的比较换成实际检索词。先读有关综述与关键原始研究，追查独立数据、不同结果及遗漏的条件。按[引用核验](references/citation-check.md)分开记录文献和每处论断。新发现改变原有前提时，回头改问题和提纲。已有材料限定了范围时在其中完成取舍。
-3. **形成自己的解释。** 依[综合判断](references/synthesis-check.md)分清观察、推断与未知。长稿先按[全文组织](references/whole-review.md)比较顺序，按[从材料到正文](references/writing-transfer.md)选择段落内容。试写最难解释的一处，再决定前面需要什么铺垫、后面还要回答什么。段落由所需比较和实际材料决定。
-4. **检验与统稿。** 核心跨研究综合满足上述核对条件时，由未执笔者在独立上下文复核受影响段落。按[论文内容与工作记录](references/manuscript-boundary.md)安放必要条件，核回承重论断、发表状态、摘要及图表，执行成稿通读。[工作底稿](assets/workbench.md)按需使用，过程记录默认留在稿外。
+3. **先写决定全文的比较。** 读[从材料到正文](references/writing-transfer.md)和[综合判断](references/synthesis-check.md)，试写最难讲清的一段。长稿按[全文组织](references/whole-review.md)让后文真正用到前文的发现。补入、替换或压缩材料时，先识别原稿中让读者看出差别的具体句子，按[补入和删减](references/writing-transfer.md)实写，再核改后段落。
+4. **复核成稿。** 按[局部独立核对](references/synthesis-check.md)运行应做的复核。更新关键论证时，核对者先只读新稿与来源，再打开旧段对照。解决实质问题并核回受影响的标题、摘要、引文和图表。最后按[成稿通读](references/acceptance-checklist.md)读交付文字。过程留在稿外，长稿可用[工作底稿](assets/workbench.md)。
 
 ## 交付论文文字前（含润色和修后补改）
 

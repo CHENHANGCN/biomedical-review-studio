@@ -18,9 +18,13 @@ The workflow brings together a topic architect, a scientific editor, and four si
 
 Start with the materials you have. Specify the target section, output language, and desired deliverable. Include full text and figure images when you want claims or figures checked closely.
 
+## What changed in v7.1
+
+A broad topic can lead to several different searches. The skill compares possible questions, then looks for the observation that would distinguish their answers. When new evidence arrives, it revisits the central comparison and checks whether the revision still explains why the findings differ. A reviewer first reads the revised text against its sources, then compares it with the earlier draft. [How synthesis is checked](references/synthesis-check.md)
+
 ## Install in Codex
 
-[Download the v6.1 skill package](https://github.com/CHENHANGCN/biomedical-review-studio/releases/tag/v6.1). Select `biomedical-review-studio_20261217_v6.1.zip` under Assets, extract it, and place the entire `biomedical-review-studio` folder in your skills directory.
+[Download Biomedical Review Studio v7.1](https://github.com/CHENHANGCN/biomedical-review-studio/releases/download/v7.1/biomedical-review-studio-v7.1.zip). Extract the ZIP and place the entire `biomedical-review-studio` folder in your skills directory. See the [release notes](https://github.com/CHENHANGCN/biomedical-review-studio/releases/tag/v7.1) for the checksum and upgrade details.
 
 Use a Codex environment with local skill support and access to your manuscript files. Literature searches require the host's search tools and access to the relevant sources. Isolated reviewer contexts require multi-agent support.
 
@@ -160,7 +164,7 @@ biomedical-review-studio/
 | [Skill evaluation](references/skill-evaluation.md) | Comparing actual writing outcomes under defined conditions |
 | [Workbench](assets/workbench.md) | Optional working templates |
 
-Drafting starts with a scientific question. Findings guide the next search, the outline, and the order of paragraphs. The optional `corpus/` folder contains reading notes on 140 reviews and additional focused readings. See the [corpus guide](references/learning-corpus.md) for coverage and limitations.
+Drafting starts with the question and the studies at hand. The optional `corpus/` collection includes notes on 140 reviews, focused readings, and [50 additional writing exercises](corpus/practice-50/index.md). Each exercise records an independent draft, a comparison with the review, and a rewrite. See the [corpus guide](references/learning-corpus.md) for coverage and limitations.
 
 ## Scope and scientific responsibility
 
