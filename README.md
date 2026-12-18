@@ -2,6 +2,10 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
+**[User guide](USAGE.md)** · [Offline guide](https://github.com/CHENHANGCN/biomedical-review-studio/releases/download/v7.1/biomedical-review-studio-v7.1-guide.html)
+
+[English](USAGE.md) · [简体中文](docs/usage/zh-CN.md) · [繁體中文](docs/usage/zh-TW.md) · [日本語](docs/usage/ja.md) · [한국어](docs/usage/ko.md) · [Español](docs/usage/es.md) · [Français](docs/usage/fr.md) · [Deutsch](docs/usage/de.md) · [Português (Brasil)](docs/usage/pt-BR.md)
+
 An agent skill for planning, drafting, editing, and reviewing biomedical narrative reviews. It helps authors compare studies, develop explanations across sections, and revise manuscript text while preserving scientific meaning and citation support.
 
 The workflow brings together a topic architect, a scientific editor, and four simulated reviewers. Choose the task you need, from improving one paragraph to revising a complete manuscript after review.
@@ -131,6 +135,8 @@ After revision, verification checks the actual changed passages against the orig
 biomedical-review-studio/
 ├── README.md
 ├── README.zh-CN.md
+├── USAGE.md
+├── docs/usage/
 ├── SKILL.md
 ├── agents/
 │   └── openai.yaml

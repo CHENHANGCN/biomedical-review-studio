@@ -2,6 +2,10 @@
 
 [English](README.md) · **简体中文**
 
+**[使用指南](docs/usage/zh-CN.md)** · [离线版](https://github.com/CHENHANGCN/biomedical-review-studio/releases/download/v7.1/biomedical-review-studio-v7.1-guide.html)
+
+[English](USAGE.md) · [简体中文](docs/usage/zh-CN.md) · [繁體中文](docs/usage/zh-TW.md) · [日本語](docs/usage/ja.md) · [한국어](docs/usage/ko.md) · [Español](docs/usage/es.md) · [Français](docs/usage/fr.md) · [Deutsch](docs/usage/de.md) · [Português (Brasil)](docs/usage/pt-BR.md)
+
 用于生物医学叙述性综述选题、起草、编辑、模拟审稿和修订的智能体技能。通过比较具体研究、解释不同结果和组织章节关系，帮助作者形成连贯的科学论证，并保留原有事实、限定条件与引用对应。
 
 工作流程包含一位选题专家、一位科学编辑和四位模拟审稿人。可以按当前需要调用，从修改一个段落到完成全文的审后修订。
@@ -127,6 +131,8 @@ $biomedical-review-studio
 biomedical-review-studio/
 ├── README.md
 ├── README.zh-CN.md
+├── USAGE.md
+├── docs/usage/
 ├── SKILL.md
 ├── agents/
 │   └── openai.yaml
